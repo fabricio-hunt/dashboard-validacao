@@ -118,7 +118,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 61.66
+      "curva_abc_acumulada_pct": 61.67
     },
     {
       "id": "prod-61",
@@ -538,7 +538,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 33.97
+      "curva_abc_acumulada_pct": 33.98
     },
     {
       "id": "prod-41",
@@ -928,7 +928,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 66.76
+      "curva_abc_acumulada_pct": 66.75
     },
     {
       "id": "prod-22",
@@ -1828,7 +1828,7 @@
       "sugestao_compra_qtd": 536,
       "sugestao_compra_custo": 310.88,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 60.71
+      "curva_abc_acumulada_pct": 60.72
     },
     {
       "id": "prod-47290287",
@@ -1994,21 +1994,21 @@
       "categoria": "Dispositivo e Acessorios",
       "custo": 2.16,
       "valor_venda": 4.33,
-      "estoque": 563,
+      "estoque": 561,
       "estoque_minimo": 500,
-      "baseline_estoque": 565,
-      "baseline_at": "2026-11-20T18:30:55Z",
+      "baseline_estoque": 561,
+      "baseline_at": "2026-11-29T15:28:29.865Z",
       "lucro_unitario": 2.17,
       "margem_percentual": 50.12,
       "markup_percentual": 100.46,
-      "valor_total_custo": 1216.08,
-      "valor_total_venda": 2437.79,
-      "lucro_potencial": 1221.71,
+      "valor_total_custo": 1211.76,
+      "valor_total_venda": 2429.13,
+      "lucro_potencial": 1217.37,
       "status_estoque": "ALERTA",
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 64.35
+      "curva_abc_acumulada_pct": 64.34
     },
     {
       "id": "prod-106",
@@ -3898,7 +3898,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 71.09
+      "curva_abc_acumulada_pct": 71.08
     },
     {
       "id": "prod-245",
@@ -4828,7 +4828,7 @@
       "sugestao_compra_qtd": 274,
       "sugestao_compra_custo": 79.46,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 56.63
+      "curva_abc_acumulada_pct": 56.64
     },
     {
       "id": "prod-9",
@@ -4918,7 +4918,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 42.33
+      "curva_abc_acumulada_pct": 42.34
     },
     {
       "id": "prod-11",
@@ -7773,10 +7773,10 @@
   ],
   "summary": {
     "total_skus": 259,
-    "total_unidades": 57770,
-    "valor_total_custo": 154215.28,
-    "valor_total_venda": 285832.07,
-    "lucro_potencial_total": 131616.79,
+    "total_unidades": 57768,
+    "valor_total_custo": 154210.96,
+    "valor_total_venda": 285823.41,
+    "lucro_potencial_total": 131612.45,
     "margem_media": 45.21,
     "markup_medio": 87.34,
     "total_zerados": 61,
@@ -7792,7 +7792,7 @@
       "A": {
         "classe": "A",
         "skus": 58,
-        "valor_venda": 228677.23,
+        "valor_venda": 228668.57,
         "descricao": "80% do valor imobilizado (Alta Prioridade de Gestão)"
       },
       "B": {
@@ -7884,10 +7884,10 @@
       {
         "categoria": "Dispositivo e Acessorios",
         "skus": 14,
-        "unidades": 5749,
-        "valor_custo": 6721.33,
-        "valor_venda": 12800.48,
-        "lucro_potencial": 6079.15,
+        "unidades": 5747,
+        "valor_custo": 6717.01,
+        "valor_venda": 12791.82,
+        "lucro_potencial": 6074.81,
         "itens_zerados": 3,
         "itens_criticos": 0,
         "itens_excesso": 0,
@@ -8112,7 +8112,7 @@
           "produto": "SERINGAS",
           "precoCusto": 5887.43,
           "precoVenda": 11982.72,
-          "pctCusto": 3.81,
+          "pctCusto": 3.82,
           "pctVenda": 4.19,
           "skus": 16
         },
@@ -8173,10 +8173,10 @@
         {
           "rank": 10,
           "produto": "EQUIPO TRANSFUSÃO",
-          "precoCusto": 1796.89,
-          "precoVenda": 3483.73,
+          "precoCusto": 1792.57,
+          "precoVenda": 3475.07,
           "pctCusto": 1.16,
-          "pctVenda": 1.22,
+          "pctVenda": 1.21,
           "skus": 2
         },
         {
@@ -8195,14 +8195,14 @@
         "precoCusto": 99201.79,
         "precoVenda": 182272.1,
         "pctCusto": 64.28,
-        "pctVenda": 63.72,
+        "pctVenda": 63.73,
         "skus": 163
       },
       "total": {
         "rank": null,
         "produto": "TOTAL",
-        "precoCusto": 154325.81,
-        "precoVenda": 286035.39,
+        "precoCusto": 154321.49,
+        "precoVenda": 286026.73,
         "pctCusto": 100,
         "pctVenda": 100,
         "skus": 259
