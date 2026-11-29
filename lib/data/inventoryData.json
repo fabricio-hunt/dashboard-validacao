@@ -1154,19 +1154,19 @@
       "categoria": "Cateter",
       "custo": 59,
       "valor_venda": 119,
-      "estoque": -1,
+      "estoque": 0,
       "estoque_minimo": 20,
-      "baseline_estoque": -1,
-      "baseline_at": "2026-11-20T18:30:55Z",
+      "baseline_estoque": 0,
+      "baseline_at": "2026-11-29T13:52:24.529Z",
       "lucro_unitario": 60,
       "margem_percentual": 50.42,
       "markup_percentual": 101.69,
-      "valor_total_custo": -59,
-      "valor_total_venda": -119,
-      "lucro_potencial": -60,
-      "status_estoque": "NEGATIVO",
-      "sugestao_compra_qtd": 21,
-      "sugestao_compra_custo": 1239,
+      "valor_total_custo": 0,
+      "valor_total_venda": 0,
+      "lucro_potencial": 0,
+      "status_estoque": "ZERADO",
+      "sugestao_compra_qtd": 20,
+      "sugestao_compra_custo": 1180,
       "curva_abc": "C",
       "curva_abc_acumulada_pct": 100
     },
@@ -7773,15 +7773,15 @@
   ],
   "summary": {
     "total_skus": 259,
-    "total_unidades": 58945,
-    "valor_total_custo": 159422.76,
-    "valor_total_venda": 294864.42,
-    "lucro_potencial_total": 135441.66,
+    "total_unidades": 58946,
+    "valor_total_custo": 159481.76,
+    "valor_total_venda": 294983.42,
+    "lucro_potencial_total": 135501.66,
     "margem_media": 45.21,
     "markup_medio": 87.34,
-    "total_zerados": 57,
+    "total_zerados": 58,
     "total_criticos": 12,
-    "total_negativos": 6,
+    "total_negativos": 5,
     "total_alertas": 75,
     "total_vencidos": 11,
     "total_vence_90d": 1,
@@ -7804,7 +7804,7 @@
       "C": {
         "classe": "C",
         "skus": 138,
-        "valor_venda": 13842.69,
+        "valor_venda": 13961.69,
         "descricao": "5% do valor imobilizado (Cauda Longa / Giro Pontual)"
       }
     },
@@ -7819,7 +7819,7 @@
         "itens_zerados": 6,
         "itens_criticos": 1,
         "itens_excesso": 0,
-        "participacao_venda_pct": 21.81
+        "participacao_venda_pct": 21.8
       },
       {
         "categoria": "Limpeza em Geral",
@@ -7831,7 +7831,7 @@
         "itens_zerados": 1,
         "itens_criticos": 0,
         "itens_excesso": 0,
-        "participacao_venda_pct": 18.7
+        "participacao_venda_pct": 18.69
       },
       {
         "categoria": "Sondas",
@@ -7920,14 +7920,14 @@
       {
         "categoria": "Cateter",
         "skus": 8,
-        "unidades": 64,
-        "valor_custo": 3827.83,
-        "valor_venda": 7725.02,
-        "lucro_potencial": 3897.19,
-        "itens_zerados": 2,
+        "unidades": 65,
+        "valor_custo": 3886.83,
+        "valor_venda": 7844.02,
+        "lucro_potencial": 3957.19,
+        "itens_zerados": 3,
         "itens_criticos": 0,
         "itens_excesso": 0,
-        "participacao_venda_pct": 2.62
+        "participacao_venda_pct": 2.66
       },
       {
         "categoria": "Fitas e Esparadrapos",
