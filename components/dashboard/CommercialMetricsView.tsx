@@ -14,7 +14,7 @@ import {
   BarChart,
   LabelList,
 } from 'recharts'
-import { Info, Package, Target, TrendingUp, UserX, Users } from 'lucide-react'
+import { Info, Package, RefreshCw, Target, TrendingUp, UserX, Users } from 'lucide-react'
 import { formatCurrency, formatCompactCurrency, formatNumber } from '@/lib/utils'
 import { currentMonthRange } from '@/lib/domain/periodRanges'
 import { DocInfoTrigger } from '@/components/ui/DocInfoTrigger'
@@ -67,6 +67,8 @@ export function CommercialMetricsView() {
   const [abcData, setAbcData] = useState<SalesAbcResponse | null>(null)
   const [isLoadingPeriod, setIsLoadingPeriod] = useState(true)
   const [periodError, setPeriodError] = useState<string | null>(null)
+  const [abcFilter, setAbcFilter] = useState('')
+  const [isRefreshingAll, setIsRefreshingAll] = useState(false)
 
   const [year, setYear] = useState(() => new Date().getFullYear())
   const [monthlyData, setMonthlyData] = useState<MonthlyRevenueResponse | null>(null)
@@ -82,6 +84,7 @@ export function CommercialMetricsView() {
 
   const [stockProjectionData, setStockProjectionData] = useState<StockProjectionResponse | null>(null)
   const [isLoadingStockProjection, setIsLoadingStockProjection] = useState(true)
+  const [stockFilter, setStockFilter] = useState('')
 
   const [goals, setGoals] = useState<SalesGoal[]>([])
   const [goalForm, setGoalForm] = useState({ yearMonth: '', amount: '', token: '' })
@@ -181,6 +184,32 @@ export function CommercialMetricsView() {
 
   const handleApplyPeriod = () => loadPeriodData(period.startDate, period.endDate)
 
+  const handleRefreshAll = useCallback(async () => {
+    setIsRefreshingAll(true)
+    try {
+      await Promise.all([
+        loadPeriodData(period.startDate, period.endDate),
+        loadMonthlyData(year),
+        loadClientBehaviorData(),
+        loadInactivityData(),
+        loadStockProjectionData(),
+        loadGoals(),
+      ])
+    } finally {
+      setIsRefreshingAll(false)
+    }
+  }, [
+    loadPeriodData,
+    loadMonthlyData,
+    loadClientBehaviorData,
+    loadInactivityData,
+    loadStockProjectionData,
+    loadGoals,
+    period.startDate,
+    period.endDate,
+    year,
+  ])
+
   const handleYearChange = (newYear: number) => {
     setYear(newYear)
     loadMonthlyData(newYear)
@@ -231,7 +260,15 @@ export function CommercialMetricsView() {
     row.clienteName.toLowerCase().includes(inactivityFilter.trim().toLowerCase())
   )
 
+  const abcRows = abcData?.rows || []
+  const filteredAbcRows = abcRows.filter((row) => row.productName.toLowerCase().includes(abcFilter.trim().toLowerCase()))
+
   const stockProjectionRows = stockProjectionData?.rows || []
+  const filteredStockRows = stockProjectionRows.filter(
+    (row) =>
+      row.produto.toLowerCase().includes(stockFilter.trim().toLowerCase()) ||
+      row.categoria.toLowerCase().includes(stockFilter.trim().toLowerCase())
+  )
 
   return (
     <div className="space-y-6">
@@ -245,7 +282,18 @@ export function CommercialMetricsView() {
             Faturamento, ticket médio, margem, meta e Curva ABC de Vendas — por período selecionado
           </p>
         </div>
-        <PeriodFilter value={period} onChange={setPeriod} onSubmit={handleApplyPeriod} isLoading={isLoadingPeriod} />
+        <div className="flex flex-col lg:flex-row lg:items-center gap-2.5">
+          <PeriodFilter value={period} onChange={setPeriod} onSubmit={handleApplyPeriod} isLoading={isLoadingPeriod} />
+          <button
+            type="button"
+            onClick={handleRefreshAll}
+            disabled={isRefreshingAll}
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-sap bg-sap-canvas border border-sap-hairline hover:bg-sap-band-blue/50 text-sap-ink-body text-xs font-medium transition-colors disabled:opacity-60"
+          >
+            <RefreshCw className={`h-3.5 w-3.5 ${isRefreshingAll ? 'animate-spin' : ''}`} />
+            {isRefreshingAll ? 'Atualizando...' : 'Atualizar Tudo'}
+          </button>
+        </div>
       </section>
 
       {unavailableNotice && (
@@ -316,12 +364,21 @@ export function CommercialMetricsView() {
 
       {/* Curva ABC de Vendas */}
       <section className="rounded-sap-lg bg-sap-canvas border border-sap-hairline overflow-hidden">
-        <div className="px-5 py-3.5 bg-sap-chrome border-b border-sap-hairline flex items-center gap-2">
-          <TrendingUp className="h-4 w-4 text-sap-primary" />
-          <h3 className="text-sm font-semibold text-sap-ink uppercase tracking-wide">Curva ABC de Vendas</h3>
-          <span className="text-xs text-sap-ink-meta ml-auto">
+        <div className="px-5 py-3.5 bg-sap-chrome border-b border-sap-hairline flex flex-col lg:flex-row lg:items-center gap-2.5">
+          <div className="flex items-center gap-2">
+            <TrendingUp className="h-4 w-4 text-sap-primary" />
+            <h3 className="text-sm font-semibold text-sap-ink uppercase tracking-wide">Curva ABC de Vendas</h3>
+          </div>
+          <span className="text-xs text-sap-ink-meta">
             Cortes: A ≤ {abcData?.cutoffs.A ?? 80}% · B ≤ {abcData?.cutoffs.B ?? 95}%
           </span>
+          <input
+            type="text"
+            placeholder="Buscar produto..."
+            value={abcFilter}
+            onChange={(e) => setAbcFilter(e.target.value)}
+            className="lg:ml-auto px-2.5 py-1.5 rounded-sap bg-sap-canvas border border-sap-hairline text-xs w-full lg:w-56"
+          />
         </div>
 
         <div className="grid grid-cols-1 xl:grid-cols-2 gap-0">
@@ -338,7 +395,7 @@ export function CommercialMetricsView() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-sap-hairline">
-                {(abcData?.rows || []).map((row) => (
+                {filteredAbcRows.map((row) => (
                   <tr key={row.productKey} className="hover:bg-sap-band-blue/50 transition-colors">
                     <td className="py-2 px-3 text-center font-semibold text-sap-primary tabular-nums">{row.rank}º</td>
                     <td className="py-2 px-3 font-medium text-sap-ink-body">{row.productName}</td>
@@ -362,10 +419,12 @@ export function CommercialMetricsView() {
                     </td>
                   </tr>
                 ))}
-                {!isLoadingPeriod && (abcData?.rows || []).length === 0 && (
+                {!isLoadingPeriod && filteredAbcRows.length === 0 && (
                   <tr>
                     <td colSpan={6} className="py-8 text-center text-sap-ink-meta">
-                      Nenhuma venda no período selecionado.
+                      {abcRows.length === 0
+                        ? 'Nenhuma venda no período selecionado.'
+                        : 'Nenhum produto encontrado para esta busca.'}
                     </td>
                   </tr>
                 )}
@@ -375,7 +434,7 @@ export function CommercialMetricsView() {
 
           <div className="p-4 border-t xl:border-t-0 xl:border-l border-sap-hairline h-96">
             <ResponsiveContainer width="100%" height="100%">
-              <ComposedChart data={abcData?.rows || []} margin={{ top: 10, right: 10, left: 0, bottom: 10 }}>
+              <ComposedChart data={filteredAbcRows} margin={{ top: 10, right: 10, left: 0, bottom: 10 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#e5e9ef" />
                 <XAxis dataKey="rank" tick={{ fontSize: 10 }} />
                 <YAxis yAxisId="left" tick={{ fontSize: 10 }} />
@@ -457,12 +516,21 @@ export function CommercialMetricsView() {
 
       {/* Projeção de Reposição de Estoque (60 Dias) */}
       <section className="rounded-sap-lg bg-sap-canvas border border-sap-hairline overflow-hidden">
-        <div className="px-5 py-3.5 bg-sap-chrome border-b border-sap-hairline flex items-center gap-2">
-          <Package className="h-4 w-4 text-sap-primary" />
-          <h3 className="text-sm font-semibold text-sap-ink uppercase tracking-wide">
-            Projeção de Reposição de Estoque (60 Dias)
-          </h3>
-          <DocInfoTrigger docId="stock_projection_60d" />
+        <div className="px-5 py-3.5 bg-sap-chrome border-b border-sap-hairline flex flex-col lg:flex-row lg:items-center gap-2.5">
+          <div className="flex items-center gap-2">
+            <Package className="h-4 w-4 text-sap-primary" />
+            <h3 className="text-sm font-semibold text-sap-ink uppercase tracking-wide">
+              Projeção de Reposição de Estoque (60 Dias)
+            </h3>
+            <DocInfoTrigger docId="stock_projection_60d" />
+          </div>
+          <input
+            type="text"
+            placeholder="Buscar produto ou categoria..."
+            value={stockFilter}
+            onChange={(e) => setStockFilter(e.target.value)}
+            className="lg:ml-auto px-2.5 py-1.5 rounded-sap bg-sap-canvas border border-sap-hairline text-xs w-full lg:w-56"
+          />
         </div>
 
         <div className="overflow-x-auto max-h-96">
@@ -481,7 +549,7 @@ export function CommercialMetricsView() {
               </tr>
             </thead>
             <tbody className="divide-y divide-sap-hairline">
-              {stockProjectionRows.map((row) => (
+              {filteredStockRows.map((row) => (
                 <tr key={row.codigo} className="hover:bg-sap-band-blue/50 transition-colors">
                   <td className="py-2 px-3 font-medium text-sap-ink-body">{row.produto}</td>
                   <td className="py-2 px-3 text-sap-ink-list">{row.categoria}</td>
@@ -516,10 +584,12 @@ export function CommercialMetricsView() {
                   </td>
                 </tr>
               ))}
-              {!isLoadingStockProjection && stockProjectionRows.length === 0 && (
+              {!isLoadingStockProjection && filteredStockRows.length === 0 && (
                 <tr>
                   <td colSpan={9} className="py-8 text-center text-sap-ink-meta">
-                    Nenhum produto em risco de ruptura nos próximos 60 dias.
+                    {stockProjectionRows.length === 0
+                      ? 'Nenhum produto em risco de ruptura nos próximos 60 dias.'
+                      : 'Nenhum produto encontrado para esta busca.'}
                   </td>
                 </tr>
               )}
@@ -535,8 +605,9 @@ export function CommercialMetricsView() {
         </div>
 
         <div className="px-5 py-3 border-t border-sap-hairline text-xs text-sap-ink-meta">
-          Estoque atual é reconstruído a partir da última contagem física menos vendas registradas na SmartPOS (não é
-          uma leitura de estoque em tempo real); velocidade de venda usa os últimos 60 dias reais da SmartPOS.
+          Exibindo {filteredStockRows.length} de {stockProjectionRows.length} produtos · estoque atual é reconstruído
+          a partir da última contagem física menos vendas registradas na SmartPOS (não é uma leitura de estoque em
+          tempo real); velocidade de venda usa os últimos 60 dias reais da SmartPOS.
         </div>
       </section>
 
