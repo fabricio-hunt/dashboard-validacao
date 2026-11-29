@@ -88,7 +88,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 52.03
+      "curva_abc_acumulada_pct": 52.05
     },
     {
       "id": "prod-48",
@@ -118,7 +118,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 61.85
+      "curva_abc_acumulada_pct": 61.87
     },
     {
       "id": "prod-61",
@@ -178,7 +178,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 67.69
+      "curva_abc_acumulada_pct": 66.91
     },
     {
       "id": "prod-115",
@@ -238,7 +238,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 79.49
+      "curva_abc_acumulada_pct": 79.48
     },
     {
       "id": "prod-142",
@@ -298,7 +298,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 80.29
+      "curva_abc_acumulada_pct": 80.28
     },
     {
       "id": "prod-105",
@@ -508,7 +508,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 30.78
+      "curva_abc_acumulada_pct": 30.79
     },
     {
       "id": "prod-49",
@@ -538,7 +538,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 33.1
+      "curva_abc_acumulada_pct": 33.11
     },
     {
       "id": "prod-41",
@@ -838,7 +838,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 26.1
+      "curva_abc_acumulada_pct": 26.11
     },
     {
       "id": "prod-7",
@@ -928,7 +928,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 68.47
+      "curva_abc_acumulada_pct": 68.46
     },
     {
       "id": "prod-22",
@@ -958,7 +958,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 77.38
+      "curva_abc_acumulada_pct": 77.37
     },
     {
       "id": "prod-59",
@@ -988,7 +988,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 28.46
+      "curva_abc_acumulada_pct": 28.47
     },
     {
       "id": "prod-39",
@@ -1048,7 +1048,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 37.65
+      "curva_abc_acumulada_pct": 37.67
     },
     {
       "id": "prod-40",
@@ -1108,7 +1108,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 69.24
+      "curva_abc_acumulada_pct": 69.23
     },
     {
       "id": "prod-162",
@@ -1138,7 +1138,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 79.08
+      "curva_abc_acumulada_pct": 79.07
     },
     {
       "id": "prod-18",
@@ -1258,7 +1258,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 57.05
+      "curva_abc_acumulada_pct": 57.06
     },
     {
       "id": "prod-194",
@@ -1288,7 +1288,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 86.11
+      "curva_abc_acumulada_pct": 86.1
     },
     {
       "id": "prod-195",
@@ -1378,7 +1378,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 62.76
+      "curva_abc_acumulada_pct": 62.78
     },
     {
       "id": "prod-149",
@@ -1438,7 +1438,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 79.9
+      "curva_abc_acumulada_pct": 79.89
     },
     {
       "id": "prod-63",
@@ -1498,7 +1498,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 81.81
+      "curva_abc_acumulada_pct": 81.8
     },
     {
       "id": "prod-214",
@@ -1558,7 +1558,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 60.93
+      "curva_abc_acumulada_pct": 60.95
     },
     {
       "id": "prod-200",
@@ -1828,7 +1828,7 @@
       "sugestao_compra_qtd": 536,
       "sugestao_compra_custo": 310.88,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 59.98
+      "curva_abc_acumulada_pct": 60
     },
     {
       "id": "prod-47290287",
@@ -2008,7 +2008,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 64.47
+      "curva_abc_acumulada_pct": 64.49
     },
     {
       "id": "prod-106",
@@ -2038,7 +2038,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 82.53
+      "curva_abc_acumulada_pct": 82.52
     },
     {
       "id": "prod-56",
@@ -2068,7 +2068,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 48.85
+      "curva_abc_acumulada_pct": 48.86
     },
     {
       "id": "prod-50",
@@ -2098,7 +2098,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 23.59
+      "curva_abc_acumulada_pct": 23.6
     },
     {
       "id": "prod-38",
@@ -2158,7 +2158,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 39.64
+      "curva_abc_acumulada_pct": 39.65
     },
     {
       "id": "prod-178",
@@ -2188,7 +2188,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 74.58
+      "curva_abc_acumulada_pct": 74.57
     },
     {
       "id": "prod-216",
@@ -2308,7 +2308,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 69.97
+      "curva_abc_acumulada_pct": 69.96
     },
     {
       "id": "prod-132",
@@ -2368,7 +2368,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 76.03
+      "curva_abc_acumulada_pct": 76.02
     },
     {
       "id": "prod-138",
@@ -2788,7 +2788,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 95.67
+      "curva_abc_acumulada_pct": 95.66
     },
     {
       "id": "prod-233",
@@ -2938,7 +2938,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 63.64
+      "curva_abc_acumulada_pct": 63.66
     },
     {
       "id": "prod-177",
@@ -2998,7 +2998,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 84.87
+      "curva_abc_acumulada_pct": 84.86
     },
     {
       "id": "prod-204",
@@ -3028,7 +3028,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 84.22
+      "curva_abc_acumulada_pct": 84.21
     },
     {
       "id": "prod-205",
@@ -3088,7 +3088,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 59.02
+      "curva_abc_acumulada_pct": 59.04
     },
     {
       "id": "prod-71",
@@ -3118,7 +3118,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 66.9
+      "curva_abc_acumulada_pct": 66.11
     },
     {
       "id": "prod-251",
@@ -3148,7 +3148,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 54.96
+      "curva_abc_acumulada_pct": 54.98
     },
     {
       "id": "prod-218",
@@ -3208,7 +3208,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 53.58
+      "curva_abc_acumulada_pct": 53.6
     },
     {
       "id": "prod-250",
@@ -3238,7 +3238,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 35.38
+      "curva_abc_acumulada_pct": 35.39
     },
     {
       "id": "prod-213",
@@ -3374,21 +3374,21 @@
       "categoria": "Uso Médico",
       "custo": 7.92,
       "valor_venda": 12.8,
-      "estoque": 185,
+      "estoque": 178,
       "estoque_minimo": null,
-      "baseline_estoque": 185,
-      "baseline_at": "2026-11-20T18:30:55Z",
+      "baseline_estoque": 178,
+      "baseline_at": "2026-11-29T14:02:48.605Z",
       "lucro_unitario": 4.88,
       "margem_percentual": 38.13,
       "markup_percentual": 61.62,
-      "valor_total_custo": 1465.2,
-      "valor_total_venda": 2368,
-      "lucro_potencial": 902.8,
+      "valor_total_custo": 1409.76,
+      "valor_total_venda": 2278.4,
+      "lucro_potencial": 868.64,
       "status_estoque": "NORMAL",
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 66.09
+      "curva_abc_acumulada_pct": 67.68
     },
     {
       "id": "prod-44",
@@ -3418,7 +3418,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 76.94
+      "curva_abc_acumulada_pct": 76.93
     },
     {
       "id": "prod-143",
@@ -3508,7 +3508,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 90.25
+      "curva_abc_acumulada_pct": 90.24
     },
     {
       "id": "prod-51",
@@ -3538,7 +3538,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 45.41
+      "curva_abc_acumulada_pct": 45.42
     },
     {
       "id": "prod-54",
@@ -3568,7 +3568,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 80.68
+      "curva_abc_acumulada_pct": 80.67
     },
     {
       "id": "prod-107",
@@ -3778,7 +3778,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 85.81
+      "curva_abc_acumulada_pct": 85.8
     },
     {
       "id": "prod-137",
@@ -3868,7 +3868,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 73.02
+      "curva_abc_acumulada_pct": 73.01
     },
     {
       "id": "prod-130",
@@ -3898,7 +3898,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 71.89
+      "curva_abc_acumulada_pct": 71.88
     },
     {
       "id": "prod-245",
@@ -3958,7 +3958,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 96.68
+      "curva_abc_acumulada_pct": 96.67
     },
     {
       "id": "prod-247",
@@ -4048,7 +4048,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 70.65
+      "curva_abc_acumulada_pct": 70.64
     },
     {
       "id": "prod-230",
@@ -4108,7 +4108,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 81.06
+      "curva_abc_acumulada_pct": 81.05
     },
     {
       "id": "prod-222",
@@ -4348,7 +4348,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 90.86
+      "curva_abc_acumulada_pct": 90.85
     },
     {
       "id": "prod-78",
@@ -4588,7 +4588,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 50.46
+      "curva_abc_acumulada_pct": 50.47
     },
     {
       "id": "prod-99",
@@ -4648,7 +4648,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 73.54
+      "curva_abc_acumulada_pct": 73.53
     },
     {
       "id": "prod-146",
@@ -4798,7 +4798,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 75.07
+      "curva_abc_acumulada_pct": 75.06
     },
     {
       "id": "prod-148",
@@ -4828,7 +4828,7 @@
       "sugestao_compra_qtd": 274,
       "sugestao_compra_custo": 79.46,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 56.01
+      "curva_abc_acumulada_pct": 56.02
     },
     {
       "id": "prod-9",
@@ -4858,7 +4858,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 47.23
+      "curva_abc_acumulada_pct": 47.25
     },
     {
       "id": "prod-8",
@@ -4888,7 +4888,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 41.59
+      "curva_abc_acumulada_pct": 41.6
     },
     {
       "id": "prod-10",
@@ -4918,7 +4918,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 43.53
+      "curva_abc_acumulada_pct": 43.54
     },
     {
       "id": "prod-11",
@@ -5008,7 +5008,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 83.22
+      "curva_abc_acumulada_pct": 83.21
     },
     {
       "id": "prod-15",
@@ -5038,7 +5038,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 87.28
+      "curva_abc_acumulada_pct": 87.27
     },
     {
       "id": "prod-16",
@@ -5458,7 +5458,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 88.64
+      "curva_abc_acumulada_pct": 88.63
     },
     {
       "id": "prod-45",
@@ -5578,7 +5578,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 91.61
+      "curva_abc_acumulada_pct": 91.6
     },
     {
       "id": "prod-86",
@@ -5608,7 +5608,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 97.59
+      "curva_abc_acumulada_pct": 97.58
     },
     {
       "id": "prod-87",
@@ -5728,7 +5728,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 90.46
+      "curva_abc_acumulada_pct": 90.45
     },
     {
       "id": "prod-183",
@@ -6478,7 +6478,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 58.05
+      "curva_abc_acumulada_pct": 58.07
     },
     {
       "id": "prod-207",
@@ -6508,7 +6508,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 14.71
+      "curva_abc_acumulada_pct": 14.72
     },
     {
       "id": "prod-206",
@@ -6808,7 +6808,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 77.82
+      "curva_abc_acumulada_pct": 77.81
     },
     {
       "id": "prod-6",
@@ -6868,7 +6868,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 78.67
+      "curva_abc_acumulada_pct": 78.66
     },
     {
       "id": "prod-92",
@@ -6958,7 +6958,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 85.51
+      "curva_abc_acumulada_pct": 85.5
     },
     {
       "id": "prod-243",
@@ -6988,7 +6988,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 65.29
+      "curva_abc_acumulada_pct": 65.31
     },
     {
       "id": "prod-169",
@@ -7048,7 +7048,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 96.18
+      "curva_abc_acumulada_pct": 96.17
     },
     {
       "id": "prod-167",
@@ -7168,7 +7168,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 97.49
+      "curva_abc_acumulada_pct": 97.48
     },
     {
       "id": "prod-119",
@@ -7318,7 +7318,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 95.28
+      "curva_abc_acumulada_pct": 95.27
     },
     {
       "id": "prod-121",
@@ -7528,7 +7528,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 98.16
+      "curva_abc_acumulada_pct": 98.15
     },
     {
       "id": "prod-161",
@@ -7773,10 +7773,10 @@
   ],
   "summary": {
     "total_skus": 259,
-    "total_unidades": 58555,
-    "valor_total_custo": 158023.76,
-    "valor_total_venda": 292490.09,
-    "lucro_potencial_total": 134466.33,
+    "total_unidades": 58548,
+    "valor_total_custo": 157968.32,
+    "valor_total_venda": 292400.49,
+    "lucro_potencial_total": 134432.17,
     "margem_media": 45.21,
     "markup_medio": 87.34,
     "total_zerados": 58,
@@ -7792,7 +7792,7 @@
       "A": {
         "classe": "A",
         "skus": 59,
-        "valor_venda": 234557.73,
+        "valor_venda": 234468.13,
         "descricao": "80% do valor imobilizado (Alta Prioridade de Gestão)"
       },
       "B": {
@@ -7819,7 +7819,7 @@
         "itens_zerados": 6,
         "itens_criticos": 1,
         "itens_excesso": 0,
-        "participacao_venda_pct": 21.98
+        "participacao_venda_pct": 21.99
       },
       {
         "categoria": "Limpeza em Geral",
@@ -7831,7 +7831,7 @@
         "itens_zerados": 1,
         "itens_criticos": 0,
         "itens_excesso": 0,
-        "participacao_venda_pct": 18.85
+        "participacao_venda_pct": 18.86
       },
       {
         "categoria": "Sondas",
@@ -7843,19 +7843,19 @@
         "itens_zerados": 18,
         "itens_criticos": 0,
         "itens_excesso": 0,
-        "participacao_venda_pct": 15.06
+        "participacao_venda_pct": 15.07
       },
       {
         "categoria": "Uso Médico",
         "skus": 9,
-        "unidades": 4022,
-        "valor_custo": 15850.1,
-        "valor_venda": 26584.17,
-        "lucro_potencial": 10734.07,
+        "unidades": 4015,
+        "valor_custo": 15794.66,
+        "valor_venda": 26494.57,
+        "lucro_potencial": 10699.91,
         "itens_zerados": 0,
         "itens_criticos": 0,
         "itens_excesso": 0,
-        "participacao_venda_pct": 9.09
+        "participacao_venda_pct": 9.06
       },
       {
         "categoria": "Agulhas e Seringas",
@@ -7999,7 +7999,7 @@
         "itens_zerados": 2,
         "itens_criticos": 0,
         "itens_excesso": 0,
-        "participacao_venda_pct": 1.07
+        "participacao_venda_pct": 1.08
       },
       {
         "categoria": "Descarte de Resíduos",
@@ -8103,7 +8103,7 @@
           "produto": "SORO",
           "precoCusto": 14343.4,
           "precoVenda": 24162.17,
-          "pctCusto": 9.04,
+          "pctCusto": 9.05,
           "pctVenda": 8.23,
           "skus": 7
         },
@@ -8192,17 +8192,17 @@
       "demais": {
         "rank": null,
         "produto": "DEMAIS",
-        "precoCusto": 99502.94,
-        "precoVenda": 182857.07,
-        "pctCusto": 62.74,
-        "pctVenda": 62.28,
+        "precoCusto": 99447.5,
+        "precoVenda": 182767.47,
+        "pctCusto": 62.72,
+        "pctVenda": 62.27,
         "skus": 163
       },
       "total": {
         "rank": null,
         "produto": "TOTAL",
-        "precoCusto": 158608.29,
-        "precoVenda": 293581.41,
+        "precoCusto": 158552.85,
+        "precoVenda": 293491.81,
         "pctCusto": 100,
         "pctVenda": 100,
         "skus": 259
