@@ -1,4 +1,444 @@
 {
+  "summary": {
+    "total_skus": 259,
+    "total_unidades": 58317,
+    "valor_total_custo": 156849.88,
+    "valor_total_venda": 290839.59,
+    "lucro_potencial_total": 133989.71,
+    "margem_media": 45.21,
+    "markup_medio": 87.34,
+    "total_zerados": 59,
+    "total_criticos": 12,
+    "total_negativos": 5,
+    "total_alertas": 76,
+    "total_vencidos": 11,
+    "total_vence_90d": 1,
+    "total_vence_180d": 7,
+    "total_sugestao_compra_qtd": 23924,
+    "total_sugestao_compra_custo": 17471.91,
+    "curva_abc": {
+      "A": {
+        "classe": "A",
+        "skus": 58,
+        "valor_venda": 232930.63,
+        "descricao": "80% do valor imobilizado (Alta Prioridade de Gestão)"
+      },
+      "B": {
+        "classe": "B",
+        "skus": 63,
+        "valor_venda": 44372.61,
+        "descricao": "15% do valor imobilizado (Média Prioridade)"
+      },
+      "C": {
+        "classe": "C",
+        "skus": 138,
+        "valor_venda": 13536.35,
+        "descricao": "5% do valor imobilizado (Cauda Longa / Giro Pontual)"
+      }
+    },
+    "categorias": [
+      {
+        "categoria": "Paramentação e Descartáveis",
+        "skus": 24,
+        "unidades": 6115,
+        "valor_custo": 35087.65,
+        "valor_venda": 64302.48,
+        "lucro_potencial": 29214.83,
+        "itens_zerados": 6,
+        "itens_criticos": 1,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 22.11
+      },
+      {
+        "categoria": "Limpeza em Geral",
+        "skus": 15,
+        "unidades": 5811,
+        "valor_custo": 30791.81,
+        "valor_venda": 55138.39,
+        "lucro_potencial": 24346.58,
+        "itens_zerados": 1,
+        "itens_criticos": 0,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 18.96
+      },
+      {
+        "categoria": "Sondas",
+        "skus": 75,
+        "unidades": 9177,
+        "valor_custo": 22961.38,
+        "valor_venda": 44062,
+        "lucro_potencial": 21100.62,
+        "itens_zerados": 18,
+        "itens_criticos": 0,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 15.15
+      },
+      {
+        "categoria": "Uso Médico",
+        "skus": 9,
+        "unidades": 3784,
+        "valor_custo": 14676.22,
+        "valor_venda": 24933.67,
+        "lucro_potencial": 10257.45,
+        "itens_zerados": 1,
+        "itens_criticos": 0,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 8.57
+      },
+      {
+        "categoria": "Agulhas e Seringas",
+        "skus": 28,
+        "unidades": 13114,
+        "valor_custo": 10506.87,
+        "valor_venda": 21404.42,
+        "lucro_potencial": 10897.55,
+        "itens_zerados": 9,
+        "itens_criticos": 3,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 7.36
+      },
+      {
+        "categoria": "Dispositivo e Acessorios",
+        "skus": 14,
+        "unidades": 5749,
+        "valor_custo": 6721.33,
+        "valor_venda": 12800.48,
+        "lucro_potencial": 6079.15,
+        "itens_zerados": 3,
+        "itens_criticos": 0,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 4.4
+      },
+      {
+        "categoria": "Sutura",
+        "skus": 27,
+        "unidades": 671,
+        "valor_custo": 5901.28,
+        "valor_venda": 10733.78,
+        "lucro_potencial": 4832.5,
+        "itens_zerados": 6,
+        "itens_criticos": 0,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 3.69
+      },
+      {
+        "categoria": "Descartáveis Médicos",
+        "skus": 2,
+        "unidades": 597,
+        "valor_custo": 5276.1,
+        "valor_venda": 9496.98,
+        "lucro_potencial": 4220.88,
+        "itens_zerados": 0,
+        "itens_criticos": 0,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 3.27
+      },
+      {
+        "categoria": "Coletores",
+        "skus": 18,
+        "unidades": 2863,
+        "valor_custo": 4792.28,
+        "valor_venda": 8968.09,
+        "lucro_potencial": 4175.81,
+        "itens_zerados": 3,
+        "itens_criticos": 4,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 3.08
+      },
+      {
+        "categoria": "Cateter",
+        "skus": 8,
+        "unidades": 65,
+        "valor_custo": 3886.83,
+        "valor_venda": 7844.02,
+        "lucro_potencial": 3957.19,
+        "itens_zerados": 3,
+        "itens_criticos": 0,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 2.7
+      },
+      {
+        "categoria": "Fitas e Esparadrapos",
+        "skus": 2,
+        "unidades": 346,
+        "valor_custo": 3077.91,
+        "valor_venda": 5847.29,
+        "lucro_potencial": 2769.38,
+        "itens_zerados": 0,
+        "itens_criticos": 0,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 2.01
+      },
+      {
+        "categoria": "Geral",
+        "skus": 1,
+        "unidades": 749,
+        "valor_custo": 3070.9,
+        "valor_venda": 5527.62,
+        "lucro_potencial": 2456.72,
+        "itens_zerados": 0,
+        "itens_criticos": 0,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 1.9
+      },
+      {
+        "categoria": "Terapia de Infusão",
+        "skus": 5,
+        "unidades": 2848,
+        "valor_custo": 1799.64,
+        "valor_venda": 3830.29,
+        "lucro_potencial": 2030.65,
+        "itens_zerados": 2,
+        "itens_criticos": 1,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 1.32
+      },
+      {
+        "categoria": "Esterilização",
+        "skus": 3,
+        "unidades": 24,
+        "valor_custo": 1982.56,
+        "valor_venda": 3568.4,
+        "lucro_potencial": 1585.84,
+        "itens_zerados": 1,
+        "itens_criticos": 0,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 1.23
+      },
+      {
+        "categoria": "Gaze",
+        "skus": 6,
+        "unidades": 254,
+        "valor_custo": 1854.84,
+        "valor_venda": 3543.52,
+        "lucro_potencial": 1688.68,
+        "itens_zerados": 3,
+        "itens_criticos": 0,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 1.22
+      },
+      {
+        "categoria": "Atadura",
+        "skus": 7,
+        "unidades": 1718,
+        "valor_custo": 1468.5,
+        "valor_venda": 3144.26,
+        "lucro_potencial": 1675.76,
+        "itens_zerados": 2,
+        "itens_criticos": 0,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 1.08
+      },
+      {
+        "categoria": "Descarte de Resíduos",
+        "skus": 2,
+        "unidades": 192,
+        "valor_custo": 911.58,
+        "valor_venda": 1735.16,
+        "lucro_potencial": 823.58,
+        "itens_zerados": 0,
+        "itens_criticos": 1,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 0.6
+      },
+      {
+        "categoria": "Algodão",
+        "skus": 2,
+        "unidades": 54,
+        "valor_custo": 808,
+        "valor_venda": 1428.8,
+        "lucro_potencial": 620.8,
+        "itens_zerados": 0,
+        "itens_criticos": 0,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 0.49
+      },
+      {
+        "categoria": "Scalps",
+        "skus": 7,
+        "unidades": 3913,
+        "valor_custo": 604.62,
+        "valor_venda": 1252.16,
+        "lucro_potencial": 647.54,
+        "itens_zerados": 1,
+        "itens_criticos": 2,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 0.43
+      },
+      {
+        "categoria": "Laminas e Bisturi",
+        "skus": 2,
+        "unidades": 198,
+        "valor_custo": 439.2,
+        "valor_venda": 855.5,
+        "lucro_potencial": 416.3,
+        "itens_zerados": 0,
+        "itens_criticos": 0,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 0.29
+      },
+      {
+        "categoria": "Equipos",
+        "skus": 1,
+        "unidades": 74,
+        "valor_custo": 193.88,
+        "valor_venda": 349.28,
+        "lucro_potencial": 155.4,
+        "itens_zerados": 0,
+        "itens_criticos": 0,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 0.12
+      },
+      {
+        "categoria": "Curativos",
+        "skus": 1,
+        "unidades": 1,
+        "valor_custo": 36.5,
+        "valor_venda": 73,
+        "lucro_potencial": 36.5,
+        "itens_zerados": 0,
+        "itens_criticos": 0,
+        "itens_excesso": 0,
+        "participacao_venda_pct": 0.03
+      }
+    ],
+    "data_base": "2026-11-28",
+    "origem": "SmartPOS API Sync (259 SKUs 100% integrados via API)",
+    "last_sync_at": "2026-11-29T14:05:47.856Z",
+    "last_sync_brt": "29/11/2026 às 11:05 (BRT)",
+    "sync_metadata": {
+      "last_sync_at": "2026-11-29T14:05:47.856Z",
+      "last_sync_brt": "29/11/2026 às 11:05 (BRT)",
+      "sync_status": "SUCCESS",
+      "produtos_api": 261,
+      "skus_conciliados": 259,
+      "origem": "SmartPOS API Oficial v1"
+    },
+    "total_recontagem_pendente": 0,
+    "estoque_top11": {
+      "top11": [
+        {
+          "rank": 1,
+          "produto": "LUVAS",
+          "precoCusto": 15092.8,
+          "precoVenda": 27828.5,
+          "pctCusto": 9.59,
+          "pctVenda": 9.53,
+          "skus": 14
+        },
+        {
+          "rank": 2,
+          "produto": "SORO",
+          "precoCusto": 13224.96,
+          "precoVenda": 22601.27,
+          "pctCusto": 8.4,
+          "pctVenda": 7.74,
+          "skus": 7
+        },
+        {
+          "rank": 3,
+          "produto": "SERINGAS",
+          "precoCusto": 5887.43,
+          "precoVenda": 11982.72,
+          "pctCusto": 3.74,
+          "pctVenda": 4.1,
+          "skus": 16
+        },
+        {
+          "rank": 4,
+          "produto": "CATETER",
+          "precoCusto": 4556.7,
+          "precoVenda": 9235.38,
+          "pctCusto": 2.89,
+          "pctVenda": 3.16,
+          "skus": 15
+        },
+        {
+          "rank": 5,
+          "produto": "SONDA TOM CAT",
+          "precoCusto": 4156.64,
+          "precoVenda": 9095.78,
+          "pctCusto": 2.64,
+          "pctVenda": 3.12,
+          "skus": 2
+        },
+        {
+          "rank": 6,
+          "produto": "POLIGLACTINA",
+          "precoCusto": 3415.19,
+          "precoVenda": 6148.22,
+          "pctCusto": 2.17,
+          "pctVenda": 2.11,
+          "skus": 10
+        },
+        {
+          "rank": 7,
+          "produto": "ESPARADRAPO",
+          "precoCusto": 3077.91,
+          "precoVenda": 5847.29,
+          "pctCusto": 1.96,
+          "pctVenda": 2,
+          "skus": 2
+        },
+        {
+          "rank": 8,
+          "produto": "TUBOS COLETA",
+          "precoCusto": 2785.74,
+          "precoVenda": 5338.23,
+          "pctCusto": 1.77,
+          "pctVenda": 1.83,
+          "skus": 8
+        },
+        {
+          "rank": 9,
+          "produto": "FIO NYLON",
+          "precoCusto": 2137.81,
+          "precoVenda": 4058.8,
+          "pctCusto": 1.36,
+          "pctVenda": 1.39,
+          "skus": 14
+        },
+        {
+          "rank": 10,
+          "produto": "COMPRESSA GAZE",
+          "precoCusto": 1854.84,
+          "precoVenda": 3543.52,
+          "pctCusto": 1.18,
+          "pctVenda": 1.21,
+          "skus": 6
+        },
+        {
+          "rank": 11,
+          "produto": "EQUIPO TRANSFUSÃO",
+          "precoCusto": 1796.89,
+          "precoVenda": 3483.73,
+          "pctCusto": 1.14,
+          "pctVenda": 1.19,
+          "skus": 2
+        }
+      ],
+      "demais": {
+        "rank": null,
+        "produto": "DEMAIS",
+        "precoCusto": 99447.5,
+        "precoVenda": 182767.47,
+        "pctCusto": 63.17,
+        "pctVenda": 62.61,
+        "skus": 163
+      },
+      "total": {
+        "rank": null,
+        "produto": "TOTAL",
+        "precoCusto": 157434.41,
+        "precoVenda": 291930.91,
+        "pctCusto": 100,
+        "pctVenda": 100,
+        "skus": 259
+      },
+      "top11ShareCustoPct": 37,
+      "top11ShareVendaPct": 37
+    }
+  },
   "products": [
     {
       "id": "prod-172",
@@ -137,7 +577,7 @@
       "estoque": 0,
       "estoque_minimo": null,
       "baseline_estoque": 0,
-      "baseline_at": "2026-11-29T13:54:46.748Z",
+      "baseline_at": "2026-11-29T14:05:47.856Z",
       "lucro_unitario": 9.8,
       "margem_percentual": 64.05,
       "markup_percentual": 178.18,
@@ -677,7 +1117,7 @@
       "estoque": 0,
       "estoque_minimo": null,
       "baseline_estoque": 0,
-      "baseline_at": "2026-11-29T13:54:46.748Z",
+      "baseline_at": "2026-11-29T14:05:47.856Z",
       "lucro_unitario": 0.85,
       "margem_percentual": 44.5,
       "markup_percentual": 80.19,
@@ -1727,7 +2167,7 @@
       "estoque": 0,
       "estoque_minimo": null,
       "baseline_estoque": 0,
-      "baseline_at": "2026-11-29T13:54:46.748Z",
+      "baseline_at": "2026-11-29T14:05:47.856Z",
       "lucro_unitario": 0,
       "margem_percentual": 0,
       "markup_percentual": 0,
@@ -2477,7 +2917,7 @@
       "estoque": 0,
       "estoque_minimo": null,
       "baseline_estoque": 0,
-      "baseline_at": "2026-11-29T13:54:46.748Z",
+      "baseline_at": "2026-11-29T14:05:47.856Z",
       "lucro_unitario": 23.9,
       "margem_percentual": 50,
       "markup_percentual": 100,
@@ -2507,7 +2947,7 @@
       "estoque": 0,
       "estoque_minimo": null,
       "baseline_estoque": 0,
-      "baseline_at": "2026-11-29T13:54:46.748Z",
+      "baseline_at": "2026-11-29T14:05:47.856Z",
       "lucro_unitario": 23.9,
       "margem_percentual": 50,
       "markup_percentual": 100,
@@ -2867,7 +3307,7 @@
       "estoque": 0,
       "estoque_minimo": null,
       "baseline_estoque": 0,
-      "baseline_at": "2026-11-29T13:54:46.748Z",
+      "baseline_at": "2026-11-29T14:05:47.856Z",
       "lucro_unitario": 0.77,
       "margem_percentual": 7.46,
       "markup_percentual": 8.06,
@@ -4367,7 +4807,7 @@
       "estoque": 0,
       "estoque_minimo": null,
       "baseline_estoque": 0,
-      "baseline_at": "2026-11-29T13:54:46.748Z",
+      "baseline_at": "2026-11-29T14:05:47.856Z",
       "lucro_unitario": 0.26,
       "margem_percentual": 50,
       "markup_percentual": 100,
@@ -4487,7 +4927,7 @@
       "estoque": 0,
       "estoque_minimo": null,
       "baseline_estoque": 0,
-      "baseline_at": "2026-11-29T13:54:46.748Z",
+      "baseline_at": "2026-11-29T14:05:47.856Z",
       "lucro_unitario": 0.13,
       "margem_percentual": 34.21,
       "markup_percentual": 52,
@@ -4517,7 +4957,7 @@
       "estoque": 0,
       "estoque_minimo": null,
       "baseline_estoque": 0,
-      "baseline_at": "2026-11-29T13:54:46.748Z",
+      "baseline_at": "2026-11-29T14:05:47.856Z",
       "lucro_unitario": 0.17,
       "margem_percentual": 51.52,
       "markup_percentual": 106.25,
@@ -5087,7 +5527,7 @@
       "estoque": 0,
       "estoque_minimo": null,
       "baseline_estoque": 0,
-      "baseline_at": "2026-11-29T13:54:46.748Z",
+      "baseline_at": "2026-11-29T14:05:47.856Z",
       "lucro_unitario": 2.49,
       "margem_percentual": 47.34,
       "markup_percentual": 89.89,
@@ -7770,445 +8210,5 @@
       "curva_abc": "C",
       "curva_abc_acumulada_pct": 99.17
     }
-  ],
-  "summary": {
-    "total_skus": 259,
-    "total_unidades": 58317,
-    "valor_total_custo": 156849.88,
-    "valor_total_venda": 290839.59,
-    "lucro_potencial_total": 133989.71,
-    "margem_media": 45.21,
-    "markup_medio": 87.34,
-    "total_zerados": 59,
-    "total_criticos": 12,
-    "total_negativos": 5,
-    "total_alertas": 76,
-    "total_vencidos": 11,
-    "total_vence_90d": 1,
-    "total_vence_180d": 7,
-    "total_sugestao_compra_qtd": 23924,
-    "total_sugestao_compra_custo": 17471.91,
-    "curva_abc": {
-      "A": {
-        "classe": "A",
-        "skus": 58,
-        "valor_venda": 232930.63,
-        "descricao": "80% do valor imobilizado (Alta Prioridade de Gestão)"
-      },
-      "B": {
-        "classe": "B",
-        "skus": 63,
-        "valor_venda": 44372.61,
-        "descricao": "15% do valor imobilizado (Média Prioridade)"
-      },
-      "C": {
-        "classe": "C",
-        "skus": 138,
-        "valor_venda": 13536.35,
-        "descricao": "5% do valor imobilizado (Cauda Longa / Giro Pontual)"
-      }
-    },
-    "categorias": [
-      {
-        "categoria": "Paramentação e Descartáveis",
-        "skus": 24,
-        "unidades": 6115,
-        "valor_custo": 35087.65,
-        "valor_venda": 64302.48,
-        "lucro_potencial": 29214.83,
-        "itens_zerados": 6,
-        "itens_criticos": 1,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 22.11
-      },
-      {
-        "categoria": "Limpeza em Geral",
-        "skus": 15,
-        "unidades": 5811,
-        "valor_custo": 30791.81,
-        "valor_venda": 55138.39,
-        "lucro_potencial": 24346.58,
-        "itens_zerados": 1,
-        "itens_criticos": 0,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 18.96
-      },
-      {
-        "categoria": "Sondas",
-        "skus": 75,
-        "unidades": 9177,
-        "valor_custo": 22961.38,
-        "valor_venda": 44062,
-        "lucro_potencial": 21100.62,
-        "itens_zerados": 18,
-        "itens_criticos": 0,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 15.15
-      },
-      {
-        "categoria": "Uso Médico",
-        "skus": 9,
-        "unidades": 3784,
-        "valor_custo": 14676.22,
-        "valor_venda": 24933.67,
-        "lucro_potencial": 10257.45,
-        "itens_zerados": 1,
-        "itens_criticos": 0,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 8.57
-      },
-      {
-        "categoria": "Agulhas e Seringas",
-        "skus": 28,
-        "unidades": 13114,
-        "valor_custo": 10506.87,
-        "valor_venda": 21404.42,
-        "lucro_potencial": 10897.55,
-        "itens_zerados": 9,
-        "itens_criticos": 3,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 7.36
-      },
-      {
-        "categoria": "Dispositivo e Acessorios",
-        "skus": 14,
-        "unidades": 5749,
-        "valor_custo": 6721.33,
-        "valor_venda": 12800.48,
-        "lucro_potencial": 6079.15,
-        "itens_zerados": 3,
-        "itens_criticos": 0,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 4.4
-      },
-      {
-        "categoria": "Sutura",
-        "skus": 27,
-        "unidades": 671,
-        "valor_custo": 5901.28,
-        "valor_venda": 10733.78,
-        "lucro_potencial": 4832.5,
-        "itens_zerados": 6,
-        "itens_criticos": 0,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 3.69
-      },
-      {
-        "categoria": "Descartáveis Médicos",
-        "skus": 2,
-        "unidades": 597,
-        "valor_custo": 5276.1,
-        "valor_venda": 9496.98,
-        "lucro_potencial": 4220.88,
-        "itens_zerados": 0,
-        "itens_criticos": 0,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 3.27
-      },
-      {
-        "categoria": "Coletores",
-        "skus": 18,
-        "unidades": 2863,
-        "valor_custo": 4792.28,
-        "valor_venda": 8968.09,
-        "lucro_potencial": 4175.81,
-        "itens_zerados": 3,
-        "itens_criticos": 4,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 3.08
-      },
-      {
-        "categoria": "Cateter",
-        "skus": 8,
-        "unidades": 65,
-        "valor_custo": 3886.83,
-        "valor_venda": 7844.02,
-        "lucro_potencial": 3957.19,
-        "itens_zerados": 3,
-        "itens_criticos": 0,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 2.7
-      },
-      {
-        "categoria": "Fitas e Esparadrapos",
-        "skus": 2,
-        "unidades": 346,
-        "valor_custo": 3077.91,
-        "valor_venda": 5847.29,
-        "lucro_potencial": 2769.38,
-        "itens_zerados": 0,
-        "itens_criticos": 0,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 2.01
-      },
-      {
-        "categoria": "Geral",
-        "skus": 1,
-        "unidades": 749,
-        "valor_custo": 3070.9,
-        "valor_venda": 5527.62,
-        "lucro_potencial": 2456.72,
-        "itens_zerados": 0,
-        "itens_criticos": 0,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 1.9
-      },
-      {
-        "categoria": "Terapia de Infusão",
-        "skus": 5,
-        "unidades": 2848,
-        "valor_custo": 1799.64,
-        "valor_venda": 3830.29,
-        "lucro_potencial": 2030.65,
-        "itens_zerados": 2,
-        "itens_criticos": 1,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 1.32
-      },
-      {
-        "categoria": "Esterilização",
-        "skus": 3,
-        "unidades": 24,
-        "valor_custo": 1982.56,
-        "valor_venda": 3568.4,
-        "lucro_potencial": 1585.84,
-        "itens_zerados": 1,
-        "itens_criticos": 0,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 1.23
-      },
-      {
-        "categoria": "Gaze",
-        "skus": 6,
-        "unidades": 254,
-        "valor_custo": 1854.84,
-        "valor_venda": 3543.52,
-        "lucro_potencial": 1688.68,
-        "itens_zerados": 3,
-        "itens_criticos": 0,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 1.22
-      },
-      {
-        "categoria": "Atadura",
-        "skus": 7,
-        "unidades": 1718,
-        "valor_custo": 1468.5,
-        "valor_venda": 3144.26,
-        "lucro_potencial": 1675.76,
-        "itens_zerados": 2,
-        "itens_criticos": 0,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 1.08
-      },
-      {
-        "categoria": "Descarte de Resíduos",
-        "skus": 2,
-        "unidades": 192,
-        "valor_custo": 911.58,
-        "valor_venda": 1735.16,
-        "lucro_potencial": 823.58,
-        "itens_zerados": 0,
-        "itens_criticos": 1,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 0.6
-      },
-      {
-        "categoria": "Algodão",
-        "skus": 2,
-        "unidades": 54,
-        "valor_custo": 808,
-        "valor_venda": 1428.8,
-        "lucro_potencial": 620.8,
-        "itens_zerados": 0,
-        "itens_criticos": 0,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 0.49
-      },
-      {
-        "categoria": "Scalps",
-        "skus": 7,
-        "unidades": 3913,
-        "valor_custo": 604.62,
-        "valor_venda": 1252.16,
-        "lucro_potencial": 647.54,
-        "itens_zerados": 1,
-        "itens_criticos": 2,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 0.43
-      },
-      {
-        "categoria": "Laminas e Bisturi",
-        "skus": 2,
-        "unidades": 198,
-        "valor_custo": 439.2,
-        "valor_venda": 855.5,
-        "lucro_potencial": 416.3,
-        "itens_zerados": 0,
-        "itens_criticos": 0,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 0.29
-      },
-      {
-        "categoria": "Equipos",
-        "skus": 1,
-        "unidades": 74,
-        "valor_custo": 193.88,
-        "valor_venda": 349.28,
-        "lucro_potencial": 155.4,
-        "itens_zerados": 0,
-        "itens_criticos": 0,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 0.12
-      },
-      {
-        "categoria": "Curativos",
-        "skus": 1,
-        "unidades": 1,
-        "valor_custo": 36.5,
-        "valor_venda": 73,
-        "lucro_potencial": 36.5,
-        "itens_zerados": 0,
-        "itens_criticos": 0,
-        "itens_excesso": 0,
-        "participacao_venda_pct": 0.03
-      }
-    ],
-    "data_base": "2026-11-28",
-    "origem": "SmartPOS API Sync (259 SKUs 100% integrados via API)",
-    "last_sync_at": "2026-11-29T13:54:46.748Z",
-    "last_sync_brt": "29/11/2026 às 10:54 (BRT)",
-    "sync_metadata": {
-      "last_sync_at": "2026-11-29T13:54:46.748Z",
-      "last_sync_brt": "29/11/2026 às 10:54 (BRT)",
-      "sync_status": "SUCCESS",
-      "produtos_api": 261,
-      "skus_conciliados": 259,
-      "origem": "SmartPOS API Oficial v1"
-    },
-    "total_recontagem_pendente": 0,
-    "estoque_top11": {
-      "top11": [
-        {
-          "rank": 1,
-          "produto": "LUVAS",
-          "precoCusto": 15092.8,
-          "precoVenda": 27828.5,
-          "pctCusto": 9.59,
-          "pctVenda": 9.53,
-          "skus": 14
-        },
-        {
-          "rank": 2,
-          "produto": "SORO",
-          "precoCusto": 13224.96,
-          "precoVenda": 22601.27,
-          "pctCusto": 8.4,
-          "pctVenda": 7.74,
-          "skus": 7
-        },
-        {
-          "rank": 3,
-          "produto": "SERINGAS",
-          "precoCusto": 5887.43,
-          "precoVenda": 11982.72,
-          "pctCusto": 3.74,
-          "pctVenda": 4.1,
-          "skus": 16
-        },
-        {
-          "rank": 4,
-          "produto": "CATETER",
-          "precoCusto": 4556.7,
-          "precoVenda": 9235.38,
-          "pctCusto": 2.89,
-          "pctVenda": 3.16,
-          "skus": 15
-        },
-        {
-          "rank": 5,
-          "produto": "SONDA TOM CAT",
-          "precoCusto": 4156.64,
-          "precoVenda": 9095.78,
-          "pctCusto": 2.64,
-          "pctVenda": 3.12,
-          "skus": 2
-        },
-        {
-          "rank": 6,
-          "produto": "POLIGLACTINA",
-          "precoCusto": 3415.19,
-          "precoVenda": 6148.22,
-          "pctCusto": 2.17,
-          "pctVenda": 2.11,
-          "skus": 10
-        },
-        {
-          "rank": 7,
-          "produto": "ESPARADRAPO",
-          "precoCusto": 3077.91,
-          "precoVenda": 5847.29,
-          "pctCusto": 1.96,
-          "pctVenda": 2,
-          "skus": 2
-        },
-        {
-          "rank": 8,
-          "produto": "TUBOS COLETA",
-          "precoCusto": 2785.74,
-          "precoVenda": 5338.23,
-          "pctCusto": 1.77,
-          "pctVenda": 1.83,
-          "skus": 8
-        },
-        {
-          "rank": 9,
-          "produto": "FIO NYLON",
-          "precoCusto": 2137.81,
-          "precoVenda": 4058.8,
-          "pctCusto": 1.36,
-          "pctVenda": 1.39,
-          "skus": 14
-        },
-        {
-          "rank": 10,
-          "produto": "COMPRESSA GAZE",
-          "precoCusto": 1854.84,
-          "precoVenda": 3543.52,
-          "pctCusto": 1.18,
-          "pctVenda": 1.21,
-          "skus": 6
-        },
-        {
-          "rank": 11,
-          "produto": "EQUIPO TRANSFUSÃO",
-          "precoCusto": 1796.89,
-          "precoVenda": 3483.73,
-          "pctCusto": 1.14,
-          "pctVenda": 1.19,
-          "skus": 2
-        }
-      ],
-      "demais": {
-        "rank": null,
-        "produto": "DEMAIS",
-        "precoCusto": 99447.5,
-        "precoVenda": 182767.47,
-        "pctCusto": 63.17,
-        "pctVenda": 62.61,
-        "skus": 163
-      },
-      "total": {
-        "rank": null,
-        "produto": "TOTAL",
-        "precoCusto": 157434.41,
-        "precoVenda": 291930.91,
-        "pctCusto": 100,
-        "pctVenda": 100,
-        "skus": 259
-      },
-      "top11ShareCustoPct": 37,
-      "top11ShareVendaPct": 37
-    }
-  }
+  ]
 }
