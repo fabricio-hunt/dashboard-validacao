@@ -13,6 +13,7 @@ export const ABC_SALES_CUTOFFS = { A: 80, B: 95 } as const
 export interface ProductSalesAggregate {
   productKey: string
   productName: string
+  codigo: string
   categoria: string | null
   quantity: number
   netRevenue: number
@@ -29,6 +30,7 @@ export function aggregateSalesByProduct(items: SmartPosSaleItem[]): ProductSales
       ({
         productKey: key,
         productName: item.product?.name || key,
+        codigo: String(item.product?.alphaCode || item.product?.id || '').trim(),
         categoria: item.product?.category?.description || null,
         quantity: 0,
         netRevenue: 0,

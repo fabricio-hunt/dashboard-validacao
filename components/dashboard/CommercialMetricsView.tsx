@@ -86,6 +86,8 @@ export function CommercialMetricsView() {
   const [isLoadingStockProjection, setIsLoadingStockProjection] = useState(true)
   const [stockFilter, setStockFilter] = useState('')
 
+  const [globalFilter, setGlobalFilter] = useState('')
+
   const [goals, setGoals] = useState<SalesGoal[]>([])
   const [goalForm, setGoalForm] = useState({ yearMonth: '', amount: '', token: '' })
   const [goalFeedback, setGoalFeedback] = useState<string | null>(null)
@@ -184,6 +186,14 @@ export function CommercialMetricsView() {
 
   const handleApplyPeriod = () => loadPeriodData(period.startDate, period.endDate)
 
+  const handleGlobalFilterChange = (value: string) => {
+    setGlobalFilter(value)
+    setAbcFilter(value)
+    setStockFilter(value)
+    setClientFilter(value)
+    setInactivityFilter(value)
+  }
+
   const handleRefreshAll = useCallback(async () => {
     setIsRefreshingAll(true)
     try {
@@ -261,12 +271,17 @@ export function CommercialMetricsView() {
   )
 
   const abcRows = abcData?.rows || []
-  const filteredAbcRows = abcRows.filter((row) => row.productName.toLowerCase().includes(abcFilter.trim().toLowerCase()))
+  const filteredAbcRows = abcRows.filter(
+    (row) =>
+      row.productName.toLowerCase().includes(abcFilter.trim().toLowerCase()) ||
+      row.codigo.toLowerCase().includes(abcFilter.trim().toLowerCase())
+  )
 
   const stockProjectionRows = stockProjectionData?.rows || []
   const filteredStockRows = stockProjectionRows.filter(
     (row) =>
       row.produto.toLowerCase().includes(stockFilter.trim().toLowerCase()) ||
+      row.codigo.toLowerCase().includes(stockFilter.trim().toLowerCase()) ||
       row.categoria.toLowerCase().includes(stockFilter.trim().toLowerCase())
   )
 
@@ -283,6 +298,13 @@ export function CommercialMetricsView() {
           </p>
         </div>
         <div className="flex flex-col lg:flex-row lg:items-center gap-2.5">
+          <input
+            type="text"
+            placeholder="Buscar em todas as tabelas..."
+            value={globalFilter}
+            onChange={(e) => handleGlobalFilterChange(e.target.value)}
+            className="px-3 py-2 rounded-sap bg-sap-canvas border border-sap-hairline text-xs w-full lg:w-64"
+          />
           <PeriodFilter value={period} onChange={setPeriod} onSubmit={handleApplyPeriod} isLoading={isLoadingPeriod} />
           <button
             type="button"
@@ -374,7 +396,7 @@ export function CommercialMetricsView() {
           </span>
           <input
             type="text"
-            placeholder="Buscar produto..."
+            placeholder="Buscar produto ou código..."
             value={abcFilter}
             onChange={(e) => setAbcFilter(e.target.value)}
             className="lg:ml-auto px-2.5 py-1.5 rounded-sap bg-sap-canvas border border-sap-hairline text-xs w-full lg:w-56"
@@ -387,6 +409,7 @@ export function CommercialMetricsView() {
               <thead className="bg-sap-canvas border-b border-sap-hairline-strong text-sap-ink-meta sticky top-0">
                 <tr>
                   <th className="py-2.5 px-3 font-semibold text-center w-14">RANK</th>
+                  <th className="py-2.5 px-3 font-semibold">CÓDIGO</th>
                   <th className="py-2.5 px-3 font-semibold">PRODUTO</th>
                   <th className="py-2.5 px-3 text-right font-semibold">FATURAMENTO</th>
                   <th className="py-2.5 px-3 text-right font-semibold">% IND.</th>
@@ -398,6 +421,7 @@ export function CommercialMetricsView() {
                 {filteredAbcRows.map((row) => (
                   <tr key={row.productKey} className="hover:bg-sap-band-blue/50 transition-colors">
                     <td className="py-2 px-3 text-center font-semibold text-sap-primary tabular-nums">{row.rank}º</td>
+                    <td className="py-2 px-3 text-sap-ink-list">{row.codigo}</td>
                     <td className="py-2 px-3 font-medium text-sap-ink-body">{row.productName}</td>
                     <td className="py-2 px-3 text-right tabular-nums font-medium text-sap-ink">
                       {formatCurrency(row.netRevenue)}
@@ -421,7 +445,7 @@ export function CommercialMetricsView() {
                 ))}
                 {!isLoadingPeriod && filteredAbcRows.length === 0 && (
                   <tr>
-                    <td colSpan={6} className="py-8 text-center text-sap-ink-meta">
+                    <td colSpan={7} className="py-8 text-center text-sap-ink-meta">
                       {abcRows.length === 0
                         ? 'Nenhuma venda no período selecionado.'
                         : 'Nenhum produto encontrado para esta busca.'}
@@ -526,7 +550,7 @@ export function CommercialMetricsView() {
           </div>
           <input
             type="text"
-            placeholder="Buscar produto ou categoria..."
+            placeholder="Buscar produto, código ou categoria..."
             value={stockFilter}
             onChange={(e) => setStockFilter(e.target.value)}
             className="lg:ml-auto px-2.5 py-1.5 rounded-sap bg-sap-canvas border border-sap-hairline text-xs w-full lg:w-56"
@@ -537,6 +561,7 @@ export function CommercialMetricsView() {
           <table className="w-full text-left text-xs border-collapse">
             <thead className="bg-sap-canvas border-b border-sap-hairline-strong text-sap-ink-meta sticky top-0">
               <tr>
+                <th className="py-2.5 px-3 font-semibold">CÓDIGO</th>
                 <th className="py-2.5 px-3 font-semibold">PRODUTO</th>
                 <th className="py-2.5 px-3 font-semibold">CATEGORIA</th>
                 <th className="py-2.5 px-3 text-right font-semibold">ESTOQUE ATUAL</th>
@@ -551,6 +576,7 @@ export function CommercialMetricsView() {
             <tbody className="divide-y divide-sap-hairline">
               {filteredStockRows.map((row) => (
                 <tr key={row.codigo} className="hover:bg-sap-band-blue/50 transition-colors">
+                  <td className="py-2 px-3 text-sap-ink-list">{row.codigo}</td>
                   <td className="py-2 px-3 font-medium text-sap-ink-body">{row.produto}</td>
                   <td className="py-2 px-3 text-sap-ink-list">{row.categoria}</td>
                   <td className="py-2 px-3 text-right tabular-nums text-sap-ink-list">{formatNumber(row.estoqueAtual)}</td>
@@ -586,7 +612,7 @@ export function CommercialMetricsView() {
               ))}
               {!isLoadingStockProjection && filteredStockRows.length === 0 && (
                 <tr>
-                  <td colSpan={9} className="py-8 text-center text-sap-ink-meta">
+                  <td colSpan={10} className="py-8 text-center text-sap-ink-meta">
                     {stockProjectionRows.length === 0
                       ? 'Nenhum produto em risco de ruptura nos próximos 60 dias.'
                       : 'Nenhum produto encontrado para esta busca.'}
@@ -595,7 +621,7 @@ export function CommercialMetricsView() {
               )}
               {isLoadingStockProjection && (
                 <tr>
-                  <td colSpan={9} className="py-8 text-center text-sap-ink-meta">
+                  <td colSpan={10} className="py-8 text-center text-sap-ink-meta">
                     Carregando...
                   </td>
                 </tr>
