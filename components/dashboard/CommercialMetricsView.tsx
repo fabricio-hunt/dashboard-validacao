@@ -22,6 +22,7 @@ import { KpiCard } from '@/components/ui/KpiCard'
 import { Sparkline } from '@/components/ui/Sparkline'
 import { PeriodFilter, PeriodFilterValue } from '@/components/dashboard/PeriodFilter'
 import { ClientPurchaseBehaviorRow, MonthBucket } from '@/lib/metrics/clientPurchaseBehavior'
+import { ProductItem } from '@/types/inventory'
 import {
   ClientInactivityResponse,
   ClientPurchaseBehaviorResponse,
@@ -87,6 +88,9 @@ export function CommercialMetricsView() {
   const [stockFilter, setStockFilter] = useState('')
 
   const [globalFilter, setGlobalFilter] = useState('')
+  const [catalogFallbackRows, setCatalogFallbackRows] = useState<ProductItem[]>([])
+  const [isLoadingCatalogFallback, setIsLoadingCatalogFallback] = useState(false)
+  const [catalogFallbackError, setCatalogFallbackError] = useState<string | null>(null)
 
   const [goals, setGoals] = useState<SalesGoal[]>([])
   const [goalForm, setGoalForm] = useState({ yearMonth: '', amount: '', token: '' })
@@ -285,6 +289,36 @@ export function CommercialMetricsView() {
       row.categoria.toLowerCase().includes(stockFilter.trim().toLowerCase())
   )
 
+  // A busca global só cobre as tabelas de vendas do período e de risco de ruptura. Quando
+  // nenhuma delas tem resultado, consulta o catálogo completo (mesma fonte de DataGridPro) para
+  // avisar o usuário se o produto existe mas está fora do escopo dessas tabelas.
+  useEffect(() => {
+    const query = globalFilter.trim()
+    const tablesLoaded = !isLoadingPeriod && !isLoadingStockProjection
+    if (!query || !tablesLoaded || filteredAbcRows.length > 0 || filteredStockRows.length > 0) {
+      setCatalogFallbackRows([])
+      setCatalogFallbackError(null)
+      return
+    }
+
+    const timer = setTimeout(async () => {
+      setIsLoadingCatalogFallback(true)
+      setCatalogFallbackError(null)
+      try {
+        const res = await fetch(`/api/inventory?q=${encodeURIComponent(query)}`, { cache: 'no-store' })
+        if (!res.ok) throw new Error(`HTTP ${res.status}`)
+        const json = await res.json()
+        setCatalogFallbackRows(((json.items || []) as ProductItem[]).slice(0, 20))
+      } catch {
+        setCatalogFallbackError('Não foi possível consultar o catálogo completo de produtos.')
+      } finally {
+        setIsLoadingCatalogFallback(false)
+      }
+    }, 300)
+
+    return () => clearTimeout(timer)
+  }, [globalFilter, isLoadingPeriod, isLoadingStockProjection, filteredAbcRows.length, filteredStockRows.length])
+
   return (
     <div className="space-y-6">
       <section className="bg-sap-band-blue border border-sap-primary/15 px-5 py-4 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
@@ -317,6 +351,34 @@ export function CommercialMetricsView() {
           </button>
         </div>
       </section>
+
+      {isLoadingCatalogFallback && (
+        <div className="px-4 py-2.5 text-xs text-sap-ink-meta">Consultando catálogo completo de produtos...</div>
+      )}
+
+      {catalogFallbackError && (
+        <div className="px-4 py-2.5 rounded-sap bg-rose-50 border border-rose-300 text-xs text-rose-800">{catalogFallbackError}</div>
+      )}
+
+      {catalogFallbackRows.length > 0 && (
+        <div className="px-4 py-3 rounded-sap bg-sap-chrome border border-sap-hairline text-xs text-sap-ink-body space-y-2">
+          <div className="flex items-start gap-2">
+            <Info className="h-4 w-4 text-sap-primary shrink-0 mt-0.5" />
+            <span>
+              Encontrado no catálogo de produtos, mas fora do escopo das tabelas abaixo (sem venda no período
+              selecionado e sem risco de ruptura de estoque):
+            </span>
+          </div>
+          <ul className="space-y-1 pl-6 list-disc">
+            {catalogFallbackRows.map((p) => (
+              <li key={p.id}>
+                <span className="font-medium">{p.codigo}</span> — {p.produto} · estoque atual:{' '}
+                {formatNumber(p.estoque)} · categoria: {p.categoria}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
 
       {unavailableNotice && (
         <div className="flex items-center gap-2.5 px-4 py-2.5 rounded-sap bg-sap-chrome border border-sap-hairline text-xs text-sap-ink-body">
