@@ -361,10 +361,10 @@ export function CommercialMetricsView() {
       )}
 
       {catalogFallbackRows.length > 0 && (
-        <div className="px-4 py-3 rounded-sap bg-sap-chrome border border-sap-hairline text-xs text-sap-ink-body space-y-2">
+        <div className="px-4 py-3 rounded-sap bg-rose-50 border-2 border-rose-400 text-xs text-rose-900 space-y-2">
           <div className="flex items-start gap-2">
-            <Info className="h-4 w-4 text-sap-primary shrink-0 mt-0.5" />
-            <span>
+            <Info className="h-4 w-4 text-rose-600 shrink-0 mt-0.5" />
+            <span className="font-medium">
               Encontrado no catálogo de produtos, mas fora do escopo das tabelas abaixo (sem venda no período
               selecionado e sem risco de ruptura de estoque):
             </span>
