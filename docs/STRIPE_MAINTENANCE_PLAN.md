@@ -1,6 +1,6 @@
 # Planejamento: Pagamentos & Assinatura Recorrente via Stripe no MedStock BI
 
-> **Status:** Planejamento salvo / Aguardando retorno do cliente para definição de valores, periodicidade e prazos.
+> **Status:** Implementado. Valores, periodicidade e prazos definidos (ver seção 5).
 
 ---
 
@@ -31,10 +31,12 @@ O objetivo é viabilizar cobranças para a **manutenção contínua do dashboard
 *(Modelo já documentado e versionado no repositório em `.env.example`).*
 
 ### 2.3. Dependências de Software
-- Instalação dos pacotes oficiais no Next.js:
+- Pacotes instalados:
   ```bash
-  npm install stripe @stripe/stripe-js
+  npm install stripe @upstash/redis
   ```
+  `@stripe/stripe-js` não é usado: o fluxo é 100% redirecionamento para a Checkout hospedada pela
+  Stripe (`session.url`), sem Stripe Elements embutido no dashboard.
 
 ---
 
@@ -70,31 +72,42 @@ O objetivo é viabilizar cobranças para a **manutenção contínua do dashboard
 
 ---
 
-## 4. Estrutura de Arquivos a Ser Criada
+## 4. Estrutura de Arquivos Implementada
 
 ```
 lib/
-└── stripe/
-    ├── stripeServer.ts          # Inicialização segura do SDK Stripe no Node.js
-    └── subscriptionPlan.ts      # Configuração dos planos e benefícios
+├── stripe/
+│   ├── stripeServer.ts          # Singleton do SDK Stripe (server-only)
+│   └── subscriptionPlan.ts      # Valor, moeda, dia de vencimento e janela de alerta
+└── billing/
+    ├── billingDateMath.ts       # Datas puras (vencimento dia 30, clamp de fim de mês, BRT)
+    ├── billingStore.ts          # Leitura/escrita do estado de cobrança no Upstash Redis
+    ├── billingStatus.ts         # Deriva ok/warning/blocked a partir do registro + hoje
+    └── adminBypass.ts           # Verificação do cookie de bypass do administrador
 app/
 └── api/
+    ├── billing/
+    │   ├── checkout/route.ts        # Cria a Checkout Session do ciclo atual (cartão + Pix)
+    │   ├── status/route.ts          # Health-check manual do status de cobrança
+    │   └── admin-bypass/route.ts    # Libera acesso ao dono do projeto via token secreto
     └── stripe/
-        ├── checkout/route.ts    # Inicia a sessão de pagamento
-        ├── portal/route.ts      # Redireciona para o Portal do Cliente
-        └── webhook/route.ts     # Recebe confirmação de pagamento
+        └── webhook/route.ts         # Confirma pagamento e avança o ciclo (idempotente)
 components/
-└── dashboard/
-    ├── SubscriptionModal.tsx    # Modal com os planos e botão de checkout
-    └── MaintenanceBadge.tsx     # Indicador visual no Header (Manutenção Ativa)
+└── billing/
+    ├── BillingGate.tsx           # Ponto único de bloqueio, usado em app/layout.tsx
+    ├── BillingBlockedScreen.tsx  # Tela cheia exibida quando a mensalidade está vencida
+    └── BillingWarningModal.tsx   # Pop-up não bloqueante 5 dias antes do vencimento
 ```
 
 ---
 
-## 5. Próximos Passos (Aguardando Definição do Cliente)
+## 5. Decisões Finais
 
-- [ ] **Definição de Valores:** Alinhar com o cliente o valor da mensalidade de manutenção (ex.: R$ 199, R$ 290 ou R$ 450).
-- [ ] **Periodicidade:** Mensal, trimestral ou anual com desconto.
-- [ ] **Data de Vencimento:** Dia fixo no mês para a cobrança automática.
-- [ ] **Criação do Produto na Stripe:** Configurar o plano com o valor acordado e obter o `PRICE_ID`.
-- [ ] **Implementação no Código:** Criar as rotas e a interface assim que os valores forem aprovados.
+- **Valor:** R$ 95,00/mês (fixo no código, `lib/stripe/subscriptionPlan.ts`, via `price_data` inline — sem Price pré-cadastrado na Stripe).
+- **Periodicidade e vencimento:** Mensal, todo dia 30. Em meses mais curtos (fevereiro), o vencimento é ajustado para o último dia do mês (28 ou 29).
+- **Alerta:** Pop-up não bloqueante 5 dias antes do vencimento (`components/billing/BillingWarningModal.tsx`).
+- **Bloqueio por inadimplência:** Após o vencimento sem pagamento confirmado, o dashboard inteiro é substituído por uma tela amigável de cobrança (`components/billing/BillingBlockedScreen.tsx`), aplicado no layout raiz (`app/layout.tsx` via `components/billing/BillingGate.tsx`).
+- **Métodos de pagamento:** Cartão e Pix, oferecidos em cada ciclo. Como a Stripe não permite débito automático recorrente via Pix, **não é usado o objeto nativo "Subscription"** — cada ciclo gera uma nova Checkout Session em modo `payment` (pagamento único de R$95), com o Customer ID reaproveitado entre ciclos para permitir cartão salvo.
+- **Armazenamento do status de cobrança:** Upstash Redis (integração Vercel), não o padrão de JSON commitado no GitHub usado pelos demais dados — evita commits/redeploys a cada webhook.
+- **Acesso do administrador:** Bypass via cookie, liberado por uma rota secreta (`/api/billing/admin-bypass?token=...`), para o dono do projeto continuar acessando o painel mesmo com a cobrança vencida.
+- **Implementação:** ver `lib/stripe/`, `lib/billing/`, `app/api/billing/`, `app/api/stripe/webhook/`, `components/billing/`.

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import './globals.css'
+import { BillingGate } from '@/components/billing/BillingGate'
 
 export const metadata: Metadata = {
   title: 'MedStock BI | Gestão Executiva de Estoque, Vendas e Capital',
@@ -38,7 +39,7 @@ export default function RootLayout({
         />
       </head>
       <body className="font-['Inter',system-ui,-apple-system,sans-serif] bg-sap-canvas text-sap-ink-body antialiased selection:bg-sap-band-blue selection:text-sap-primary-deep min-h-screen">
-        {children}
+        <BillingGate>{children}</BillingGate>
       </body>
     </html>
   )
