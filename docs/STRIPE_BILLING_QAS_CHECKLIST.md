@@ -6,37 +6,32 @@
 
 ## 1. Configuração de ambiente (bloqueante — nada funciona sem isso)
 
-- [ ] **Conta Stripe Brasil** criada/ativa (modo teste é suficiente para QAS), com **Pix habilitado** nos métodos de pagamento.
-- [ ] Gerar chaves de **teste** da Stripe e preencher no ambiente de QAS:
-  - [ ] `STRIPE_SECRET_KEY` (`sk_test_...`)
-- [ ] **Integração de Redis (Upstash)** conectada ao projeto na Vercel (ou conta Upstash própria), com as variáveis preenchidas no ambiente de QAS:
-  - [ ] `UPSTASH_REDIS_REST_URL` / `UPSTASH_REDIS_REST_TOKEN` **ou** `KV_REST_API_URL` / `KV_REST_API_TOKEN`
-  - [ ] Confirmar que é um banco **separado do de produção** (para não misturar status de cobrança de teste com o real).
-- [ ] **Webhook da Stripe** registrado apontando para a URL de QAS (`https://<qas>/api/stripe/webhook`), e o `whsec_...` gerado copiado para `STRIPE_WEBHOOK_SECRET`.
-  - [ ] Eventos assinados: `checkout.session.completed` e `checkout.session.async_payment_succeeded`.
-- [ ] `BILLING_ADMIN_BYPASS_TOKEN` definido com um valor próprio (não usar o `test-secret-123` usado nos testes locais) e guardado só com o responsável pelo projeto.
-- [ ] Confirmar que as variáveis acima estão no **Environment correto da Vercel** (Preview/QAS, não só Production), se o QAS for um deployment da própria Vercel.
+- [x] **Conta Stripe Brasil** ativa, modo teste (`acct_1TXlVb59F9NsOrEn` / easys.com.br), Pix e cartão habilitados (confirmado via `GET /v1/account`, 2026-12-12).
+- [x] `STRIPE_SECRET_KEY` de teste (`sk_test_...`) gravada em **Preview** (tipo Secret) e **Development** (tipo Config, puxada para `.env.local`) via `vercel env add`, 2026-12-12.
+- [x] **Stripe CLI local reautenticado** na mesma conta/sandbox do MCP (`acct_1TXlVb59F9NsOrEn`) — estava logado numa conta diferente (`acct_1TXlWO8HPH6aamGG`), corrigido com `stripe login --complete-reauth` + `stripe switch`.
+- [x] **Redis (Upstash)**: descoberto que Preview e Production compartilham a **mesma instância** (`upstash-kv-teal-garden`, uma única integração Vercel) — não há banco separado. Resolvido isolando a *chave* dentro do mesmo Redis: `lib/billing/billingStore.ts` agora usa `billing:maintenance:<VERCEL_ENV>` fora de produção (`billing:maintenance` sem sufixo continua intocado em produção). Confirmado em Preview: `GET /api/billing/status` retornou cold-start (`mode: "ok"`, `dueDate` de hoje), não o registro real de produção.
+- [ ] **Webhook da Stripe** registrado apontando para a URL de QAS/Preview — **bloqueado**: o Preview da Vercel está atrás de Deployment Protection (SSO), que rejeita a entrega de webhooks reais da Stripe (confirmado: `curl` nu retorna 302; só o navegador autenticado passa). Precisa de "Protection Bypass for Automation" nas configurações do projeto (Settings → Deployment Protection) antes de registrar o webhook — ação pendente, decidida por enquanto como **não prioritária** (ver item 2).
+  - [x] Localmente, `stripe listen --forward-to localhost:3000/api/stripe/webhook --events checkout.session.completed,checkout.session.async_payment_succeeded` funciona e gerou `whsec_...`, já em `.env.local`.
+- [ ] `BILLING_ADMIN_BYPASS_TOKEN` ainda não definido (não testado nesta sessão).
+- [x] Confirmado que as vars de Stripe/Redis vivem nos Environments corretos da Vercel (`vercel env ls`).
 
 ---
 
 ## 2. Testes funcionais a executar em QAS
 
-- [ ] **Carregamento normal**: sem nenhum registro de cobrança ainda (cold start), o dashboard abre normalmente (sem bloqueio).
-- [ ] **Alerta de 5 dias**: forçar `dueDate` para "hoje + 5" no Redis e confirmar que o pop-up de aviso aparece, com o botão "Pagar agora" funcionando.
-  - [ ] Fechar o pop-up e confirmar que ele **não reaparece** ao navegar entre páginas na mesma sessão do navegador.
-- [ ] **Pagamento com cartão**: usar o cartão de teste `4242 4242 4242 4242`; confirmar que o webhook `checkout.session.completed` chega, o ciclo avança (`dueDate` empurrado para o próximo mês) e o acesso continua liberado.
-- [ ] **Pagamento com Pix**: completar o Pix de teste no Checkout; confirmar que **só** `checkout.session.async_payment_succeeded` avança o ciclo (ou seja, testar também que, se o Pix de teste **não** for concluído, o `checkout.session.completed` isolado **não** desbloqueia nada).
-- [ ] **Vencimento sem pagamento**: forçar `dueDate` para "hoje - 1" no Redis; confirmar que a tela inteira é substituída pela mensagem amigável de cobrança, em qualquer página do dashboard.
-  - [ ] Confirmar que o botão "Pagar agora" da tela de bloqueio funciona.
-  - [ ] Confirmar que "Já pagou? Verificar novamente" recarrega a página.
-- [ ] **Idempotência do webhook**: reenviar o mesmo evento (`stripe events resend <id>` ou reenvio pelo Dashboard da Stripe) e confirmar que o ciclo **não** avança duas vezes.
-- [ ] **Bypass do administrador**:
-  - [ ] Token errado em `/api/billing/admin-bypass?token=...` → 404.
-  - [ ] Token correto → cookie definido, acesso liberado mesmo com `dueDate` vencida.
-  - [ ] Em outro navegador/aba anônima (sem o cookie), confirmar que o bloqueio continua valendo normalmente.
-- [ ] **Assinatura do webhook**: enviar uma requisição com `stripe-signature` inválida para `/api/stripe/webhook` e confirmar resposta `400` (garante que o corpo bruto está sendo validado corretamente).
-- [ ] **Falha de infraestrutura**: remover temporariamente as credenciais do Redis em QAS e confirmar que o dashboard **continua abrindo normalmente** (falha aberta), em vez de quebrar — já verificado localmente, mas vale confirmar também em QAS.
-- [ ] `npm test` e `npm run build` passando no ambiente de QAS (sanity check de que nada ficou amarrado a variáveis locais).
+- [x] **Carregamento normal**: sem nenhum registro de cobrança ainda (cold start), o dashboard abre normalmente (sem bloqueio). Confirmado em Preview (`/api/billing/status` → `mode: "ok"`) e localmente (fail-open sem Redis).
+- [x] **Alerta de 5 dias / hoje**: validado visualmente (rota temporária local, removida depois) — pop-up aparece com os dois textos ("vencendo em N dias" / "vencendo hoje"), botão "Pagar agora" dispara o fetch certo.
+  - [x] Fechar o pop-up (X) e confirmar que ele **não reaparece** ao renavegar na mesma sessão (sessionStorage) — confirmado.
+- [ ] **Pagamento com cartão** (`4242 4242 4242 4242`): **bloqueado** — precisa do webhook real chegando no Preview, e o Preview está atrás de Deployment Protection (ver seção 1). Pendente até resolver o bypass ou testar em um ambiente sem proteção.
+- [ ] **Pagamento com Pix**: mesmo bloqueio acima.
+- [x] **Vencimento sem pagamento**: validado visualmente — tela cheia substitui o dashboard, texto e valor corretos.
+  - [x] Botão "Pagar agora" funciona (testado sem Redis/produção real: dispara o fetch, mostra "Redirecionando...", e no erro mostra a mensagem amigável — ver bug corrigido na seção 1).
+  - [ ] "Já pagou? Verificar novamente" (reload) — não testado explicitamente, é um `window.location.reload()` trivial.
+- [ ] **Idempotência do webhook**: pendente (depende do bypass de Deployment Protection).
+- [ ] **Bypass do administrador**: não testado nesta sessão.
+- [x] **Assinatura do webhook**: `stripe-signature` inválida para `/api/stripe/webhook` → confirmado `400` localmente.
+- [x] **Falha de infraestrutura**: confirmado localmente (sem Redis configurado) que o dashboard abre normalmente (fail-open) — **e** que `/api/billing/checkout` agora retorna erro genérico em pt-BR em vez de vazar a mensagem técnica do Redis (bug encontrado e corrigido nesta sessão, ver `app/api/billing/checkout/route.ts`).
+- [x] `npm test` (101/101) e `npm run build` passando localmente após as correções.
 
 ---
 
@@ -45,7 +40,8 @@
 - [ ] **Ponto de entrada do primeiro pagamento**: hoje só existe botão "Pagar agora" dentro do pop-up de aviso e da tela de bloqueio. Não há um botão "Plano & Manutenção" sempre visível no dashboard (como o plano original previa). Decidir se isso é suficiente ou se vale adicionar um atalho permanente no header.
 - [ ] **Feedback pós-pagamento**: o retorno do Checkout usa `?pagamento=sucesso` / `?pagamento=cancelado` na URL, mas não há nenhum toast/mensagem visual tratando esse parâmetro hoje — o usuário só percebe que deu certo quando o acesso é liberado. Decidir se vale um toast de confirmação (reaproveitando o padrão já usado em `DashboardShell.tsx`).
 - [ ] **Canal de aviso além do pop-up**: conforme solicitado, o alerta é só na tela (pop-up). Confirmar que não é necessário nenhum aviso por e-mail/WhatsApp como reforço caso o cliente não abra o dashboard nos 5 dias antes do vencimento.
-- [ ] **Validação visual em navegador real**: os fluxos foram validados via `curl`/testes automatizados; ainda falta um clique-a-clique visual (desktop e mobile) das duas telas novas (`BillingBlockedScreen`, `BillingWarningModal`) para revisar espaçamento, responsividade e legibilidade.
+- [x] **Validação visual em navegador real (desktop)**: feita em 2026-12-12 via rota de preview temporária e local (removida após o teste). Layout, textos e botões ok. Viewport mobile não pôde ser verificado de verdade (a ferramenta de resize de janela usada não aplicou), fica pendente um teste mobile real.
+- [ ] **Deployment Protection (SSO) no Preview**: bloqueia a entrega de webhooks reais da Stripe. Decidir se vale habilitar "Protection Bypass for Automation" nas configurações do projeto (Settings → Deployment Protection) para permitir testes de ponta a ponta em Preview, ou se os testes de cartão/Pix/idempotência só serão feitos depois, direto em produção.
 
 ---
 
