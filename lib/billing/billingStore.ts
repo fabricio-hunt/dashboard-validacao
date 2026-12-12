@@ -8,7 +8,14 @@
 import { Redis } from '@upstash/redis'
 import { currentCycleDueDate, nextCycleDueDate } from '@/lib/billing/billingDateMath'
 
-const BILLING_RECORD_KEY = 'billing:maintenance'
+/**
+ * Preview and Development share the same Vercel KV/Upstash instance as Production (one Redis
+ * Marketplace integration, not one per environment), so the key is namespaced outside of
+ * production to keep QAS/dev testing from reading or overwriting the real client's billing
+ * record. Production keeps the original unsuffixed key — no migration needed.
+ */
+const ENVIRONMENT_KEY_SUFFIX = (process.env.VERCEL_ENV ?? 'development') !== 'production' ? `:${process.env.VERCEL_ENV ?? 'development'}` : ''
+const BILLING_RECORD_KEY = `billing:maintenance${ENVIRONMENT_KEY_SUFFIX}`
 const MAX_PROCESSED_EVENT_IDS = 50
 
 export interface BillingRecord {
