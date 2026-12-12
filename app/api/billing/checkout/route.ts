@@ -43,7 +43,10 @@ export async function POST(req: NextRequest) {
 
     return NextResponse.json({ url: session.url }, { headers: NO_STORE_HEADERS })
   } catch (err: unknown) {
-    const message = err instanceof Error ? err.message : 'Erro ao iniciar o pagamento.'
-    return NextResponse.json({ message }, { status: 500, headers: NO_STORE_HEADERS })
+    console.error('[billing/checkout] Falha ao criar a sessão de pagamento:', err)
+    return NextResponse.json(
+      { message: 'Não foi possível iniciar o pagamento. Tente novamente em instantes.' },
+      { status: 500, headers: NO_STORE_HEADERS }
+    )
   }
 }
