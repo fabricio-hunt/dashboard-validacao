@@ -17,6 +17,7 @@ function formatDueDateBr(iso: string): string {
  */
 export function BillingDueBadge() {
   const [dueDate, setDueDate] = useState<string | null>(null)
+  const [isRedirecting, setIsRedirecting] = useState(false)
 
   useEffect(() => {
     let cancelled = false
@@ -31,11 +32,32 @@ export function BillingDueBadge() {
     }
   }, [])
 
+  async function handleClick() {
+    if (isRedirecting) return
+    setIsRedirecting(true)
+    try {
+      const res = await fetch('/api/billing/checkout', { method: 'POST' })
+      const data = (await res.json()) as { url?: string; message?: string }
+      if (!res.ok || !data.url) {
+        throw new Error(data.message || 'Não foi possível iniciar o pagamento.')
+      }
+      window.location.href = data.url
+    } catch {
+      setIsRedirecting(false)
+    }
+  }
+
   if (!dueDate) return null
 
   return (
-    <span className="hidden sm:inline-block shrink-0 px-2 py-0.5 rounded-[4px] text-[11px] font-medium bg-sap-band-blue text-sap-primary-deep border border-sap-primary/20 whitespace-nowrap">
-      Pagamento vence em {formatDueDateBr(dueDate)}
-    </span>
+    <button
+      type="button"
+      onClick={handleClick}
+      disabled={isRedirecting}
+      className="hidden sm:inline-block shrink-0 px-2 py-0.5 rounded-[4px] text-[11px] font-medium bg-sap-band-blue text-sap-primary-deep border border-sap-primary/20 whitespace-nowrap hover:bg-sap-primary/10 transition-colors disabled:opacity-60"
+      title="Pagar a manutenção agora"
+    >
+      {isRedirecting ? 'Redirecionando...' : `Pagamento vence em ${formatDueDateBr(dueDate)}`}
+    </button>
   )
 }
