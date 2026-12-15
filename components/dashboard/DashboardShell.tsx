@@ -280,7 +280,7 @@ export function DashboardShell({
 
       {/* Andar 2 do Chrome SAP: Trilho de Abas */}
       <div className="bg-sap-canvas border-b border-sap-hairline">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <nav className="flex space-x-2 sm:space-x-5 overflow-x-auto no-scrollbar">
             {tabs.map((tab) => {
               const Icon = tab.icon
@@ -330,7 +330,12 @@ export function DashboardShell({
               <ArrowUpRight className="h-3.5 w-3.5 opacity-60" />
             </Link>
           </nav>
+        </div>
+      </div>
 
+      {/* Faixa própria para o indicador de cobrança — não disputa espaço com as abas nem o header */}
+      <div className="bg-sap-canvas border-b border-sap-hairline">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1.5 flex justify-end">
           <BillingDueBadge />
         </div>
       </div>
