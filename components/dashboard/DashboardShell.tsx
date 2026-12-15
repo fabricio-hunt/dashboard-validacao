@@ -13,6 +13,7 @@ import {
   ArrowUpRight,
 } from 'lucide-react'
 import { Header } from '@/components/layout/Header'
+import { BillingDueBadge } from '@/components/billing/BillingDueBadge'
 import { QuickAlertsBar } from '@/components/dashboard/QuickAlertsBar'
 import { ExecutiveView } from '@/components/dashboard/ExecutiveView'
 import { RankingsTop11View } from '@/components/dashboard/RankingsTop11View'
@@ -279,7 +280,7 @@ export function DashboardShell({
 
       {/* Andar 2 do Chrome SAP: Trilho de Abas */}
       <div className="bg-sap-canvas border-b border-sap-hairline">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
           <nav className="flex space-x-2 sm:space-x-5 overflow-x-auto no-scrollbar">
             {tabs.map((tab) => {
               const Icon = tab.icon
@@ -329,6 +330,8 @@ export function DashboardShell({
               <ArrowUpRight className="h-3.5 w-3.5 opacity-60" />
             </Link>
           </nav>
+
+          <BillingDueBadge />
         </div>
       </div>
 
