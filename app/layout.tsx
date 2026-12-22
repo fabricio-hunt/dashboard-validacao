@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import './globals.css'
-import { ProjectNotApprovedScreen } from '@/components/access/ProjectNotApprovedScreen'
+import { BillingGate } from '@/components/billing/BillingGate'
 
 export const metadata: Metadata = {
   title: 'MedStock BI | Gestão Executiva de Estoque, Vendas e Capital',
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 }
 
 export default function RootLayout({
-  children: _children,
+  children,
 }: {
   children: React.ReactNode
 }) {
@@ -39,7 +39,7 @@ export default function RootLayout({
         />
       </head>
       <body className="font-['Inter',system-ui,-apple-system,sans-serif] bg-sap-canvas text-sap-ink-body antialiased selection:bg-sap-band-blue selection:text-sap-primary-deep min-h-screen">
-        <ProjectNotApprovedScreen />
+        <BillingGate>{children}</BillingGate>
       </body>
     </html>
   )
