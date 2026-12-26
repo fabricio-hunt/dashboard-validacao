@@ -7,6 +7,7 @@
  */
 import { Redis } from '@upstash/redis'
 import { currentCycleDueDate, nextCycleDueDate } from '@/lib/billing/billingDateMath'
+import { paymentMatchesCurrentDueDate } from '@/lib/billing/paymentDueDateGuard'
 
 /**
  * Preview and Development share the same Vercel KV/Upstash instance as Production (one Redis
@@ -17,6 +18,10 @@ import { currentCycleDueDate, nextCycleDueDate } from '@/lib/billing/billingDate
 const ENVIRONMENT_KEY_SUFFIX = (process.env.VERCEL_ENV ?? 'development') !== 'production' ? `:${process.env.VERCEL_ENV ?? 'development'}` : ''
 const BILLING_RECORD_KEY = `billing:maintenance${ENVIRONMENT_KEY_SUFFIX}`
 const MAX_PROCESSED_EVENT_IDS = 50
+
+export function getBillingRecordKey(): string {
+  return BILLING_RECORD_KEY
+}
 
 export interface BillingRecord {
   status: 'pending' | 'paid' | 'overdue'
@@ -96,7 +101,8 @@ export async function applyPaymentConfirmed(input: {
   eventId: string
   customerId: string | null
   paidAt: string
-}): Promise<'applied' | 'duplicate'> {
+  sessionDueDate: string | null
+}): Promise<'applied' | 'duplicate' | 'ignored'> {
   const record = await ensureBillingRecordInitialized()
 
   if (record.processedEventIds.includes(input.eventId)) {
@@ -104,6 +110,14 @@ export async function applyPaymentConfirmed(input: {
   }
 
   const processedEventIds = [...record.processedEventIds, input.eventId].slice(-MAX_PROCESSED_EVENT_IDS)
+
+  if (!paymentMatchesCurrentDueDate(record.dueDate, input.sessionDueDate)) {
+    await saveBillingRecord({
+      ...record,
+      processedEventIds,
+    })
+    return 'ignored'
+  }
 
   await saveBillingRecord({
     ...record,
@@ -116,4 +130,47 @@ export async function applyPaymentConfirmed(input: {
   })
 
   return 'applied'
+}
+
+export type DueDateMigrationResult = 'applied' | 'already_migrated' | 'unexpected_state'
+
+/**
+ * Moves the stored due date from one cycle to another without advancing payment state.
+ * Idempotent: a second call with the same target is a no-op. Refuses to write if the
+ * current due date is neither the expected source nor the already-migrated target.
+ */
+export async function migrateDueDate(input: {
+  from: string
+  to: string
+  reason: string
+}): Promise<{ result: DueDateMigrationResult; before: BillingRecord | null; after: BillingRecord | null }> {
+  const before = await getBillingRecord()
+  if (!before) {
+    return { result: 'unexpected_state', before, after: before }
+  }
+  if (before.dueDate === input.to) {
+    return { result: 'already_migrated', before, after: before }
+  }
+  if (before.dueDate !== input.from) {
+    return { result: 'unexpected_state', before, after: before }
+  }
+  if (before.status === 'paid' && before.paidThroughDueDate === input.from) {
+    return { result: 'unexpected_state', before, after: before }
+  }
+
+  const after: BillingRecord = {
+    ...before,
+    status: 'pending',
+    dueDate: input.to,
+    updatedAt: new Date().toISOString(),
+  }
+  await saveBillingRecord(after)
+  console.info('[billing] due date migrated', {
+    reason: input.reason,
+    from: input.from,
+    to: input.to,
+    previousDueDate: before.dueDate,
+    previousStatus: before.status,
+  })
+  return { result: 'applied', before, after }
 }

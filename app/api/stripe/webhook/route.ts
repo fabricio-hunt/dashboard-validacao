@@ -34,11 +34,19 @@ export async function POST(req: NextRequest) {
     if (event.type === 'checkout.session.completed' || event.type === 'checkout.session.async_payment_succeeded') {
       const session = event.data.object as Stripe.Checkout.Session
       if (session.payment_status === 'paid') {
-        await applyPaymentConfirmed({
+        const result = await applyPaymentConfirmed({
           eventId: event.id,
           customerId: typeof session.customer === 'string' ? session.customer : null,
           paidAt: new Date(session.created * 1000).toISOString(),
+          sessionDueDate: session.metadata?.dueDate ?? null,
         })
+        if (result === 'ignored') {
+          console.warn('[stripe/webhook] Pagamento ignorado: dueDate da sessão não confere com o ciclo vigente.', {
+            eventId: event.id,
+            sessionId: session.id,
+            sessionDueDate: session.metadata?.dueDate ?? null,
+          })
+        }
       }
     }
 

@@ -80,9 +80,10 @@ lib/
 │   ├── stripeServer.ts          # Singleton do SDK Stripe (server-only)
 │   └── subscriptionPlan.ts      # Valor, moeda, dia de vencimento e janela de alerta
 └── billing/
-    ├── billingDateMath.ts       # Datas puras (vencimento dia 30, clamp de fim de mês, BRT)
+    ├── billingDateMath.ts       # Datas puras (vencimento dia 18, clamp de fim de mês, BRT)
     ├── billingStore.ts          # Leitura/escrita do estado de cobrança no Upstash Redis
     ├── billingStatus.ts         # Deriva ok/warning/blocked a partir do registro + hoje
+    ├── paymentDueDateGuard.ts   # Recusa webhook de Checkout de um ciclo já cancelado
     └── adminBypass.ts           # Verificação do cookie de bypass do administrador
 app/
 └── api/
@@ -104,10 +105,11 @@ components/
 ## 5. Decisões Finais
 
 - **Valor:** R$ 95,00/mês (fixo no código, `lib/stripe/subscriptionPlan.ts`, via `price_data` inline — sem Price pré-cadastrado na Stripe).
-- **Periodicidade e vencimento:** Mensal, todo dia 30. Em meses mais curtos (fevereiro), o vencimento é ajustado para o último dia do mês (28 ou 29).
+- **Periodicidade e vencimento:** Mensal, todo dia 18. A primeira cobrança neste calendário é 18/01/2027; o ciclo de 30/12/2026 foi cancelado. O valor permanece R$ 95,00.
 - **Alerta:** Pop-up não bloqueante 5 dias antes do vencimento (`components/billing/BillingWarningModal.tsx`).
 - **Bloqueio por inadimplência:** Após o vencimento sem pagamento confirmado, o dashboard inteiro é substituído por uma tela amigável de cobrança (`components/billing/BillingBlockedScreen.tsx`), aplicado no layout raiz (`app/layout.tsx` via `components/billing/BillingGate.tsx`).
 - **Métodos de pagamento:** Cartão e Pix, oferecidos em cada ciclo. Como a Stripe não permite débito automático recorrente via Pix, **não é usado o objeto nativo "Subscription"** — cada ciclo gera uma nova Checkout Session em modo `payment` (pagamento único de R$95), com o Customer ID reaproveitado entre ciclos para permitir cartão salvo.
 - **Armazenamento do status de cobrança:** Upstash Redis (integração Vercel), não o padrão de JSON commitado no GitHub usado pelos demais dados — evita commits/redeploys a cada webhook.
 - **Acesso do administrador:** Bypass via cookie, liberado por uma rota secreta (`/api/billing/admin-bypass?token=...`), para o dono do projeto continuar acessando o painel mesmo com a cobrança vencida.
 - **Implementação:** ver `lib/stripe/`, `lib/billing/`, `app/api/billing/`, `app/api/stripe/webhook/`, `components/billing/`.
+- **Migração do vencimento para o dia 18:** script `scripts/migrate-billing-due-date.ts` (dry-run por padrão). Produção só grava com `--apply --env=production --confirm-production=I_AUTHORIZE_PRODUCTION_BILLING_MIGRATION`.
