@@ -1,10 +1,10 @@
 {
   "summary": {
     "total_skus": 265,
-    "total_unidades": 38267,
-    "valor_total_custo": 125886.27,
-    "valor_total_venda": 237773.07,
-    "lucro_potencial_total": 111886.8,
+    "total_unidades": 38231,
+    "valor_total_custo": 125798.63,
+    "valor_total_venda": 237603.59,
+    "lucro_potencial_total": 111804.96,
     "margem_media": 45.3,
     "markup_medio": 87.68,
     "total_zerados": 62,
@@ -20,19 +20,19 @@
       "A": {
         "classe": "A",
         "skus": 55,
-        "valor_venda": 202267.89,
+        "valor_venda": 202173.09,
         "descricao": "80% do valor imobilizado (Alta Prioridade de Gestão)"
       },
       "B": {
         "classe": "B",
         "skus": 58,
-        "valor_venda": 38001.81,
+        "valor_venda": 37975.13,
         "descricao": "15% do valor imobilizado (Média Prioridade)"
       },
       "C": {
         "classe": "C",
         "skus": 152,
-        "valor_venda": -2496.63,
+        "valor_venda": -2544.63,
         "descricao": "5% do valor imobilizado (Cauda Longa / Giro Pontual)"
       }
     },
@@ -40,14 +40,14 @@
       {
         "categoria": "Paramentação e Descartáveis",
         "skus": 24,
-        "unidades": 5161,
-        "valor_custo": 28451.82,
-        "valor_venda": 53131.9,
-        "lucro_potencial": 24680.08,
+        "unidades": 5131,
+        "valor_custo": 28415.82,
+        "valor_venda": 53061.7,
+        "lucro_potencial": 24645.88,
         "itens_zerados": 6,
         "itens_criticos": 1,
         "itens_excesso": 0,
-        "participacao_venda_pct": 22.35
+        "participacao_venda_pct": 22.33
       },
       {
         "categoria": "Limpeza em Geral",
@@ -59,19 +59,19 @@
         "itens_zerados": 1,
         "itens_criticos": 0,
         "itens_excesso": 0,
-        "participacao_venda_pct": 21.02
+        "participacao_venda_pct": 21.04
       },
       {
         "categoria": "Sondas",
         "skus": 77,
-        "unidades": 8781,
-        "valor_custo": 21915.25,
-        "valor_venda": 41956.93,
-        "lucro_potencial": 20041.68,
+        "unidades": 8777,
+        "valor_custo": 21913.61,
+        "valor_venda": 41953.65,
+        "lucro_potencial": 20040.04,
         "itens_zerados": 18,
         "itens_criticos": 0,
         "itens_excesso": 0,
-        "participacao_venda_pct": 17.65
+        "participacao_venda_pct": 17.66
       },
       {
         "categoria": "Uso Médico",
@@ -83,7 +83,7 @@
         "itens_zerados": 3,
         "itens_criticos": 0,
         "itens_excesso": 0,
-        "participacao_venda_pct": 8.11
+        "participacao_venda_pct": 8.12
       },
       {
         "categoria": "Coletores",
@@ -107,7 +107,7 @@
         "itens_zerados": 8,
         "itens_criticos": 2,
         "itens_excesso": 0,
-        "participacao_venda_pct": 4.9
+        "participacao_venda_pct": 4.91
       },
       {
         "categoria": "Dispositivo e Acessorios",
@@ -119,7 +119,7 @@
         "itens_zerados": 3,
         "itens_criticos": 2,
         "itens_excesso": 0,
-        "participacao_venda_pct": 4.37
+        "participacao_venda_pct": 4.38
       },
       {
         "categoria": "Descartáveis Médicos",
@@ -136,14 +136,14 @@
       {
         "categoria": "Sutura",
         "skus": 27,
-        "unidades": 239,
-        "valor_custo": 3277.84,
-        "valor_venda": 6069.29,
-        "lucro_potencial": 2791.45,
+        "unidades": 237,
+        "valor_custo": 3227.84,
+        "valor_venda": 5973.29,
+        "lucro_potencial": 2745.45,
         "itens_zerados": 7,
         "itens_criticos": 0,
         "itens_excesso": 0,
-        "participacao_venda_pct": 2.55
+        "participacao_venda_pct": 2.51
       },
       {
         "categoria": "Geral",
@@ -155,7 +155,7 @@
         "itens_zerados": 0,
         "itens_criticos": 0,
         "itens_excesso": 0,
-        "participacao_venda_pct": 2.32
+        "participacao_venda_pct": 2.33
       },
       {
         "categoria": "Esterilização",
@@ -203,7 +203,7 @@
         "itens_zerados": 2,
         "itens_criticos": 0,
         "itens_excesso": 0,
-        "participacao_venda_pct": 1.08
+        "participacao_venda_pct": 1.09
       },
       {
         "categoria": "Cateter",
@@ -316,15 +316,15 @@
     ],
     "data_base": "2026-12-28",
     "origem": "SmartPOS API Sync (265 SKUs 100% integrados via API)",
-    "last_sync_at": "2026-12-28T23:22:49.832Z",
-    "last_sync_brt": "28/12/2026 às 20:22 (BRT)",
+    "last_sync_at": "2026-12-29T14:34:03.544Z",
+    "last_sync_brt": "29/12/2026 às 11:34 (BRT)",
     "sync_metadata": {
-      "last_sync_at": "2026-12-28T23:22:49.832Z",
-      "last_sync_brt": "28/12/2026 às 20:22 (BRT)",
+      "last_sync_at": "2026-12-29T14:34:03.544Z",
+      "last_sync_brt": "29/12/2026 às 11:34 (BRT)",
       "sync_status": "SUCCESS",
       "produtos_api": 266,
       "skus_conciliados": 265,
-      "origem": "SmartPOS API Oficial v1 (cron)"
+      "origem": "SmartPOS API Oficial v1"
     },
     "total_recontagem_pendente": 0,
     "estoque_top11": {
@@ -334,17 +334,17 @@
           "produto": "SORO",
           "precoCusto": 12171.98,
           "precoVenda": 20820.56,
-          "pctCusto": 8.94,
+          "pctCusto": 8.95,
           "pctVenda": 8.23,
           "skus": 8
         },
         {
           "rank": 2,
           "produto": "LUVAS",
-          "precoCusto": 10347.2,
-          "precoVenda": 20120.48,
-          "pctCusto": 7.6,
-          "pctVenda": 7.95,
+          "precoCusto": 10311.2,
+          "precoVenda": 20050.28,
+          "pctCusto": 7.58,
+          "pctVenda": 7.93,
           "skus": 14
         },
         {
@@ -386,10 +386,10 @@
         {
           "rank": 7,
           "produto": "FIO NYLON",
-          "precoCusto": 2360.22,
-          "precoVenda": 4489.4,
-          "pctCusto": 1.73,
-          "pctVenda": 1.77,
+          "precoCusto": 2310.22,
+          "precoVenda": 4393.4,
+          "pctCusto": 1.7,
+          "pctVenda": 1.74,
           "skus": 14
         },
         {
@@ -398,7 +398,7 @@
           "precoCusto": 1751.81,
           "precoVenda": 3327.7,
           "pctCusto": 1.29,
-          "pctVenda": 1.31,
+          "pctVenda": 1.32,
           "skus": 2
         },
         {
@@ -432,17 +432,17 @@
       "demais": {
         "rank": null,
         "produto": "DEMAIS",
-        "precoCusto": 91704.96,
-        "precoVenda": 167966.76,
-        "pctCusto": 67.39,
-        "pctVenda": 66.36,
+        "precoCusto": 91703.32,
+        "precoVenda": 167963.48,
+        "pctCusto": 67.43,
+        "pctVenda": 66.4,
         "skus": 165
       },
       "total": {
         "rank": null,
         "produto": "TOTAL",
-        "precoCusto": 136088.2,
-        "precoVenda": 253120.9,
+        "precoCusto": 136000.56,
+        "precoVenda": 252951.42,
         "pctCusto": 100,
         "pctVenda": 100,
         "skus": 265
@@ -461,7 +461,7 @@
       "lote": "21325A771",
       "validade_iso": "2028-08-31",
       "validade": "31/08/2028",
-      "dias_para_vencer": 612,
+      "dias_para_vencer": 611,
       "status_validade": "REGULAR",
       "categoria": "Coletores",
       "custo": 6.07,
@@ -480,7 +480,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 97.79
+      "curva_abc_acumulada_pct": 97.81
     },
     {
       "id": "prod-191",
@@ -491,7 +491,7 @@
       "lote": "18",
       "validade_iso": "2030-04-03",
       "validade": "03/04/2030",
-      "dias_para_vencer": 1192,
+      "dias_para_vencer": 1191,
       "status_validade": "REGULAR",
       "categoria": "Coletores",
       "custo": 5,
@@ -510,7 +510,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 98.49
+      "curva_abc_acumulada_pct": 98.51
     },
     {
       "id": "prod-57",
@@ -521,7 +521,7 @@
       "lote": "N/I",
       "validade_iso": "2027-08-06",
       "validade": "06/08/2027",
-      "dias_para_vencer": 221,
+      "dias_para_vencer": 220,
       "status_validade": "REGULAR",
       "categoria": "Limpeza em Geral",
       "custo": 12.8,
@@ -540,7 +540,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 51.91
+      "curva_abc_acumulada_pct": 51.94
     },
     {
       "id": "prod-48",
@@ -551,7 +551,7 @@
       "lote": "M41428",
       "validade_iso": "2027-07-01",
       "validade": "01/07/2027",
-      "dias_para_vencer": 185,
+      "dias_para_vencer": 184,
       "status_validade": "REGULAR",
       "categoria": "Limpeza em Geral",
       "custo": 5.3,
@@ -570,7 +570,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 60.92
+      "curva_abc_acumulada_pct": 60.94
     },
     {
       "id": "prod-61",
@@ -581,7 +581,7 @@
       "lote": "N/I",
       "validade_iso": "2029-10-30",
       "validade": "30/10/2029",
-      "dias_para_vencer": 1037,
+      "dias_para_vencer": 1036,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 5.5,
@@ -589,7 +589,7 @@
       "estoque": 0,
       "estoque_minimo": null,
       "baseline_estoque": 0,
-      "baseline_at": "2026-12-28T23:22:49.832Z",
+      "baseline_at": "2026-12-29T14:34:03.544Z",
       "lucro_unitario": 9.8,
       "margem_percentual": 64.05,
       "markup_percentual": 178.18,
@@ -611,7 +611,7 @@
       "lote": "52126042",
       "validade_iso": "2031-04-29",
       "validade": "29/04/2031",
-      "dias_para_vencer": 1583,
+      "dias_para_vencer": 1582,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 8.5,
@@ -630,7 +630,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 67.21
+      "curva_abc_acumulada_pct": 67.23
     },
     {
       "id": "prod-115",
@@ -641,7 +641,7 @@
       "lote": "N/I",
       "validade_iso": "2030-08-01",
       "validade": "01/08/2030",
-      "dias_para_vencer": 1312,
+      "dias_para_vencer": 1311,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 5,
@@ -671,7 +671,7 @@
       "lote": "250711A",
       "validade_iso": "2030-07-01",
       "validade": "01/07/2030",
-      "dias_para_vencer": 1281,
+      "dias_para_vencer": 1280,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 5,
@@ -690,7 +690,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 77.68
+      "curva_abc_acumulada_pct": 77.24
     },
     {
       "id": "prod-142",
@@ -701,7 +701,7 @@
       "lote": "250910",
       "validade_iso": "2030-09-30",
       "validade": "30/09/2030",
-      "dias_para_vencer": 1372,
+      "dias_para_vencer": 1371,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 5,
@@ -731,7 +731,7 @@
       "lote": "251023",
       "validade_iso": "2030-10-01",
       "validade": "01/10/2030",
-      "dias_para_vencer": 1373,
+      "dias_para_vencer": 1372,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 5,
@@ -750,7 +750,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 78.13
+      "curva_abc_acumulada_pct": 78.14
     },
     {
       "id": "prod-105",
@@ -761,7 +761,7 @@
       "lote": "23030",
       "validade_iso": "2028-01-01",
       "validade": "01/01/2028",
-      "dias_para_vencer": 369,
+      "dias_para_vencer": 368,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 6,
@@ -780,7 +780,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 98.66
+      "curva_abc_acumulada_pct": 98.68
     },
     {
       "id": "prod-153",
@@ -791,7 +791,7 @@
       "lote": "251021",
       "validade_iso": "2030-10-01",
       "validade": "01/10/2030",
-      "dias_para_vencer": 1373,
+      "dias_para_vencer": 1372,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 5.3,
@@ -810,7 +810,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 84.76
+      "curva_abc_acumulada_pct": 84.77
     },
     {
       "id": "prod-104",
@@ -821,7 +821,7 @@
       "lote": "67D5",
       "validade_iso": "2030-02-01",
       "validade": "01/02/2030",
-      "dias_para_vencer": 1131,
+      "dias_para_vencer": 1130,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 8,
@@ -851,7 +851,7 @@
       "lote": "15102025",
       "validade_iso": "2030-09-30",
       "validade": "30/09/2030",
-      "dias_para_vencer": 1372,
+      "dias_para_vencer": 1371,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 7.3,
@@ -870,7 +870,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 81.93
+      "curva_abc_acumulada_pct": 81.94
     },
     {
       "id": "prod-197",
@@ -881,7 +881,7 @@
       "lote": "53326011",
       "validade_iso": "2031-01-01",
       "validade": "01/01/2031",
-      "dias_para_vencer": 1465,
+      "dias_para_vencer": 1464,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 7.3,
@@ -900,7 +900,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 73.75
+      "curva_abc_acumulada_pct": 73.78
     },
     {
       "id": "prod-244",
@@ -911,7 +911,7 @@
       "lote": "sagaab048a",
       "validade_iso": "2027-11-28",
       "validade": "28/11/2027",
-      "dias_para_vencer": 335,
+      "dias_para_vencer": 334,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 10.92,
@@ -930,7 +930,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 90.1
+      "curva_abc_acumulada_pct": 90.11
     },
     {
       "id": "prod-55",
@@ -941,7 +941,7 @@
       "lote": "S8479",
       "validade_iso": "2028-05-27",
       "validade": "27/05/2028",
-      "dias_para_vencer": 516,
+      "dias_para_vencer": 515,
       "status_validade": "REGULAR",
       "categoria": "Limpeza em Geral",
       "custo": 5.45,
@@ -960,7 +960,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 55.69
+      "curva_abc_acumulada_pct": 55.73
     },
     {
       "id": "prod-49",
@@ -971,7 +971,7 @@
       "lote": "M41089",
       "validade_iso": "2027-06-30",
       "validade": "30/06/2027",
-      "dias_para_vencer": 184,
+      "dias_para_vencer": 183,
       "status_validade": "REGULAR",
       "categoria": "Limpeza em Geral",
       "custo": 16.1,
@@ -990,7 +990,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 28.87
+      "curva_abc_acumulada_pct": 28.89
     },
     {
       "id": "prod-41",
@@ -1001,7 +1001,7 @@
       "lote": "524R",
       "validade_iso": "2029-05-02",
       "validade": "02/05/2029",
-      "dias_para_vencer": 856,
+      "dias_para_vencer": 855,
       "status_validade": "REGULAR",
       "categoria": "Algodão",
       "custo": 14,
@@ -1020,7 +1020,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 99.49
+      "curva_abc_acumulada_pct": 99.51
     },
     {
       "id": "prod-234",
@@ -1031,7 +1031,7 @@
       "lote": "260415",
       "validade_iso": "2031-04-15",
       "validade": "15/04/2031",
-      "dias_para_vencer": 1569,
+      "dias_para_vencer": 1568,
       "status_validade": "REGULAR",
       "categoria": "Algodão",
       "custo": 15.3,
@@ -1050,7 +1050,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 83.38
+      "curva_abc_acumulada_pct": 83.39
     },
     {
       "id": "prod-95",
@@ -1061,7 +1061,7 @@
       "lote": "N/I",
       "validade_iso": "2029-12-01",
       "validade": "01/12/2029",
-      "dias_para_vencer": 1069,
+      "dias_para_vencer": 1068,
       "status_validade": "REGULAR",
       "categoria": "Atadura",
       "custo": 0.53,
@@ -1080,7 +1080,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 98.58
+      "curva_abc_acumulada_pct": 98.59
     },
     {
       "id": "prod-96",
@@ -1091,7 +1091,7 @@
       "lote": "N/I",
       "validade_iso": "2029-12-01",
       "validade": "01/12/2029",
-      "dias_para_vencer": 1069,
+      "dias_para_vencer": 1068,
       "status_validade": "REGULAR",
       "categoria": "Atadura",
       "custo": 0.66,
@@ -1121,7 +1121,7 @@
       "lote": "N/I",
       "validade_iso": "2030-01-20",
       "validade": "20/01/2030",
-      "dias_para_vencer": 1119,
+      "dias_para_vencer": 1118,
       "status_validade": "REGULAR",
       "categoria": "Atadura",
       "custo": 1.06,
@@ -1151,7 +1151,7 @@
       "lote": "56020326",
       "validade_iso": "2031-03-01",
       "validade": "01/03/2031",
-      "dias_para_vencer": 1524,
+      "dias_para_vencer": 1523,
       "status_validade": "REGULAR",
       "categoria": "Atadura",
       "custo": 0.59,
@@ -1170,7 +1170,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 84.07
+      "curva_abc_acumulada_pct": 84.09
     },
     {
       "id": "prod-42",
@@ -1181,7 +1181,7 @@
       "lote": "57010525",
       "validade_iso": "2030-05-01",
       "validade": "01/05/2030",
-      "dias_para_vencer": 1220,
+      "dias_para_vencer": 1219,
       "status_validade": "REGULAR",
       "categoria": "Atadura",
       "custo": 0.77,
@@ -1200,7 +1200,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 87.79
+      "curva_abc_acumulada_pct": 87.81
     },
     {
       "id": "prod-140",
@@ -1211,7 +1211,7 @@
       "lote": "061302503A",
       "validade_iso": "2030-01-30",
       "validade": "30/01/2030",
-      "dias_para_vencer": 1129,
+      "dias_para_vencer": 1128,
       "status_validade": "REGULAR",
       "categoria": "Atadura",
       "custo": 2.63,
@@ -1241,7 +1241,7 @@
       "lote": "N/I",
       "validade_iso": "2027-09-30",
       "validade": "30/09/2027",
-      "dias_para_vencer": 276,
+      "dias_para_vencer": 275,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 9.9,
@@ -1271,7 +1271,7 @@
       "lote": "N/I",
       "validade_iso": "2027-09-02",
       "validade": "02/09/2027",
-      "dias_para_vencer": 248,
+      "dias_para_vencer": 247,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 6.8,
@@ -1290,7 +1290,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 33.72
+      "curva_abc_acumulada_pct": 33.74
     },
     {
       "id": "prod-7",
@@ -1301,7 +1301,7 @@
       "lote": "JM1L16M05",
       "validade_iso": "2026-04-28",
       "validade": "28/04/2026",
-      "dias_para_vencer": -244,
+      "dias_para_vencer": -245,
       "status_validade": "VENCIDO",
       "categoria": "Paramentação e Descartáveis",
       "custo": 2.43,
@@ -1350,7 +1350,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 86.93
+      "curva_abc_acumulada_pct": 86.95
     },
     {
       "id": "prod-21",
@@ -1361,7 +1361,7 @@
       "lote": "231020",
       "validade_iso": "2040-01-01",
       "validade": "01/01/2040",
-      "dias_para_vencer": 4752,
+      "dias_para_vencer": 4751,
       "status_validade": "REGULAR",
       "categoria": "Esterilização",
       "custo": 79,
@@ -1380,7 +1380,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 63.69
+      "curva_abc_acumulada_pct": 63.71
     },
     {
       "id": "prod-22",
@@ -1391,7 +1391,7 @@
       "lote": "240520",
       "validade_iso": "2040-01-01",
       "validade": "01/01/2040",
-      "dias_para_vencer": 4752,
+      "dias_para_vencer": 4751,
       "status_validade": "REGULAR",
       "categoria": "Esterilização",
       "custo": 89.82,
@@ -1410,7 +1410,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 79.02
+      "curva_abc_acumulada_pct": 79.04
     },
     {
       "id": "prod-59",
@@ -1421,7 +1421,7 @@
       "lote": "N/I",
       "validade_iso": "2027-09-02",
       "validade": "02/09/2027",
-      "dias_para_vencer": 248,
+      "dias_para_vencer": 247,
       "status_validade": "REGULAR",
       "categoria": "Descartáveis Médicos",
       "custo": 8.5,
@@ -1440,7 +1440,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 31.45
+      "curva_abc_acumulada_pct": 31.47
     },
     {
       "id": "prod-39",
@@ -1451,7 +1451,7 @@
       "lote": "D256",
       "validade_iso": "2030-06-23",
       "validade": "23/06/2030",
-      "dias_para_vencer": 1273,
+      "dias_para_vencer": 1272,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 34.85,
@@ -1481,7 +1481,7 @@
       "lote": "N/I",
       "validade_iso": "2031-04",
       "validade": "04/2031",
-      "dias_para_vencer": 1584,
+      "dias_para_vencer": 1583,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 95.67,
@@ -1500,7 +1500,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 44.58
+      "curva_abc_acumulada_pct": 44.61
     },
     {
       "id": "prod-40",
@@ -1511,7 +1511,7 @@
       "lote": "D106",
       "validade_iso": "2030-03-10",
       "validade": "10/03/2030",
-      "dias_para_vencer": 1168,
+      "dias_para_vencer": 1167,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 87.09,
@@ -1541,7 +1541,7 @@
       "lote": "S24D100529",
       "validade_iso": "2029-03-01",
       "validade": "01/03/2029",
-      "dias_para_vencer": 794,
+      "dias_para_vencer": 793,
       "status_validade": "REGULAR",
       "categoria": "Cateter",
       "custo": 59,
@@ -1560,7 +1560,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 65.47
+      "curva_abc_acumulada_pct": 65.5
     },
     {
       "id": "prod-162",
@@ -1571,7 +1571,7 @@
       "lote": "251202",
       "validade_iso": "2030-08-31",
       "validade": "31/08/2030",
-      "dias_para_vencer": 1342,
+      "dias_para_vencer": 1341,
       "status_validade": "REGULAR",
       "categoria": "Cateter",
       "custo": 55,
@@ -1590,7 +1590,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 83.72
+      "curva_abc_acumulada_pct": 83.74
     },
     {
       "id": "prod-18",
@@ -1601,7 +1601,7 @@
       "lote": "25IVCC006C",
       "validade_iso": "2030-02-28",
       "validade": "28/02/2030",
-      "dias_para_vencer": 1158,
+      "dias_para_vencer": 1157,
       "status_validade": "REGULAR",
       "categoria": "Cateter",
       "custo": 59,
@@ -1631,7 +1631,7 @@
       "lote": "25IVCC009C",
       "validade_iso": "2030-02-28",
       "validade": "28/02/2030",
-      "dias_para_vencer": 1158,
+      "dias_para_vencer": 1157,
       "status_validade": "REGULAR",
       "categoria": "Cateter",
       "custo": 55.22,
@@ -1661,7 +1661,7 @@
       "lote": "25IVCD009C",
       "validade_iso": "2030-03-31",
       "validade": "31/03/2030",
-      "dias_para_vencer": 1189,
+      "dias_para_vencer": 1188,
       "status_validade": "REGULAR",
       "categoria": "Cateter",
       "custo": 60.49,
@@ -1691,7 +1691,7 @@
       "lote": "25IVCD012C",
       "validade_iso": "2030-03-31",
       "validade": "31/03/2030",
-      "dias_para_vencer": 1189,
+      "dias_para_vencer": 1188,
       "status_validade": "REGULAR",
       "categoria": "Cateter",
       "custo": 66.37,
@@ -1710,7 +1710,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 58.93
+      "curva_abc_acumulada_pct": 58.95
     },
     {
       "id": "prod-46046945",
@@ -1721,7 +1721,7 @@
       "lote": "251414",
       "validade_iso": "2030-09-30",
       "validade": "30/09/2030",
-      "dias_para_vencer": 1372,
+      "dias_para_vencer": 1371,
       "status_validade": "REGULAR",
       "categoria": "Estoque em Transição",
       "custo": 51.79,
@@ -1751,7 +1751,7 @@
       "lote": "imp0007505",
       "validade_iso": "2031-04-30",
       "validade": "30/04/2031",
-      "dias_para_vencer": 1584,
+      "dias_para_vencer": 1583,
       "status_validade": "REGULAR",
       "categoria": "Cateter",
       "custo": 51.4,
@@ -1781,7 +1781,7 @@
       "lote": "imp0006408",
       "validade_iso": "2031-03-31",
       "validade": "31/03/2031",
-      "dias_para_vencer": 1554,
+      "dias_para_vencer": 1553,
       "status_validade": "REGULAR",
       "categoria": "Cateter",
       "custo": 55,
@@ -1811,7 +1811,7 @@
       "lote": "TYQ1",
       "validade_iso": "2028-02-28",
       "validade": "28/02/2028",
-      "dias_para_vencer": 427,
+      "dias_para_vencer": 426,
       "status_validade": "REGULAR",
       "categoria": "Uso Médico",
       "custo": 0.83,
@@ -1841,7 +1841,7 @@
       "lote": "M41438",
       "validade_iso": "2028-07-30",
       "validade": "30/07/2028",
-      "dias_para_vencer": 580,
+      "dias_para_vencer": 579,
       "status_validade": "REGULAR",
       "categoria": "Limpeza em Geral",
       "custo": 16.1,
@@ -1860,7 +1860,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 62.79
+      "curva_abc_acumulada_pct": 62.81
     },
     {
       "id": "prod-149",
@@ -1871,7 +1871,7 @@
       "lote": "3E6",
       "validade_iso": "2031-01-01",
       "validade": "01/01/2031",
-      "dias_para_vencer": 1465,
+      "dias_para_vencer": 1464,
       "status_validade": "REGULAR",
       "categoria": "Coletores",
       "custo": 0.38,
@@ -1890,7 +1890,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 99.1
+      "curva_abc_acumulada_pct": 99.12
     },
     {
       "id": "prod-150",
@@ -1901,7 +1901,7 @@
       "lote": "3936E4",
       "validade_iso": "2031-09-15",
       "validade": "15/09/2031",
-      "dias_para_vencer": 1722,
+      "dias_para_vencer": 1721,
       "status_validade": "REGULAR",
       "categoria": "Coletores",
       "custo": 0.74,
@@ -1920,7 +1920,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 80.34
+      "curva_abc_acumulada_pct": 80.36
     },
     {
       "id": "prod-63",
@@ -1931,7 +1931,7 @@
       "lote": "s",
       "validade_iso": "2031-03-30",
       "validade": "30/03/2031",
-      "dias_para_vencer": 1553,
+      "dias_para_vencer": 1552,
       "status_validade": "REGULAR",
       "categoria": "Descarte de Resíduos",
       "custo": 3.94,
@@ -1950,7 +1950,7 @@
       "sugestao_compra_qtd": 26,
       "sugestao_compra_custo": 102.44,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 90.33
+      "curva_abc_acumulada_pct": 90.34
     },
     {
       "id": "prod-64",
@@ -1961,7 +1961,7 @@
       "lote": "s",
       "validade_iso": "2031-03-31",
       "validade": "31/03/2031",
-      "dias_para_vencer": 1554,
+      "dias_para_vencer": 1553,
       "status_validade": "REGULAR",
       "categoria": "Descarte de Resíduos",
       "custo": 5.35,
@@ -1980,7 +1980,7 @@
       "sugestao_compra_qtd": 12,
       "sugestao_compra_custo": 64.2,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 84.41
+      "curva_abc_acumulada_pct": 84.43
     },
     {
       "id": "prod-214",
@@ -2010,7 +2010,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 95.07
+      "curva_abc_acumulada_pct": 95.09
     },
     {
       "id": "prod-201",
@@ -2021,7 +2021,7 @@
       "lote": "012026",
       "validade_iso": "2030-12-01",
       "validade": "01/12/2030",
-      "dias_para_vencer": 1434,
+      "dias_para_vencer": 1433,
       "status_validade": "REGULAR",
       "categoria": "Gaze",
       "custo": 19.27,
@@ -2040,7 +2040,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 99.03
+      "curva_abc_acumulada_pct": 99.05
     },
     {
       "id": "prod-200",
@@ -2051,7 +2051,7 @@
       "lote": "012026",
       "validade_iso": "2030-12-01",
       "validade": "01/12/2030",
-      "dias_para_vencer": 1434,
+      "dias_para_vencer": 1433,
       "status_validade": "REGULAR",
       "categoria": "Gaze",
       "custo": 21.6,
@@ -2081,7 +2081,7 @@
       "lote": "rac",
       "validade_iso": "2031-02-10",
       "validade": "10/02/2031",
-      "dias_para_vencer": 1505,
+      "dias_para_vencer": 1504,
       "status_validade": "REGULAR",
       "categoria": "Gaze",
       "custo": 33.5,
@@ -2111,7 +2111,7 @@
       "lote": "r",
       "validade_iso": "2031-04-05",
       "validade": "05/04/2031",
-      "dias_para_vencer": 1559,
+      "dias_para_vencer": 1558,
       "status_validade": "REGULAR",
       "categoria": "Gaze",
       "custo": 35.5,
@@ -2141,7 +2141,7 @@
       "lote": "032026",
       "validade_iso": "2031-02-01",
       "validade": "01/02/2031",
-      "dias_para_vencer": 1496,
+      "dias_para_vencer": 1495,
       "status_validade": "REGULAR",
       "categoria": "Gaze",
       "custo": 18.48,
@@ -2171,7 +2171,7 @@
       "lote": "1D015",
       "validade_iso": "2030-01-06",
       "validade": "06/01/2030",
-      "dias_para_vencer": 1105,
+      "dias_para_vencer": 1104,
       "status_validade": "REGULAR",
       "categoria": "Gaze",
       "custo": 23.84,
@@ -2201,7 +2201,7 @@
       "lote": "20250930",
       "validade_iso": "2030-09-01",
       "validade": "01/09/2030",
-      "dias_para_vencer": 1343,
+      "dias_para_vencer": 1342,
       "status_validade": "REGULAR",
       "categoria": "Curativos",
       "custo": 36.5,
@@ -2231,7 +2231,7 @@
       "lote": "2504378",
       "validade_iso": "2028-08-30",
       "validade": "30/08/2028",
-      "dias_para_vencer": 611,
+      "dias_para_vencer": 610,
       "status_validade": "REGULAR",
       "categoria": "Limpeza em Geral",
       "custo": 28.7,
@@ -2239,7 +2239,7 @@
       "estoque": 0,
       "estoque_minimo": null,
       "baseline_estoque": 0,
-      "baseline_at": "2026-12-28T23:22:49.832Z",
+      "baseline_at": "2026-12-29T14:34:03.544Z",
       "lucro_unitario": 0,
       "margem_percentual": 0,
       "markup_percentual": 0,
@@ -2261,7 +2261,7 @@
       "lote": "S8475",
       "validade_iso": "2028-05-01",
       "validade": "01/05/2028",
-      "dias_para_vencer": 490,
+      "dias_para_vencer": 489,
       "status_validade": "REGULAR",
       "categoria": "Limpeza em Geral",
       "custo": 15.38,
@@ -2280,7 +2280,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 98.33
+      "curva_abc_acumulada_pct": 98.35
     },
     {
       "id": "prod-23",
@@ -2291,7 +2291,7 @@
       "lote": "231020",
       "validade_iso": "2040-01-01",
       "validade": "01/01/2040",
-      "dias_para_vencer": 4752,
+      "dias_para_vencer": 4751,
       "status_validade": "REGULAR",
       "categoria": "Esterilização",
       "custo": 22.54,
@@ -2321,7 +2321,7 @@
       "lote": "26012026",
       "validade_iso": "2029-01-26",
       "validade": "26/01/2029",
-      "dias_para_vencer": 760,
+      "dias_para_vencer": 759,
       "status_validade": "REGULAR",
       "categoria": "Terapia de Infusão",
       "custo": 0.58,
@@ -2340,7 +2340,7 @@
       "sugestao_compra_qtd": 1104,
       "sugestao_compra_custo": 640.32,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 68.06
+      "curva_abc_acumulada_pct": 68.09
     },
     {
       "id": "prod-47290287",
@@ -2351,7 +2351,7 @@
       "lote": "N/I",
       "validade_iso": "2028-12-30",
       "validade": "30/12/2028",
-      "dias_para_vencer": 733,
+      "dias_para_vencer": 732,
       "status_validade": "REGULAR",
       "categoria": "Terapia de Infusão",
       "custo": 1.65,
@@ -2381,7 +2381,7 @@
       "lote": "78123092",
       "validade_iso": "2028-09-30",
       "validade": "30/09/2028",
-      "dias_para_vencer": 642,
+      "dias_para_vencer": 641,
       "status_validade": "REGULAR",
       "categoria": "Equipos",
       "custo": 2.62,
@@ -2400,7 +2400,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 96.35
+      "curva_abc_acumulada_pct": 96.36
     },
     {
       "id": "prod-127",
@@ -2411,7 +2411,7 @@
       "lote": "10012025",
       "validade_iso": "2028-01-10",
       "validade": "10/01/2028",
-      "dias_para_vencer": 378,
+      "dias_para_vencer": 377,
       "status_validade": "REGULAR",
       "categoria": "Terapia de Infusão",
       "custo": 0.95,
@@ -2430,7 +2430,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 82.31
+      "curva_abc_acumulada_pct": 82.32
     },
     {
       "id": "prod-2",
@@ -2441,7 +2441,7 @@
       "lote": "RO",
       "validade_iso": "2028-05-01",
       "validade": "01/05/2028",
-      "dias_para_vencer": 490,
+      "dias_para_vencer": 489,
       "status_validade": "REGULAR",
       "categoria": "Terapia de Infusão",
       "custo": 1.47,
@@ -2471,7 +2471,7 @@
       "lote": "ivia",
       "validade_iso": "2028-08-28",
       "validade": "28/08/2028",
-      "dias_para_vencer": 609,
+      "dias_para_vencer": 608,
       "status_validade": "REGULAR",
       "categoria": "Dispositivo e Acessorios",
       "custo": 3.16,
@@ -2501,7 +2501,7 @@
       "lote": "79125121",
       "validade_iso": "2030-12-01",
       "validade": "01/12/2030",
-      "dias_para_vencer": 1434,
+      "dias_para_vencer": 1433,
       "status_validade": "REGULAR",
       "categoria": "Dispositivo e Acessorios",
       "custo": 2.16,
@@ -2520,7 +2520,7 @@
       "sugestao_compra_qtd": 69,
       "sugestao_compra_custo": 149.04,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 72.01
+      "curva_abc_acumulada_pct": 72.04
     },
     {
       "id": "prod-106",
@@ -2531,7 +2531,7 @@
       "lote": "240916",
       "validade_iso": "2030-04-14",
       "validade": "14/04/2030",
-      "dias_para_vencer": 1203,
+      "dias_para_vencer": 1202,
       "status_validade": "REGULAR",
       "categoria": "Dispositivo e Acessorios",
       "custo": 2.41,
@@ -2550,7 +2550,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 81.53
+      "curva_abc_acumulada_pct": 81.55
     },
     {
       "id": "prod-56",
@@ -2561,7 +2561,7 @@
       "lote": "M40166",
       "validade_iso": "2028-03-30",
       "validade": "30/03/2028",
-      "dias_para_vencer": 458,
+      "dias_para_vencer": 457,
       "status_validade": "REGULAR",
       "categoria": "Limpeza em Geral",
       "custo": 1.75,
@@ -2580,7 +2580,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 48.32
+      "curva_abc_acumulada_pct": 48.36
     },
     {
       "id": "prod-50",
@@ -2591,7 +2591,7 @@
       "lote": "M41083",
       "validade_iso": "2027-06-30",
       "validade": "30/06/2027",
-      "dias_para_vencer": 184,
+      "dias_para_vencer": 183,
       "status_validade": "REGULAR",
       "categoria": "Limpeza em Geral",
       "custo": 1.8,
@@ -2610,7 +2610,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 19.87
+      "curva_abc_acumulada_pct": 19.89
     },
     {
       "id": "prod-38",
@@ -2621,7 +2621,7 @@
       "lote": "250312",
       "validade_iso": "2030-03-17",
       "validade": "17/03/2030",
-      "dias_para_vencer": 1175,
+      "dias_para_vencer": 1174,
       "status_validade": "REGULAR",
       "categoria": "Fitas e Esparadrapos",
       "custo": 7.41,
@@ -2651,7 +2651,7 @@
       "lote": "8563635h",
       "validade_iso": "2028-08-01",
       "validade": "01/08/2028",
-      "dias_para_vencer": 582,
+      "dias_para_vencer": 581,
       "status_validade": "REGULAR",
       "categoria": "Fitas e Esparadrapos",
       "custo": 8.9,
@@ -2670,7 +2670,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 54.55
+      "curva_abc_acumulada_pct": 54.58
     },
     {
       "id": "prod-178",
@@ -2681,7 +2681,7 @@
       "lote": "MAR2628",
       "validade_iso": "2029-03-01",
       "validade": "01/03/2029",
-      "dias_para_vencer": 794,
+      "dias_para_vencer": 793,
       "status_validade": "REGULAR",
       "categoria": "Dispositivo e Acessorios",
       "custo": 1.76,
@@ -2700,7 +2700,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 75.27
+      "curva_abc_acumulada_pct": 75.31
     },
     {
       "id": "prod-216",
@@ -2711,7 +2711,7 @@
       "lote": "368963",
       "validade_iso": "2027-04",
       "validade": "04/2027",
-      "dias_para_vencer": 123,
+      "dias_para_vencer": 122,
       "status_validade": "ATENCAO_180D",
       "categoria": "Dispositivo e Acessorios",
       "custo": 1.24,
@@ -2730,7 +2730,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 91.2
+      "curva_abc_acumulada_pct": 91.22
     },
     {
       "id": "prod-47362521",
@@ -2741,7 +2741,7 @@
       "lote": "26091088131",
       "validade_iso": "2029-08-01",
       "validade": "01/08/2029",
-      "dias_para_vencer": 947,
+      "dias_para_vencer": 946,
       "status_validade": "REGULAR",
       "categoria": "Dispositivo e Acessorios",
       "custo": 1.67,
@@ -2760,7 +2760,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 89.62
+      "curva_abc_acumulada_pct": 89.63
     },
     {
       "id": "prod-141",
@@ -2801,7 +2801,7 @@
       "lote": "202406302",
       "validade_iso": "2029-06-29",
       "validade": "29/06/2029",
-      "dias_para_vencer": 914,
+      "dias_para_vencer": 913,
       "status_validade": "REGULAR",
       "categoria": "Dispositivo e Acessorios",
       "custo": 0.72,
@@ -2820,7 +2820,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 69.7
+      "curva_abc_acumulada_pct": 69.73
     },
     {
       "id": "prod-132",
@@ -2850,7 +2850,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 94.62
+      "curva_abc_acumulada_pct": 94.64
     },
     {
       "id": "prod-131",
@@ -2880,7 +2880,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 75.77
+      "curva_abc_acumulada_pct": 75.8
     },
     {
       "id": "prod-138",
@@ -2951,7 +2951,7 @@
       "lote": "N/I",
       "validade_iso": "2029-06-01",
       "validade": "01/06/2029",
-      "dias_para_vencer": 886,
+      "dias_para_vencer": 885,
       "status_validade": "REGULAR",
       "categoria": "Sutura",
       "custo": 23.9,
@@ -2989,7 +2989,7 @@
       "estoque": 0,
       "estoque_minimo": null,
       "baseline_estoque": 0,
-      "baseline_at": "2026-12-28T23:22:49.832Z",
+      "baseline_at": "2026-12-29T14:34:03.544Z",
       "lucro_unitario": 23.9,
       "margem_percentual": 50,
       "markup_percentual": 100,
@@ -3019,7 +3019,7 @@
       "estoque": 0,
       "estoque_minimo": null,
       "baseline_estoque": 0,
-      "baseline_at": "2026-12-28T23:22:49.832Z",
+      "baseline_at": "2026-12-29T14:34:03.544Z",
       "lucro_unitario": 23.9,
       "margem_percentual": 50,
       "markup_percentual": 100,
@@ -3041,7 +3041,7 @@
       "lote": "N/I",
       "validade_iso": "2029-12-01",
       "validade": "01/12/2029",
-      "dias_para_vencer": 1069,
+      "dias_para_vencer": 1068,
       "status_validade": "REGULAR",
       "categoria": "Sutura",
       "custo": 23.9,
@@ -3071,26 +3071,26 @@
       "lote": "250319",
       "validade_iso": "2030-06-30",
       "validade": "30/06/2030",
-      "dias_para_vencer": 1280,
+      "dias_para_vencer": 1279,
       "status_validade": "REGULAR",
       "categoria": "Sutura",
       "custo": 25,
       "valor_venda": 48,
-      "estoque": 25,
+      "estoque": 24,
       "estoque_minimo": null,
       "baseline_estoque": 36,
       "baseline_at": "2026-11-29T15:21:55.966Z",
       "lucro_unitario": 23,
       "margem_percentual": 47.92,
       "markup_percentual": 92,
-      "valor_total_custo": 625,
-      "valor_total_venda": 1200,
-      "lucro_potencial": 575,
+      "valor_total_custo": 600,
+      "valor_total_venda": 1152,
+      "lucro_potencial": 552,
       "status_estoque": "NORMAL",
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 77.21
+      "curva_abc_acumulada_pct": 77.69
     },
     {
       "id": "prod-227",
@@ -3101,7 +3101,7 @@
       "lote": "260629",
       "validade_iso": "2031-08-31",
       "validade": "31/08/2031",
-      "dias_para_vencer": 1707,
+      "dias_para_vencer": 1706,
       "status_validade": "REGULAR",
       "categoria": "Sutura",
       "custo": 25,
@@ -3131,26 +3131,26 @@
       "lote": "250938",
       "validade_iso": "2030-11-30",
       "validade": "30/11/2030",
-      "dias_para_vencer": 1433,
+      "dias_para_vencer": 1432,
       "status_validade": "REGULAR",
       "categoria": "Sutura",
       "custo": 25,
       "valor_venda": 48,
-      "estoque": 3,
+      "estoque": 2,
       "estoque_minimo": null,
       "baseline_estoque": 3,
       "baseline_at": "2026-11-29T15:25:36.120Z",
       "lucro_unitario": 23,
       "margem_percentual": 47.92,
       "markup_percentual": 92,
-      "valor_total_custo": 75,
-      "valor_total_venda": 144,
-      "lucro_potencial": 69,
+      "valor_total_custo": 50,
+      "valor_total_venda": 96,
+      "lucro_potencial": 46,
       "status_estoque": "NORMAL",
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 99.61
+      "curva_abc_acumulada_pct": 99.74
     },
     {
       "id": "prod-229",
@@ -3161,7 +3161,7 @@
       "lote": "250950",
       "validade_iso": "2030-11-30",
       "validade": "30/11/2030",
-      "dias_para_vencer": 1433,
+      "dias_para_vencer": 1432,
       "status_validade": "REGULAR",
       "categoria": "Sutura",
       "custo": 25,
@@ -3180,7 +3180,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 93.49
+      "curva_abc_acumulada_pct": 93.51
     },
     {
       "id": "prod-221",
@@ -3191,7 +3191,7 @@
       "lote": "2630618",
       "validade_iso": "2028-05-21",
       "validade": "21/05/2028",
-      "dias_para_vencer": 510,
+      "dias_para_vencer": 509,
       "status_validade": "REGULAR",
       "categoria": "Uso Médico",
       "custo": 0.44,
@@ -3221,7 +3221,7 @@
       "lote": "6050163",
       "validade_iso": "2028-05-15",
       "validade": "15/05/2028",
-      "dias_para_vencer": 504,
+      "dias_para_vencer": 503,
       "status_validade": "REGULAR",
       "categoria": "Uso Médico",
       "custo": 0.55,
@@ -3251,7 +3251,7 @@
       "lote": "2",
       "validade_iso": "2029-01-11",
       "validade": "11/01/2029",
-      "dias_para_vencer": 745,
+      "dias_para_vencer": 744,
       "status_validade": "REGULAR",
       "categoria": "Dispositivo e Acessorios",
       "custo": 0.52,
@@ -3270,7 +3270,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 95.94
+      "curva_abc_acumulada_pct": 95.96
     },
     {
       "id": "prod-52",
@@ -3281,7 +3281,7 @@
       "lote": "M41416",
       "validade_iso": "2027-07-30",
       "validade": "30/07/2027",
-      "dias_para_vencer": 214,
+      "dias_para_vencer": 213,
       "status_validade": "REGULAR",
       "categoria": "Limpeza em Geral",
       "custo": 39.48,
@@ -3300,7 +3300,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 12.77
+      "curva_abc_acumulada_pct": 12.78
     },
     {
       "id": "prod-47",
@@ -3311,7 +3311,7 @@
       "lote": "2310B",
       "validade_iso": "2028-10-01",
       "validade": "01/10/2028",
-      "dias_para_vencer": 643,
+      "dias_para_vencer": 642,
       "status_validade": "REGULAR",
       "categoria": "Laminas e Bisturi",
       "custo": 30,
@@ -3330,7 +3330,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 98.16
+      "curva_abc_acumulada_pct": 98.18
     },
     {
       "id": "prod-233",
@@ -3341,7 +3341,7 @@
       "lote": "YCLJ251218",
       "validade_iso": "2030-12-18",
       "validade": "18/12/2030",
-      "dias_para_vencer": 1451,
+      "dias_para_vencer": 1450,
       "status_validade": "REGULAR",
       "categoria": "Coletores",
       "custo": 4.99,
@@ -3371,7 +3371,7 @@
       "lote": "ycli260618",
       "validade_iso": "2031-06-18",
       "validade": "18/06/2031",
-      "dias_para_vencer": 1633,
+      "dias_para_vencer": 1632,
       "status_validade": "REGULAR",
       "categoria": "Coletores",
       "custo": 5.9,
@@ -3401,7 +3401,7 @@
       "lote": "20240516",
       "validade_iso": "2029-05-16",
       "validade": "16/05/2029",
-      "dias_para_vencer": 870,
+      "dias_para_vencer": 869,
       "status_validade": "REGULAR",
       "categoria": "Coletores",
       "custo": 9.55,
@@ -3431,7 +3431,7 @@
       "lote": "61669244",
       "validade_iso": "2040-01-01",
       "validade": "01/01/2040",
-      "dias_para_vencer": 4752,
+      "dias_para_vencer": 4751,
       "status_validade": "REGULAR",
       "categoria": "Laminas e Bisturi",
       "custo": 1.2,
@@ -3450,7 +3450,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 94.31
+      "curva_abc_acumulada_pct": 94.33
     },
     {
       "id": "prod-69",
@@ -3461,7 +3461,7 @@
       "lote": "N/I",
       "validade_iso": "2029-08-01",
       "validade": "01/08/2029",
-      "dias_para_vencer": 947,
+      "dias_para_vencer": 946,
       "status_validade": "REGULAR",
       "categoria": "Descartáveis Médicos",
       "custo": 9.9,
@@ -3480,7 +3480,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 59.94
+      "curva_abc_acumulada_pct": 59.96
     },
     {
       "id": "prod-177",
@@ -3521,26 +3521,26 @@
       "lote": "251127pf",
       "validade_iso": "2030-11-26",
       "validade": "26/11/2030",
-      "dias_para_vencer": 1429,
+      "dias_para_vencer": 1428,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 1,
       "valor_venda": 2.34,
-      "estoque": 295,
+      "estoque": 285,
       "estoque_minimo": null,
       "baseline_estoque": 311,
       "baseline_at": "2026-11-29T14:22:04.874Z",
       "lucro_unitario": 1.34,
       "margem_percentual": 57.26,
       "markup_percentual": 134,
-      "valor_total_custo": 295,
-      "valor_total_venda": 690.3,
-      "lucro_potencial": 395.3,
+      "valor_total_custo": 285,
+      "valor_total_venda": 666.9,
+      "lucro_potencial": 381.9,
       "status_estoque": "NORMAL",
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 88.34
+      "curva_abc_acumulada_pct": 88.88
     },
     {
       "id": "prod-204",
@@ -3551,7 +3551,7 @@
       "lote": "250922pf",
       "validade_iso": "2030-09-21",
       "validade": "21/09/2030",
-      "dias_para_vencer": 1363,
+      "dias_para_vencer": 1362,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 1,
@@ -3570,7 +3570,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 88.61
+      "curva_abc_acumulada_pct": 88.36
     },
     {
       "id": "prod-205",
@@ -3581,7 +3581,7 @@
       "lote": "260116pf",
       "validade_iso": "2031-01-15",
       "validade": "15/01/2031",
-      "dias_para_vencer": 1479,
+      "dias_para_vencer": 1478,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 1,
@@ -3600,7 +3600,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 86.03
+      "curva_abc_acumulada_pct": 86.05
     },
     {
       "id": "prod-70",
@@ -3611,26 +3611,26 @@
       "lote": "N/I",
       "validade_iso": "2028-04-01",
       "validade": "01/04/2028",
-      "dias_para_vencer": 460,
+      "dias_para_vencer": 459,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 1.3,
       "valor_venda": 2.34,
-      "estoque": 1164,
+      "estoque": 1144,
       "estoque_minimo": null,
       "baseline_estoque": 1282,
       "baseline_at": "2026-11-20T18:30:55Z",
       "lucro_unitario": 1.04,
       "margem_percentual": 44.44,
       "markup_percentual": 80,
-      "valor_total_custo": 1513.2,
-      "valor_total_venda": 2723.76,
-      "lucro_potencial": 1210.56,
+      "valor_total_custo": 1487.2,
+      "valor_total_venda": 2676.96,
+      "lucro_potencial": 1189.76,
       "status_estoque": "NORMAL",
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 57.88
+      "curva_abc_acumulada_pct": 57.9
     },
     {
       "id": "prod-71",
@@ -3641,7 +3641,7 @@
       "lote": "N/I",
       "validade_iso": "2028-04-01",
       "validade": "01/04/2028",
-      "dias_para_vencer": 460,
+      "dias_para_vencer": 459,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 1.3,
@@ -3660,7 +3660,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 71.27
+      "curva_abc_acumulada_pct": 71.3
     },
     {
       "id": "prod-251",
@@ -3671,7 +3671,7 @@
       "lote": "022158",
       "validade_iso": "2031-03-01",
       "validade": "01/03/2031",
-      "dias_para_vencer": 1524,
+      "dias_para_vencer": 1523,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 15,
@@ -3690,7 +3690,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 64.58
+      "curva_abc_acumulada_pct": 64.6
     },
     {
       "id": "prod-218",
@@ -3701,7 +3701,7 @@
       "lote": "N/I",
       "validade_iso": "2030-11",
       "validade": "11/2030",
-      "dias_para_vencer": 1433,
+      "dias_para_vencer": 1432,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 19.5,
@@ -3731,7 +3731,7 @@
       "lote": "elsi0011",
       "validade_iso": "2030-12-30",
       "validade": "30/12/2030",
-      "dias_para_vencer": 1463,
+      "dias_para_vencer": 1462,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 15,
@@ -3750,7 +3750,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 46.46
+      "curva_abc_acumulada_pct": 46.5
     },
     {
       "id": "prod-250",
@@ -3761,7 +3761,7 @@
       "lote": "022166",
       "validade_iso": "2031-04-01",
       "validade": "01/04/2031",
-      "dias_para_vencer": 1555,
+      "dias_para_vencer": 1554,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 15,
@@ -3780,7 +3780,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 53.24
+      "curva_abc_acumulada_pct": 53.27
     },
     {
       "id": "prod-213",
@@ -3791,7 +3791,7 @@
       "lote": "ELMI0144",
       "validade_iso": "2030-09-30",
       "validade": "30/09/2030",
-      "dias_para_vencer": 1372,
+      "dias_para_vencer": 1371,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 15,
@@ -3810,7 +3810,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 96.85
+      "curva_abc_acumulada_pct": 96.86
     },
     {
       "id": "prod-72",
@@ -3821,7 +3821,7 @@
       "lote": "N/I",
       "validade_iso": "2030-05-01",
       "validade": "01/05/2030",
-      "dias_para_vencer": 1220,
+      "dias_para_vencer": 1219,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 17.5,
@@ -3840,7 +3840,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 74.77
+      "curva_abc_acumulada_pct": 74.81
     },
     {
       "id": "prod-73",
@@ -3851,7 +3851,7 @@
       "lote": "N/I",
       "validade_iso": "2029-05-01",
       "validade": "01/05/2029",
-      "dias_para_vencer": 855,
+      "dias_para_vencer": 854,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 17.5,
@@ -3881,7 +3881,7 @@
       "lote": "N/I",
       "validade_iso": "2030-07-01",
       "validade": "01/07/2030",
-      "dias_para_vencer": 1281,
+      "dias_para_vencer": 1280,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 16.8,
@@ -3900,7 +3900,7 @@
       "sugestao_compra_qtd": 7,
       "sugestao_compra_custo": 117.6,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 74.26
+      "curva_abc_acumulada_pct": 74.3
     },
     {
       "id": "prod-220",
@@ -3911,7 +3911,7 @@
       "lote": "2612452",
       "validade_iso": "2028-05-28",
       "validade": "28/05/2028",
-      "dias_para_vencer": 517,
+      "dias_para_vencer": 516,
       "status_validade": "REGULAR",
       "categoria": "Uso Médico",
       "custo": 7.92,
@@ -3930,7 +3930,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 66.35
+      "curva_abc_acumulada_pct": 66.37
     },
     {
       "id": "prod-44",
@@ -3941,7 +3941,7 @@
       "lote": "202102",
       "validade_iso": "2040-01-01",
       "validade": "01/01/2040",
-      "dias_para_vencer": 4752,
+      "dias_para_vencer": 4751,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 5.5,
@@ -3960,7 +3960,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 76.73
+      "curva_abc_acumulada_pct": 76.76
     },
     {
       "id": "prod-143",
@@ -3971,7 +3971,7 @@
       "lote": "260312",
       "validade_iso": "2028-03-04",
       "validade": "04/03/2028",
-      "dias_para_vencer": 432,
+      "dias_para_vencer": 431,
       "status_validade": "REGULAR",
       "categoria": "Coletores",
       "custo": 56.9,
@@ -4001,7 +4001,7 @@
       "lote": "N/I",
       "validade_iso": "2030-11-01",
       "validade": "01/11/2030",
-      "dias_para_vencer": 1404,
+      "dias_para_vencer": 1403,
       "status_validade": "REGULAR",
       "categoria": "Sutura",
       "custo": 26.82,
@@ -4020,7 +4020,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 92.22
+      "curva_abc_acumulada_pct": 92.24
     },
     {
       "id": "prod-181",
@@ -4031,7 +4031,7 @@
       "lote": "N/I",
       "validade_iso": "2031-01-01",
       "validade": "01/01/2031",
-      "dias_para_vencer": 1465,
+      "dias_para_vencer": 1464,
       "status_validade": "REGULAR",
       "categoria": "Sutura",
       "custo": 25.37,
@@ -4050,7 +4050,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 90.56
+      "curva_abc_acumulada_pct": 90.57
     },
     {
       "id": "prod-51",
@@ -4061,7 +4061,7 @@
       "lote": "M41190",
       "validade_iso": "2027-07-30",
       "validade": "30/07/2027",
-      "dias_para_vencer": 214,
+      "dias_para_vencer": 213,
       "status_validade": "REGULAR",
       "categoria": "Geral",
       "custo": 4.1,
@@ -4080,7 +4080,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 40.41
+      "curva_abc_acumulada_pct": 40.44
     },
     {
       "id": "prod-54",
@@ -4091,7 +4091,7 @@
       "lote": "S7659",
       "validade_iso": "2027-04-30",
       "validade": "30/04/2027",
-      "dias_para_vencer": 123,
+      "dias_para_vencer": 122,
       "status_validade": "ATENCAO_180D",
       "categoria": "Limpeza em Geral",
       "custo": 37.07,
@@ -4110,7 +4110,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 78.58
+      "curva_abc_acumulada_pct": 78.59
     },
     {
       "id": "prod-107",
@@ -4121,7 +4121,7 @@
       "lote": "26030925",
       "validade_iso": "2031-03-09",
       "validade": "09/03/2031",
-      "dias_para_vencer": 1532,
+      "dias_para_vencer": 1531,
       "status_validade": "REGULAR",
       "categoria": "Dispositivo e Acessorios",
       "custo": 39,
@@ -4140,7 +4140,7 @@
       "sugestao_compra_qtd": 12,
       "sugestao_compra_custo": 468,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 89.38
+      "curva_abc_acumulada_pct": 89.39
     },
     {
       "id": "prod-145",
@@ -4151,7 +4151,7 @@
       "lote": "3300126099",
       "validade_iso": "2029-01-30",
       "validade": "30/01/2029",
-      "dias_para_vencer": 764,
+      "dias_para_vencer": 763,
       "status_validade": "REGULAR",
       "categoria": "Sutura",
       "custo": 6.53,
@@ -4170,7 +4170,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 97.89
+      "curva_abc_acumulada_pct": 97.91
     },
     {
       "id": "prod-133",
@@ -4230,7 +4230,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 91.62
+      "curva_abc_acumulada_pct": 91.64
     },
     {
       "id": "prod-34",
@@ -4241,7 +4241,7 @@
       "lote": "3310726123",
       "validade_iso": "2029-07-01",
       "validade": "01/07/2029",
-      "dias_para_vencer": 916,
+      "dias_para_vencer": 915,
       "status_validade": "REGULAR",
       "categoria": "Sutura",
       "custo": 6.53,
@@ -4260,7 +4260,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 99.17
+      "curva_abc_acumulada_pct": 99.19
     },
     {
       "id": "prod-129",
@@ -4301,7 +4301,7 @@
       "lote": "3360926145",
       "validade_iso": "2029-09-01",
       "validade": "01/09/2029",
-      "dias_para_vencer": 978,
+      "dias_para_vencer": 977,
       "status_validade": "REGULAR",
       "categoria": "Sutura",
       "custo": 6.53,
@@ -4331,7 +4331,7 @@
       "lote": "3350726120",
       "validade_iso": "2029-07-01",
       "validade": "01/07/2029",
-      "dias_para_vencer": 916,
+      "dias_para_vencer": 915,
       "status_validade": "REGULAR",
       "categoria": "Sutura",
       "custo": 6.53,
@@ -4391,7 +4391,7 @@
       "lote": "3820726068",
       "validade_iso": "2029-07-01",
       "validade": "01/07/2029",
-      "dias_para_vencer": 916,
+      "dias_para_vencer": 915,
       "status_validade": "REGULAR",
       "categoria": "Sutura",
       "custo": 6.53,
@@ -4410,7 +4410,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 85.73
+      "curva_abc_acumulada_pct": 85.75
     },
     {
       "id": "prod-130",
@@ -4440,7 +4440,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 85.41
+      "curva_abc_acumulada_pct": 85.43
     },
     {
       "id": "prod-245",
@@ -4451,7 +4451,7 @@
       "lote": "4010526005",
       "validade_iso": "2029-05-01",
       "validade": "01/05/2029",
-      "dias_para_vencer": 855,
+      "dias_para_vencer": 854,
       "status_validade": "REGULAR",
       "categoria": "Sutura",
       "custo": 8.53,
@@ -4470,7 +4470,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 88.07
+      "curva_abc_acumulada_pct": 88.09
     },
     {
       "id": "prod-246",
@@ -4481,7 +4481,7 @@
       "lote": "4000526007",
       "validade_iso": "2029-05-01",
       "validade": "01/05/2029",
-      "dias_para_vencer": 855,
+      "dias_para_vencer": 854,
       "status_validade": "REGULAR",
       "categoria": "Sutura",
       "custo": 8.53,
@@ -4500,7 +4500,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 95.8
+      "curva_abc_acumulada_pct": 95.81
     },
     {
       "id": "prod-247",
@@ -4511,7 +4511,7 @@
       "lote": "N/I",
       "validade_iso": "2029-05-01",
       "validade": "01/05/2029",
-      "dias_para_vencer": 855,
+      "dias_para_vencer": 854,
       "status_validade": "REGULAR",
       "categoria": "Sutura",
       "custo": 8.53,
@@ -4541,7 +4541,7 @@
       "lote": "82500590",
       "validade_iso": "2030-11-07",
       "validade": "07/11/2030",
-      "dias_para_vencer": 1410,
+      "dias_para_vencer": 1409,
       "status_validade": "REGULAR",
       "categoria": "Coletores",
       "custo": 6.02,
@@ -4560,7 +4560,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 87.22
+      "curva_abc_acumulada_pct": 87.24
     },
     {
       "id": "prod-232",
@@ -4571,7 +4571,7 @@
       "lote": "03062620",
       "validade_iso": "2046-05-27",
       "validade": "27/05/2046",
-      "dias_para_vencer": 7090,
+      "dias_para_vencer": 7089,
       "status_validade": "REGULAR",
       "categoria": "Limpeza em Geral",
       "custo": 52.06,
@@ -4590,7 +4590,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 70.49
+      "curva_abc_acumulada_pct": 70.52
     },
     {
       "id": "prod-230",
@@ -4601,7 +4601,7 @@
       "lote": "01062620",
       "validade_iso": "2046-05-27",
       "validade": "27/05/2046",
-      "dias_para_vencer": 7090,
+      "dias_para_vencer": 7089,
       "status_validade": "REGULAR",
       "categoria": "Limpeza em Geral",
       "custo": 18.3,
@@ -4620,7 +4620,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 96.73
+      "curva_abc_acumulada_pct": 96.75
     },
     {
       "id": "prod-231",
@@ -4631,7 +4631,7 @@
       "lote": "08052620",
       "validade_iso": "2046-05-27",
       "validade": "27/05/2046",
-      "dias_para_vencer": 7090,
+      "dias_para_vencer": 7089,
       "status_validade": "REGULAR",
       "categoria": "Limpeza em Geral",
       "custo": 32.5,
@@ -4650,7 +4650,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 79.91
+      "curva_abc_acumulada_pct": 79.93
     },
     {
       "id": "prod-222",
@@ -4661,7 +4661,7 @@
       "lote": "PA0187",
       "validade_iso": "2029-03-30",
       "validade": "30/03/2029",
-      "dias_para_vencer": 823,
+      "dias_para_vencer": 822,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 8.36,
@@ -4680,7 +4680,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 87.5
+      "curva_abc_acumulada_pct": 87.53
     },
     {
       "id": "prod-75",
@@ -4691,7 +4691,7 @@
       "lote": "2509003",
       "validade_iso": "2030-09-01",
       "validade": "01/09/2030",
-      "dias_para_vencer": 1343,
+      "dias_para_vencer": 1342,
       "status_validade": "REGULAR",
       "categoria": "Scalps",
       "custo": 0.15,
@@ -4721,7 +4721,7 @@
       "lote": "81124111",
       "validade_iso": "2029-11-14",
       "validade": "14/11/2029",
-      "dias_para_vencer": 1052,
+      "dias_para_vencer": 1051,
       "status_validade": "REGULAR",
       "categoria": "Scalps",
       "custo": 0.16,
@@ -4740,7 +4740,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 97.69
+      "curva_abc_acumulada_pct": 97.71
     },
     {
       "id": "prod-155",
@@ -4751,7 +4751,7 @@
       "lote": "82125052",
       "validade_iso": "2030-05-01",
       "validade": "01/05/2030",
-      "dias_para_vencer": 1220,
+      "dias_para_vencer": 1219,
       "status_validade": "REGULAR",
       "categoria": "Scalps",
       "custo": 0.6,
@@ -4781,7 +4781,7 @@
       "lote": "83124101",
       "validade_iso": "2029-10-09",
       "validade": "09/10/2029",
-      "dias_para_vencer": 1016,
+      "dias_para_vencer": 1015,
       "status_validade": "REGULAR",
       "categoria": "Scalps",
       "custo": 0.16,
@@ -4800,7 +4800,7 @@
       "sugestao_compra_qtd": 187,
       "sugestao_compra_custo": 29.92,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 99.74
+      "curva_abc_acumulada_pct": 99.7
     },
     {
       "id": "prod-74",
@@ -4811,7 +4811,7 @@
       "lote": "N/I",
       "validade_iso": "2029-10-01",
       "validade": "01/10/2029",
-      "dias_para_vencer": 1008,
+      "dias_para_vencer": 1007,
       "status_validade": "REGULAR",
       "categoria": "Scalps",
       "custo": 0.15,
@@ -4830,7 +4830,7 @@
       "sugestao_compra_qtd": 310,
       "sugestao_compra_custo": 46.5,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 98.07
+      "curva_abc_acumulada_pct": 98.09
     },
     {
       "id": "prod-76",
@@ -4841,7 +4841,7 @@
       "lote": "N/I",
       "validade_iso": "2029-12-01",
       "validade": "01/12/2029",
-      "dias_para_vencer": 1069,
+      "dias_para_vencer": 1068,
       "status_validade": "REGULAR",
       "categoria": "Scalps",
       "custo": 0.15,
@@ -4871,7 +4871,7 @@
       "lote": "N/I",
       "validade_iso": "2029-11-01",
       "validade": "01/11/2029",
-      "dias_para_vencer": 1039,
+      "dias_para_vencer": 1038,
       "status_validade": "REGULAR",
       "categoria": "Scalps",
       "custo": 0.15,
@@ -4890,7 +4890,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 90.78
+      "curva_abc_acumulada_pct": 90.79
     },
     {
       "id": "prod-78",
@@ -4909,7 +4909,7 @@
       "estoque": 0,
       "estoque_minimo": null,
       "baseline_estoque": 0,
-      "baseline_at": "2026-12-28T23:22:49.832Z",
+      "baseline_at": "2026-12-29T14:34:03.544Z",
       "lucro_unitario": 0.26,
       "margem_percentual": 50,
       "markup_percentual": 100,
@@ -4931,7 +4931,7 @@
       "lote": "6732P4",
       "validade_iso": "2026-12-01",
       "validade": "01/12/2026",
-      "dias_para_vencer": -27,
+      "dias_para_vencer": -28,
       "status_validade": "VENCIDO",
       "categoria": "Agulhas e Seringas",
       "custo": 0.32,
@@ -4961,7 +4961,7 @@
       "lote": "121291",
       "validade_iso": "2026-10-01",
       "validade": "01/10/2026",
-      "dias_para_vencer": -88,
+      "dias_para_vencer": -89,
       "status_validade": "VENCIDO",
       "categoria": "Agulhas e Seringas",
       "custo": 0.24,
@@ -4991,7 +4991,7 @@
       "lote": "2116E4",
       "validade_iso": "2031-05-30",
       "validade": "30/05/2031",
-      "dias_para_vencer": 1614,
+      "dias_para_vencer": 1613,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 0.99,
@@ -5029,7 +5029,7 @@
       "estoque": 0,
       "estoque_minimo": null,
       "baseline_estoque": 0,
-      "baseline_at": "2026-12-28T23:22:49.832Z",
+      "baseline_at": "2026-12-29T14:34:03.544Z",
       "lucro_unitario": 0.13,
       "margem_percentual": 34.21,
       "markup_percentual": 52,
@@ -5051,7 +5051,7 @@
       "lote": "523136",
       "validade_iso": "2028-05-02",
       "validade": "02/05/2028",
-      "dias_para_vencer": 491,
+      "dias_para_vencer": 490,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 0.16,
@@ -5059,7 +5059,7 @@
       "estoque": 0,
       "estoque_minimo": null,
       "baseline_estoque": 0,
-      "baseline_at": "2026-12-28T23:22:49.832Z",
+      "baseline_at": "2026-12-29T14:34:03.544Z",
       "lucro_unitario": 0.17,
       "margem_percentual": 51.52,
       "markup_percentual": 106.25,
@@ -5081,7 +5081,7 @@
       "lote": "4857P4",
       "validade_iso": "2026-09-04",
       "validade": "04/09/2026",
-      "dias_para_vencer": -115,
+      "dias_para_vencer": -116,
       "status_validade": "VENCIDO",
       "categoria": "Agulhas e Seringas",
       "custo": 0.14,
@@ -5111,7 +5111,7 @@
       "lote": "220421001J",
       "validade_iso": "2027-04-21",
       "validade": "21/04/2027",
-      "dias_para_vencer": 114,
+      "dias_para_vencer": 113,
       "status_validade": "ATENCAO_180D",
       "categoria": "Agulhas e Seringas",
       "custo": 1.4,
@@ -5130,7 +5130,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 50.17
+      "curva_abc_acumulada_pct": 50.21
     },
     {
       "id": "prod-99",
@@ -5141,7 +5141,7 @@
       "lote": "N/I",
       "validade_iso": "2030-08-01",
       "validade": "01/08/2030",
-      "dias_para_vencer": 1312,
+      "dias_para_vencer": 1311,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 0.16,
@@ -5171,7 +5171,7 @@
       "lote": "1033e5",
       "validade_iso": "2031-11-18",
       "validade": "18/11/2031",
-      "dias_para_vencer": 1786,
+      "dias_para_vencer": 1785,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 0.4,
@@ -5190,7 +5190,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 89.13
+      "curva_abc_acumulada_pct": 89.14
     },
     {
       "id": "prod-146",
@@ -5201,7 +5201,7 @@
       "lote": "5129e4",
       "validade_iso": "2031-11-18",
       "validade": "18/11/2031",
-      "dias_para_vencer": 1786,
+      "dias_para_vencer": 1785,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 0.94,
@@ -5220,7 +5220,7 @@
       "sugestao_compra_qtd": 2900,
       "sugestao_compra_custo": 2726,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 99.7
+      "curva_abc_acumulada_pct": 99.66
     },
     {
       "id": "prod-199",
@@ -5231,7 +5231,7 @@
       "lote": "4740e4",
       "validade_iso": "2031-10-31",
       "validade": "31/10/2031",
-      "dias_para_vencer": 1768,
+      "dias_para_vencer": 1767,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 0.29,
@@ -5261,7 +5261,7 @@
       "lote": "4272E4",
       "validade_iso": "2031-10-03",
       "validade": "03/10/2031",
-      "dias_para_vencer": 1740,
+      "dias_para_vencer": 1739,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 0.6,
@@ -5321,7 +5321,7 @@
       "lote": "4749E4",
       "validade_iso": "2031-10-31",
       "validade": "31/10/2031",
-      "dias_para_vencer": 1768,
+      "dias_para_vencer": 1767,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 0.47,
@@ -5351,7 +5351,7 @@
       "lote": "4256E4",
       "validade_iso": "2031-10-03",
       "validade": "03/10/2031",
-      "dias_para_vencer": 1740,
+      "dias_para_vencer": 1739,
       "status_validade": "REGULAR",
       "categoria": "Agulhas e Seringas",
       "custo": 0.29,
@@ -5370,7 +5370,7 @@
       "sugestao_compra_qtd": 2864,
       "sugestao_compra_custo": 830.56,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 73.23
+      "curva_abc_acumulada_pct": 73.26
     },
     {
       "id": "prod-9",
@@ -5381,7 +5381,7 @@
       "lote": "O15941C235",
       "validade_iso": "2027-11-09",
       "validade": "09/11/2027",
-      "dias_para_vencer": 316,
+      "dias_para_vencer": 315,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 18.7,
@@ -5400,7 +5400,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 42.52
+      "curva_abc_acumulada_pct": 42.55
     },
     {
       "id": "prod-8",
@@ -5411,7 +5411,7 @@
       "lote": "O15941C230",
       "validade_iso": "2027-11-09",
       "validade": "09/11/2027",
-      "dias_para_vencer": 316,
+      "dias_para_vencer": 315,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 18.7,
@@ -5430,7 +5430,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 35.98
+      "curva_abc_acumulada_pct": 36
     },
     {
       "id": "prod-10",
@@ -5441,7 +5441,7 @@
       "lote": "O15941C245",
       "validade_iso": "2027-11-09",
       "validade": "09/11/2027",
-      "dias_para_vencer": 316,
+      "dias_para_vencer": 315,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 18.7,
@@ -5460,7 +5460,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 38.23
+      "curva_abc_acumulada_pct": 38.25
     },
     {
       "id": "prod-11",
@@ -5471,7 +5471,7 @@
       "lote": "O15941C255",
       "validade_iso": "2027-11-09",
       "validade": "09/11/2027",
-      "dias_para_vencer": 316,
+      "dias_para_vencer": 315,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 18.7,
@@ -5490,7 +5490,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 80.74
+      "curva_abc_acumulada_pct": 80.75
     },
     {
       "id": "prod-12",
@@ -5501,7 +5501,7 @@
       "lote": "O10971C260",
       "validade_iso": "2026-04-01",
       "validade": "01/04/2026",
-      "dias_para_vencer": -271,
+      "dias_para_vencer": -272,
       "status_validade": "VENCIDO",
       "categoria": "Sondas",
       "custo": 18.7,
@@ -5531,7 +5531,7 @@
       "lote": "O15941C270",
       "validade_iso": "2027-11-09",
       "validade": "09/11/2027",
-      "dias_para_vencer": 316,
+      "dias_para_vencer": 315,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 18.7,
@@ -5550,7 +5550,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 81.14
+      "curva_abc_acumulada_pct": 81.15
     },
     {
       "id": "prod-15",
@@ -5561,7 +5561,7 @@
       "lote": "O15941C275",
       "validade_iso": "2027-11-09",
       "validade": "09/11/2027",
-      "dias_para_vencer": 316,
+      "dias_para_vencer": 315,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 18.7,
@@ -5580,7 +5580,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 85.09
+      "curva_abc_acumulada_pct": 85.11
     },
     {
       "id": "prod-16",
@@ -5591,7 +5591,7 @@
       "lote": "O10971C285",
       "validade_iso": "2026-04-01",
       "validade": "01/04/2026",
-      "dias_para_vencer": -271,
+      "dias_para_vencer": -272,
       "status_validade": "VENCIDO",
       "categoria": "Sondas",
       "custo": 18.7,
@@ -5621,7 +5621,7 @@
       "lote": "N/I",
       "validade_iso": "2029-01-09",
       "validade": "09/01/2029",
-      "dias_para_vencer": 743,
+      "dias_para_vencer": 742,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.77,
@@ -5629,7 +5629,7 @@
       "estoque": 0,
       "estoque_minimo": null,
       "baseline_estoque": 0,
-      "baseline_at": "2026-12-28T23:22:49.832Z",
+      "baseline_at": "2026-12-29T14:34:03.544Z",
       "lucro_unitario": 2.49,
       "margem_percentual": 47.34,
       "markup_percentual": 89.89,
@@ -5651,7 +5651,7 @@
       "lote": "N19531B235",
       "validade_iso": "2029-01-09",
       "validade": "09/01/2029",
-      "dias_para_vencer": 743,
+      "dias_para_vencer": 742,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.77,
@@ -5670,7 +5670,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 99.3
+      "curva_abc_acumulada_pct": 99.32
     },
     {
       "id": "prod-108",
@@ -5681,7 +5681,7 @@
       "lote": "N19531B240",
       "validade_iso": "2029-01-09",
       "validade": "09/01/2029",
-      "dias_para_vencer": 743,
+      "dias_para_vencer": 742,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.83,
@@ -5711,7 +5711,7 @@
       "lote": "N19531B245",
       "validade_iso": "2029-01-09",
       "validade": "09/01/2029",
-      "dias_para_vencer": 743,
+      "dias_para_vencer": 742,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.83,
@@ -5741,7 +5741,7 @@
       "lote": "N19531B250",
       "validade_iso": "2029-01-09",
       "validade": "09/01/2029",
-      "dias_para_vencer": 743,
+      "dias_para_vencer": 742,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.83,
@@ -5771,7 +5771,7 @@
       "lote": "N10981B260",
       "validade_iso": "2026-05-14",
       "validade": "14/05/2026",
-      "dias_para_vencer": -228,
+      "dias_para_vencer": -229,
       "status_validade": "VENCIDO",
       "categoria": "Sondas",
       "custo": 2.99,
@@ -5801,7 +5801,7 @@
       "lote": "N10981B265",
       "validade_iso": "2026-05-14",
       "validade": "14/05/2026",
-      "dias_para_vencer": -228,
+      "dias_para_vencer": -229,
       "status_validade": "VENCIDO",
       "categoria": "Sondas",
       "custo": 2.99,
@@ -5831,7 +5831,7 @@
       "lote": "N10981B270",
       "validade_iso": "2026-04-14",
       "validade": "14/04/2026",
-      "dias_para_vencer": -258,
+      "dias_para_vencer": -259,
       "status_validade": "VENCIDO",
       "categoria": "Sondas",
       "custo": 2.99,
@@ -5861,7 +5861,7 @@
       "lote": "N/I",
       "validade_iso": "2027-09-01",
       "validade": "01/09/2027",
-      "dias_para_vencer": 247,
+      "dias_para_vencer": 246,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.2,
@@ -5880,7 +5880,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 92.96
+      "curva_abc_acumulada_pct": 92.98
     },
     {
       "id": "prod-81",
@@ -5891,7 +5891,7 @@
       "lote": "N/I",
       "validade_iso": "2030-03-01",
       "validade": "01/03/2030",
-      "dias_para_vencer": 1159,
+      "dias_para_vencer": 1158,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.2,
@@ -5910,7 +5910,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 92.02
+      "curva_abc_acumulada_pct": 92.04
     },
     {
       "id": "prod-82",
@@ -5921,7 +5921,7 @@
       "lote": "N/I",
       "validade_iso": "2029-10-01",
       "validade": "01/10/2029",
-      "dias_para_vencer": 1008,
+      "dias_para_vencer": 1007,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.2,
@@ -5940,7 +5940,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 93.14
+      "curva_abc_acumulada_pct": 93.16
     },
     {
       "id": "prod-83",
@@ -5951,7 +5951,7 @@
       "lote": "N/I",
       "validade_iso": "2029-10-01",
       "validade": "01/10/2029",
-      "dias_para_vencer": 1008,
+      "dias_para_vencer": 1007,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 1.8,
@@ -5970,7 +5970,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 91.83
+      "curva_abc_acumulada_pct": 91.84
     },
     {
       "id": "prod-5",
@@ -5981,7 +5981,7 @@
       "lote": "H142810308",
       "validade_iso": "2027-07-18",
       "validade": "18/07/2027",
-      "dias_para_vencer": 202,
+      "dias_para_vencer": 201,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 4.38,
@@ -6000,7 +6000,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 86.33
+      "curva_abc_acumulada_pct": 86.35
     },
     {
       "id": "prod-45",
@@ -6011,7 +6011,7 @@
       "lote": "H109510310",
       "validade_iso": "2026-04-29",
       "validade": "29/04/2026",
-      "dias_para_vencer": -243,
+      "dias_para_vencer": -244,
       "status_validade": "VENCIDO",
       "categoria": "Sondas",
       "custo": 2.63,
@@ -6041,7 +6041,7 @@
       "lote": "H109510512",
       "validade_iso": "2026-04-29",
       "validade": "29/04/2026",
-      "dias_para_vencer": -243,
+      "dias_para_vencer": -244,
       "status_validade": "VENCIDO",
       "categoria": "Sondas",
       "custo": 2.83,
@@ -6071,7 +6071,7 @@
       "lote": "N/I",
       "validade_iso": "2029-06-01",
       "validade": "01/06/2029",
-      "dias_para_vencer": 886,
+      "dias_para_vencer": 885,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.92,
@@ -6090,7 +6090,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 92.59
+      "curva_abc_acumulada_pct": 92.61
     },
     {
       "id": "prod-85",
@@ -6101,7 +6101,7 @@
       "lote": "N/I",
       "validade_iso": "2029-06-01",
       "validade": "01/06/2029",
-      "dias_para_vencer": 886,
+      "dias_para_vencer": 885,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.94,
@@ -6120,7 +6120,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 90.99
+      "curva_abc_acumulada_pct": 91.01
     },
     {
       "id": "prod-86",
@@ -6131,7 +6131,7 @@
       "lote": "N/I",
       "validade_iso": "2029-06-01",
       "validade": "01/06/2029",
-      "dias_para_vencer": 886,
+      "dias_para_vencer": 885,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.99,
@@ -6150,7 +6150,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 96.96
+      "curva_abc_acumulada_pct": 96.98
     },
     {
       "id": "prod-87",
@@ -6161,7 +6161,7 @@
       "lote": "N/I",
       "validade_iso": "2029-10-01",
       "validade": "01/10/2029",
-      "dias_para_vencer": 1008,
+      "dias_para_vencer": 1007,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.82,
@@ -6191,7 +6191,7 @@
       "lote": "19125121",
       "validade_iso": "2030-12-09",
       "validade": "09/12/2030",
-      "dias_para_vencer": 1442,
+      "dias_para_vencer": 1441,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.63,
@@ -6210,7 +6210,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 88.87
+      "curva_abc_acumulada_pct": 88.62
     },
     {
       "id": "prod-190",
@@ -6221,7 +6221,7 @@
       "lote": "86396",
       "validade_iso": "2030-08-01",
       "validade": "01/08/2030",
-      "dias_para_vencer": 1312,
+      "dias_para_vencer": 1311,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.92,
@@ -6251,7 +6251,7 @@
       "lote": "19225121",
       "validade_iso": "2030-12-09",
       "validade": "09/12/2030",
-      "dias_para_vencer": 1442,
+      "dias_para_vencer": 1441,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.63,
@@ -6270,7 +6270,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 89.86
+      "curva_abc_acumulada_pct": 89.88
     },
     {
       "id": "prod-183",
@@ -6281,7 +6281,7 @@
       "lote": "83930",
       "validade_iso": "2030-01-01",
       "validade": "01/01/2030",
-      "dias_para_vencer": 1100,
+      "dias_para_vencer": 1099,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.53,
@@ -6300,7 +6300,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 99.24
+      "curva_abc_acumulada_pct": 99.26
     },
     {
       "id": "prod-184",
@@ -6311,7 +6311,7 @@
       "lote": "84712",
       "validade_iso": "2030-03-01",
       "validade": "01/03/2030",
-      "dias_para_vencer": 1159,
+      "dias_para_vencer": 1158,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.57,
@@ -6330,7 +6330,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 99.37
+      "curva_abc_acumulada_pct": 99.39
     },
     {
       "id": "prod-185",
@@ -6341,7 +6341,7 @@
       "lote": "83987",
       "validade_iso": "2030-01-01",
       "validade": "01/01/2030",
-      "dias_para_vencer": 1100,
+      "dias_para_vencer": 1099,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.58,
@@ -6360,7 +6360,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 98.81
+      "curva_abc_acumulada_pct": 98.83
     },
     {
       "id": "prod-186",
@@ -6371,7 +6371,7 @@
       "lote": "83769",
       "validade_iso": "2029-12-01",
       "validade": "01/12/2029",
-      "dias_para_vencer": 1069,
+      "dias_para_vencer": 1068,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.61,
@@ -6390,7 +6390,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 98.24
+      "curva_abc_acumulada_pct": 98.26
     },
     {
       "id": "prod-187",
@@ -6401,7 +6401,7 @@
       "lote": "83932",
       "validade_iso": "2030-01-01",
       "validade": "01/01/2030",
-      "dias_para_vencer": 1100,
+      "dias_para_vencer": 1099,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.62,
@@ -6420,7 +6420,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 97.39
+      "curva_abc_acumulada_pct": 97.41
     },
     {
       "id": "prod-188",
@@ -6431,7 +6431,7 @@
       "lote": "83473",
       "validade_iso": "2029-11-01",
       "validade": "01/11/2029",
-      "dias_para_vencer": 1039,
+      "dias_para_vencer": 1038,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.64,
@@ -6450,7 +6450,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 96.61
+      "curva_abc_acumulada_pct": 96.62
     },
     {
       "id": "prod-189",
@@ -6461,7 +6461,7 @@
       "lote": "83080",
       "validade_iso": "2029-10-01",
       "validade": "01/10/2029",
-      "dias_para_vencer": 1008,
+      "dias_para_vencer": 1007,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.7,
@@ -6480,7 +6480,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 95.36
+      "curva_abc_acumulada_pct": 95.38
     },
     {
       "id": "prod-123",
@@ -6491,7 +6491,7 @@
       "lote": "19322032",
       "validade_iso": "2027-03-31",
       "validade": "31/03/2027",
-      "dias_para_vencer": 93,
+      "dias_para_vencer": 92,
       "status_validade": "ATENCAO_180D",
       "categoria": "Sondas",
       "custo": 0.8,
@@ -6510,7 +6510,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 94.92
+      "curva_abc_acumulada_pct": 94.94
     },
     {
       "id": "prod-47119236",
@@ -6521,7 +6521,7 @@
       "lote": "86659",
       "validade_iso": "2030-09-01",
       "validade": "01/09/2030",
-      "dias_para_vencer": 1343,
+      "dias_para_vencer": 1342,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.74,
@@ -6581,7 +6581,7 @@
       "lote": "85474",
       "validade_iso": "2030-06-01",
       "validade": "01/06/2030",
-      "dias_para_vencer": 1251,
+      "dias_para_vencer": 1250,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.96,
@@ -6611,7 +6611,7 @@
       "lote": "84861",
       "validade_iso": "2030-04-01",
       "validade": "01/04/2030",
-      "dias_para_vencer": 1190,
+      "dias_para_vencer": 1189,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 1,
@@ -6630,7 +6630,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 97.6
+      "curva_abc_acumulada_pct": 97.61
     },
     {
       "id": "prod-241",
@@ -6641,7 +6641,7 @@
       "lote": "85476",
       "validade_iso": "2030-06-01",
       "validade": "01/06/2030",
-      "dias_para_vencer": 1251,
+      "dias_para_vencer": 1250,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 1.02,
@@ -6660,7 +6660,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 94.47
+      "curva_abc_acumulada_pct": 94.49
     },
     {
       "id": "prod-47119237",
@@ -6671,7 +6671,7 @@
       "lote": "86104",
       "validade_iso": "2030-07-01",
       "validade": "01/07/2030",
-      "dias_para_vencer": 1281,
+      "dias_para_vencer": 1280,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 1.14,
@@ -6701,7 +6701,7 @@
       "lote": "86281",
       "validade_iso": "2030-08-01",
       "validade": "01/08/2030",
-      "dias_para_vencer": 1312,
+      "dias_para_vencer": 1311,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 1.26,
@@ -6731,7 +6731,7 @@
       "lote": "86212",
       "validade_iso": "2030-08-01",
       "validade": "01/08/2030",
-      "dias_para_vencer": 1312,
+      "dias_para_vencer": 1311,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 1.44,
@@ -6761,7 +6761,7 @@
       "lote": "273467",
       "validade_iso": "2027-11-30",
       "validade": "30/11/2027",
-      "dias_para_vencer": 337,
+      "dias_para_vencer": 336,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 11.54,
@@ -6791,7 +6791,7 @@
       "lote": "273451",
       "validade_iso": "2028-10-16",
       "validade": "16/10/2028",
-      "dias_para_vencer": 658,
+      "dias_para_vencer": 657,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 6.64,
@@ -6810,7 +6810,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 26.18
+      "curva_abc_acumulada_pct": 26.2
     },
     {
       "id": "prod-88",
@@ -6821,7 +6821,7 @@
       "lote": "N/I",
       "validade_iso": "2029-10-01",
       "validade": "01/10/2029",
-      "dias_para_vencer": 1008,
+      "dias_para_vencer": 1007,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.42,
@@ -6840,7 +6840,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 94.77
+      "curva_abc_acumulada_pct": 94.79
     },
     {
       "id": "prod-89",
@@ -6851,7 +6851,7 @@
       "lote": "N/I",
       "validade_iso": "2029-10-01",
       "validade": "01/10/2029",
-      "dias_para_vencer": 1008,
+      "dias_para_vencer": 1007,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.43,
@@ -6870,7 +6870,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 91.41
+      "curva_abc_acumulada_pct": 91.43
     },
     {
       "id": "prod-170",
@@ -6881,7 +6881,7 @@
       "lote": "36525031",
       "validade_iso": "2030-03-01",
       "validade": "01/03/2030",
-      "dias_para_vencer": 1159,
+      "dias_para_vencer": 1158,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.47,
@@ -6900,7 +6900,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 97.18
+      "curva_abc_acumulada_pct": 97.2
     },
     {
       "id": "prod-100",
@@ -6911,7 +6911,7 @@
       "lote": "N/I",
       "validade_iso": "2030-06-01",
       "validade": "01/06/2030",
-      "dias_para_vencer": 1251,
+      "dias_para_vencer": 1250,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.41,
@@ -6930,7 +6930,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 99.55
+      "curva_abc_acumulada_pct": 99.57
     },
     {
       "id": "prod-90",
@@ -6941,26 +6941,26 @@
       "lote": "N/I",
       "validade_iso": "2029-10-01",
       "validade": "01/10/2029",
-      "dias_para_vencer": 1008,
+      "dias_para_vencer": 1007,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.41,
       "valor_venda": 0.82,
-      "estoque": 508,
+      "estoque": 504,
       "estoque_minimo": null,
       "baseline_estoque": 518,
       "baseline_at": "2026-11-20T18:30:55Z",
       "lucro_unitario": 0.41,
       "margem_percentual": 50,
       "markup_percentual": 100,
-      "valor_total_custo": 208.28,
-      "valor_total_venda": 416.56,
-      "lucro_potencial": 208.28,
+      "valor_total_custo": 206.64,
+      "valor_total_venda": 413.28,
+      "lucro_potencial": 206.64,
       "status_estoque": "NORMAL",
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 93.82
+      "curva_abc_acumulada_pct": 94.17
     },
     {
       "id": "prod-116",
@@ -6971,7 +6971,7 @@
       "lote": "N/I",
       "validade_iso": "2030-06-01",
       "validade": "01/06/2030",
-      "dias_para_vencer": 1251,
+      "dias_para_vencer": 1250,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 0.41,
@@ -6990,7 +6990,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 92.41
+      "curva_abc_acumulada_pct": 92.42
     },
     {
       "id": "prod-209",
@@ -7001,7 +7001,7 @@
       "lote": "2612129",
       "validade_iso": "2028-05-11",
       "validade": "11/05/2028",
-      "dias_para_vencer": 500,
+      "dias_para_vencer": 499,
       "status_validade": "REGULAR",
       "categoria": "Uso Médico",
       "custo": 3.2,
@@ -7020,7 +7020,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 56.81
+      "curva_abc_acumulada_pct": 56.85
     },
     {
       "id": "prod-207",
@@ -7031,7 +7031,7 @@
       "lote": "2612171",
       "validade_iso": "2028-05-10",
       "validade": "10/05/2028",
-      "dias_para_vencer": 499,
+      "dias_para_vencer": 498,
       "status_validade": "REGULAR",
       "categoria": "Uso Médico",
       "custo": 3.6,
@@ -7050,7 +7050,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 16.6
+      "curva_abc_acumulada_pct": 16.61
     },
     {
       "id": "prod-206",
@@ -7061,7 +7061,7 @@
       "lote": "2612062",
       "validade_iso": "2028-05-06",
       "validade": "06/05/2028",
-      "dias_para_vencer": 495,
+      "dias_para_vencer": 494,
       "status_validade": "REGULAR",
       "categoria": "Uso Médico",
       "custo": 4.3,
@@ -7080,7 +7080,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 23.12
+      "curva_abc_acumulada_pct": 23.14
     },
     {
       "id": "prod-208",
@@ -7091,7 +7091,7 @@
       "lote": "2611374",
       "validade_iso": "2028-03-26",
       "validade": "26/03/2028",
-      "dias_para_vencer": 454,
+      "dias_para_vencer": 453,
       "status_validade": "REGULAR",
       "categoria": "Uso Médico",
       "custo": 7.5,
@@ -7121,7 +7121,7 @@
       "lote": "215201",
       "validade_iso": "2028-04-24",
       "validade": "24/04/2028",
-      "dias_para_vencer": 483,
+      "dias_para_vencer": 482,
       "status_validade": "REGULAR",
       "categoria": "Uso Médico",
       "custo": 5.4,
@@ -7151,7 +7151,7 @@
       "lote": "220173",
       "validade_iso": "2028-10-08",
       "validade": "08/10/2028",
-      "dias_para_vencer": 650,
+      "dias_para_vencer": 649,
       "status_validade": "REGULAR",
       "categoria": "Uso Médico",
       "custo": 6.58,
@@ -7181,7 +7181,7 @@
       "lote": "26011217",
       "validade_iso": "2027-12-31",
       "validade": "31/12/2027",
-      "dias_para_vencer": 368,
+      "dias_para_vencer": 367,
       "status_validade": "REGULAR",
       "categoria": "Coletores",
       "custo": 1.26,
@@ -7200,7 +7200,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 86.63
+      "curva_abc_acumulada_pct": 86.65
     },
     {
       "id": "prod-125",
@@ -7211,7 +7211,7 @@
       "lote": "121824",
       "validade_iso": "2027-11-30",
       "validade": "30/11/2027",
-      "dias_para_vencer": 337,
+      "dias_para_vencer": 336,
       "status_validade": "REGULAR",
       "categoria": "Coletores",
       "custo": 0.22,
@@ -7230,7 +7230,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 93.66
+      "curva_abc_acumulada_pct": 93.68
     },
     {
       "id": "prod-24",
@@ -7241,7 +7241,7 @@
       "lote": "202305303",
       "validade_iso": "2028-05-29",
       "validade": "29/05/2028",
-      "dias_para_vencer": 518,
+      "dias_para_vencer": 517,
       "status_validade": "REGULAR",
       "categoria": "Dispositivo e Acessorios",
       "custo": 12,
@@ -7260,7 +7260,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 95.22
+      "curva_abc_acumulada_pct": 95.23
     },
     {
       "id": "prod-37",
@@ -7271,7 +7271,7 @@
       "lote": "5040224003",
       "validade_iso": "2026-08-30",
       "validade": "30/08/2026",
-      "dias_para_vencer": -120,
+      "dias_para_vencer": -121,
       "status_validade": "VENCIDO",
       "categoria": "Dispositivo e Acessorios",
       "custo": 56.07,
@@ -7301,7 +7301,7 @@
       "lote": "M41289",
       "validade_iso": "2027-07-30",
       "validade": "30/07/2027",
-      "dias_para_vencer": 214,
+      "dias_para_vencer": 213,
       "status_validade": "REGULAR",
       "categoria": "Limpeza em Geral",
       "custo": 9,
@@ -7320,7 +7320,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 99.43
+      "curva_abc_acumulada_pct": 99.45
     },
     {
       "id": "prod-91",
@@ -7331,7 +7331,7 @@
       "lote": "N/I",
       "validade_iso": "2030-04-01",
       "validade": "01/04/2030",
-      "dias_para_vencer": 1190,
+      "dias_para_vencer": 1189,
       "status_validade": "REGULAR",
       "categoria": "Dispositivo e Acessorios",
       "custo": 0.54,
@@ -7350,7 +7350,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 76.25
+      "curva_abc_acumulada_pct": 76.29
     },
     {
       "id": "prod-6",
@@ -7361,7 +7361,7 @@
       "lote": "S220490505",
       "validade_iso": "2027-04-01",
       "validade": "01/04/2027",
-      "dias_para_vencer": 94,
+      "dias_para_vencer": 93,
       "status_validade": "ATENCAO_180D",
       "categoria": "Dispositivo e Acessorios",
       "custo": 0.62,
@@ -7380,7 +7380,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 93.32
+      "curva_abc_acumulada_pct": 93.34
     },
     {
       "id": "prod-238",
@@ -7391,7 +7391,7 @@
       "lote": "240031",
       "validade_iso": "2029-07-08",
       "validade": "08/07/2029",
-      "dias_para_vencer": 923,
+      "dias_para_vencer": 922,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 5.3,
@@ -7410,7 +7410,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 79.47
+      "curva_abc_acumulada_pct": 79.48
     },
     {
       "id": "prod-92",
@@ -7421,7 +7421,7 @@
       "lote": "N/I",
       "validade_iso": "2030-02-01",
       "validade": "01/02/2030",
-      "dias_para_vencer": 1131,
+      "dias_para_vencer": 1130,
       "status_validade": "REGULAR",
       "categoria": "Paramentação e Descartáveis",
       "custo": 5.3,
@@ -7451,7 +7451,7 @@
       "lote": "b85011",
       "validade_iso": "2027-05-17",
       "validade": "17/05/2027",
-      "dias_para_vencer": 140,
+      "dias_para_vencer": 139,
       "status_validade": "ATENCAO_180D",
       "categoria": "Coletores",
       "custo": 32.45,
@@ -7500,7 +7500,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 83.03
+      "curva_abc_acumulada_pct": 83.04
     },
     {
       "id": "prod-165",
@@ -7511,7 +7511,7 @@
       "lote": "104940326",
       "validade_iso": "2027-09-30",
       "validade": "30/09/2027",
-      "dias_para_vencer": 276,
+      "dias_para_vencer": 275,
       "status_validade": "REGULAR",
       "categoria": "Coletores",
       "custo": 44.46,
@@ -7530,7 +7530,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 82.67
+      "curva_abc_acumulada_pct": 82.69
     },
     {
       "id": "prod-243",
@@ -7541,7 +7541,7 @@
       "lote": "074669",
       "validade_iso": "2027-11-28",
       "validade": "28/11/2027",
-      "dias_para_vencer": 335,
+      "dias_para_vencer": 334,
       "status_validade": "REGULAR",
       "categoria": "Coletores",
       "custo": 32.68,
@@ -7560,7 +7560,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 72.68
+      "curva_abc_acumulada_pct": 72.71
     },
     {
       "id": "prod-169",
@@ -7571,7 +7571,7 @@
       "lote": "29525111",
       "validade_iso": "2030-11-01",
       "validade": "01/11/2030",
-      "dias_para_vencer": 1404,
+      "dias_para_vencer": 1403,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 3,
@@ -7590,7 +7590,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 94.15
+      "curva_abc_acumulada_pct": 94
     },
     {
       "id": "prod-47691416",
@@ -7601,7 +7601,7 @@
       "lote": "26030926",
       "validade_iso": "2031-03-09",
       "validade": "09/03/2031",
-      "dias_para_vencer": 1532,
+      "dias_para_vencer": 1531,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 3,
@@ -7631,7 +7631,7 @@
       "lote": "28125111",
       "validade_iso": "2031-04-01",
       "validade": "01/04/2031",
-      "dias_para_vencer": 1555,
+      "dias_para_vencer": 1554,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.36,
@@ -7650,7 +7650,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 96.48
+      "curva_abc_acumulada_pct": 96.49
     },
     {
       "id": "prod-167",
@@ -7661,7 +7661,7 @@
       "lote": "28225101",
       "validade_iso": "2030-10-14",
       "validade": "14/10/2030",
-      "dias_para_vencer": 1386,
+      "dias_para_vencer": 1385,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.35,
@@ -7691,7 +7691,7 @@
       "lote": "N/I",
       "validade_iso": "2030-06-01",
       "validade": "01/06/2030",
-      "dias_para_vencer": 1251,
+      "dias_para_vencer": 1250,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.4,
@@ -7721,7 +7721,7 @@
       "lote": "28425101",
       "validade_iso": "2030-10-14",
       "validade": "14/10/2030",
-      "dias_para_vencer": 1386,
+      "dias_para_vencer": 1385,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.35,
@@ -7740,7 +7740,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 99.66
+      "curva_abc_acumulada_pct": 99.62
     },
     {
       "id": "prod-166",
@@ -7751,7 +7751,7 @@
       "lote": "28525111",
       "validade_iso": "2030-11-01",
       "validade": "01/11/2030",
-      "dias_para_vencer": 1404,
+      "dias_para_vencer": 1403,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.3,
@@ -7770,7 +7770,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 97.99
+      "curva_abc_acumulada_pct": 98
     },
     {
       "id": "prod-119",
@@ -7781,7 +7781,7 @@
       "lote": "N/I",
       "validade_iso": "2030-06-01",
       "validade": "01/06/2030",
-      "dias_para_vencer": 1251,
+      "dias_para_vencer": 1250,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.4,
@@ -7811,7 +7811,7 @@
       "lote": "N/I",
       "validade_iso": "2029-12-01",
       "validade": "01/12/2029",
-      "dias_para_vencer": 1069,
+      "dias_para_vencer": 1068,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.4,
@@ -7830,7 +7830,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 97.07
+      "curva_abc_acumulada_pct": 97.09
     },
     {
       "id": "prod-47705232",
@@ -7841,7 +7841,7 @@
       "lote": "28626071",
       "validade_iso": "2031-07-01",
       "validade": "01/07/2031",
-      "dias_para_vencer": 1646,
+      "dias_para_vencer": 1645,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.39,
@@ -7871,7 +7871,7 @@
       "lote": "N/I",
       "validade_iso": "2030-06-01",
       "validade": "01/06/2030",
-      "dias_para_vencer": 1251,
+      "dias_para_vencer": 1250,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.4,
@@ -7901,7 +7901,7 @@
       "lote": "28726071",
       "validade_iso": "2031-07-01",
       "validade": "01/07/2031",
-      "dias_para_vencer": 1646,
+      "dias_para_vencer": 1645,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.39,
@@ -7920,7 +7920,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 93.99
+      "curva_abc_acumulada_pct": 93.84
     },
     {
       "id": "prod-168",
@@ -7931,7 +7931,7 @@
       "lote": "28825111",
       "validade_iso": "2030-11-01",
       "validade": "01/11/2030",
-      "dias_para_vencer": 1404,
+      "dias_para_vencer": 1403,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.3,
@@ -7950,7 +7950,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 95.51
+      "curva_abc_acumulada_pct": 95.53
     },
     {
       "id": "prod-121",
@@ -7961,7 +7961,7 @@
       "lote": "N/I",
       "validade_iso": "2030-06-01",
       "validade": "01/06/2030",
-      "dias_para_vencer": 1251,
+      "dias_para_vencer": 1250,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.4,
@@ -7980,7 +7980,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 98.88
+      "curva_abc_acumulada_pct": 98.9
     },
     {
       "id": "prod-122",
@@ -7991,7 +7991,7 @@
       "lote": "N/I",
       "validade_iso": "2030-06-01",
       "validade": "01/06/2030",
-      "dias_para_vencer": 1251,
+      "dias_para_vencer": 1250,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.4,
@@ -8021,7 +8021,7 @@
       "lote": "28925111",
       "validade_iso": "2030-11-01",
       "validade": "01/11/2030",
-      "dias_para_vencer": 1404,
+      "dias_para_vencer": 1403,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.3,
@@ -8040,7 +8040,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 96.22
+      "curva_abc_acumulada_pct": 96.23
     },
     {
       "id": "prod-158",
@@ -8051,7 +8051,7 @@
       "lote": "29025111",
       "validade_iso": "2030-11-01",
       "validade": "01/11/2030",
-      "dias_para_vencer": 1404,
+      "dias_para_vencer": 1403,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.35,
@@ -8070,7 +8070,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 98.41
+      "curva_abc_acumulada_pct": 98.43
     },
     {
       "id": "prod-159",
@@ -8081,7 +8081,7 @@
       "lote": "29125051",
       "validade_iso": "2030-05-01",
       "validade": "01/05/2030",
-      "dias_para_vencer": 1220,
+      "dias_para_vencer": 1219,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.35,
@@ -8100,7 +8100,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 98.96
+      "curva_abc_acumulada_pct": 98.98
     },
     {
       "id": "prod-173",
@@ -8111,7 +8111,7 @@
       "lote": "29225111",
       "validade_iso": "2030-11-01",
       "validade": "01/11/2030",
-      "dias_para_vencer": 1404,
+      "dias_para_vencer": 1403,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.3,
@@ -8130,7 +8130,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 96.08
+      "curva_abc_acumulada_pct": 96.09
     },
     {
       "id": "prod-160",
@@ -8141,7 +8141,7 @@
       "lote": "29325101",
       "validade_iso": "2030-10-14",
       "validade": "14/10/2030",
-      "dias_para_vencer": 1386,
+      "dias_para_vencer": 1385,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.35,
@@ -8160,7 +8160,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 97.29
+      "curva_abc_acumulada_pct": 97.3
     },
     {
       "id": "prod-161",
@@ -8171,7 +8171,7 @@
       "lote": "29425111",
       "validade_iso": "2030-11-01",
       "validade": "01/11/2030",
-      "dias_para_vencer": 1404,
+      "dias_para_vencer": 1403,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.3,
@@ -8190,7 +8190,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 95.65
+      "curva_abc_acumulada_pct": 95.67
     },
     {
       "id": "prod-117",
@@ -8201,7 +8201,7 @@
       "lote": "N/I",
       "validade_iso": "2030-06-01",
       "validade": "01/06/2030",
-      "dias_para_vencer": 1251,
+      "dias_para_vencer": 1250,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.4,
@@ -8231,7 +8231,7 @@
       "lote": "28326071",
       "validade_iso": "2031-07-01",
       "validade": "01/07/2031",
-      "dias_para_vencer": 1646,
+      "dias_para_vencer": 1645,
       "status_validade": "REGULAR",
       "categoria": "Sondas",
       "custo": 2.39,
@@ -8250,7 +8250,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 98.74
+      "curva_abc_acumulada_pct": 98.75
     },
     {
       "id": "prod-47033582",
@@ -8261,7 +8261,7 @@
       "lote": "B46004",
       "validade_iso": "2027-10-13",
       "validade": "13/10/2027",
-      "dias_para_vencer": 289,
+      "dias_para_vencer": 288,
       "status_validade": "REGULAR",
       "categoria": "Coletores",
       "custo": 29,
@@ -8280,7 +8280,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "B",
-      "curva_abc_acumulada_pct": 92.78
+      "curva_abc_acumulada_pct": 92.79
     },
     {
       "id": "prod-126",
@@ -8291,7 +8291,7 @@
       "lote": "26011226",
       "validade_iso": "2027-12-31",
       "validade": "31/12/2027",
-      "dias_para_vencer": 368,
+      "dias_para_vencer": 367,
       "status_validade": "REGULAR",
       "categoria": "Coletores",
       "custo": 17.37,
@@ -8310,7 +8310,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 61.87
+      "curva_abc_acumulada_pct": 61.89
     },
     {
       "id": "prod-47033583",
@@ -8321,7 +8321,7 @@
       "lote": "2564011",
       "validade_iso": "2027-10-30",
       "validade": "30/10/2027",
-      "dias_para_vencer": 306,
+      "dias_para_vencer": 305,
       "status_validade": "REGULAR",
       "categoria": "Coletores",
       "custo": 36,
@@ -8340,7 +8340,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "C",
-      "curva_abc_acumulada_pct": 97.49
+      "curva_abc_acumulada_pct": 97.51
     },
     {
       "id": "prod-176",
@@ -8351,7 +8351,7 @@
       "lote": "074976",
       "validade_iso": "2028-06-30",
       "validade": "30/06/2028",
-      "dias_para_vencer": 550,
+      "dias_para_vencer": 549,
       "status_validade": "REGULAR",
       "categoria": "Coletores",
       "custo": 28.2,
@@ -8370,7 +8370,7 @@
       "sugestao_compra_qtd": 0,
       "sugestao_compra_custo": 0,
       "curva_abc": "A",
-      "curva_abc_acumulada_pct": 68.88
+      "curva_abc_acumulada_pct": 68.91
     },
     {
       "id": "prod-144",
@@ -8381,7 +8381,7 @@
       "lote": "2364002",
       "validade_iso": "2027-10-30",
       "validade": "30/10/2027",
-      "dias_para_vencer": 306,
+      "dias_para_vencer": 305,
       "status_validade": "REGULAR",
       "categoria": "Coletores",
       "custo": 32.6,
